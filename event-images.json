@@ -1,0 +1,1385 @@
+{
+  "generated": "2026-12-07",
+  "note": "Per-event image assignments for Our Airdrie homepage cards. kind=own: the organizer's og:image from the event's own source page. kind=picked: admin-chosen Unsplash photo. Category default photos are NOT here; they live in index.html.",
+  "images": {
+    "228": {
+      "kind": "own",
+      "image_url": "https://static.wixstatic.com/media/d0c7dd_ddbcb4c3b6004d57a150e75f662da271~mv2.jpg/v1/fill/w_2500,h_1666,al_c/d0c7dd_ddbcb4c3b6004d57a150e75f662da271~mv2.jpg",
+      "image_credit": "Airdrie Pride Society",
+      "image_source_url": "https://www.airdriepride.ca/events",
+      "unsplash_id": null
+    },
+    "308": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events9/banners/6db6a096cb8de5d93b1c8dcb1934647d994386d733810a6425bf4aa16ebbceaa-rimg-w1200-h600-dc183818-gmir?v=1786867207",
+      "image_credit": "Event organizer",
+      "image_source_url": "https://allevents.in/airdrie/a-holly-jolly-jill-barber-christmas/200030440156554",
+      "unsplash_id": null
+    },
+    "801": {
+      "kind": "own",
+      "image_url": "https://static1.squarespace.com/static/5e5ea8f504afde4f80979bfe/t/60afe254fca1533a781a3ce0/1624805559539/PCPA+Social+Share.png?format=1500w",
+      "image_credit": "Polaris Centre",
+      "image_source_url": "https://polariscentre.ca/upcoming-events/winter-fire",
+      "unsplash_id": null
+    },
+    "802": {
+      "kind": "own",
+      "image_url": "https://static1.squarespace.com/static/5e5ea8f504afde4f80979bfe/t/60afe254fca1533a781a3ce0/1624805559539/PCPA+Social+Share.png?format=1500w",
+      "image_credit": "Polaris Centre",
+      "image_source_url": "https://polariscentre.ca/upcoming-events/brc-winter-blues-2027",
+      "unsplash_id": null
+    },
+    "803": {
+      "kind": "own",
+      "image_url": "https://static1.squarespace.com/static/5e5ea8f504afde4f80979bfe/t/60afe254fca1533a781a3ce0/1624805559539/PCPA+Social+Share.png?format=1500w",
+      "image_credit": "Polaris Centre",
+      "image_source_url": "https://polariscentre.ca/upcoming-events/love-notes-2027",
+      "unsplash_id": null
+    },
+    "804": {
+      "kind": "own",
+      "image_url": "https://static1.squarespace.com/static/5e5ea8f504afde4f80979bfe/t/60afe254fca1533a781a3ce0/1624805559539/PCPA+Social+Share.png?format=1500w",
+      "image_credit": "Polaris Centre",
+      "image_source_url": "https://polariscentre.ca/upcoming-events/brc-animation-songbook",
+      "unsplash_id": null
+    },
+    "805": {
+      "kind": "own",
+      "image_url": "https://static1.squarespace.com/static/5e5ea8f504afde4f80979bfe/t/60afe254fca1533a781a3ce0/1624805559539/PCPA+Social+Share.png?format=1500w",
+      "image_credit": "Polaris Centre",
+      "image_source_url": "https://polariscentre.ca/upcoming-events/foothills-brass",
+      "unsplash_id": null
+    },
+    "807": {
+      "kind": "own",
+      "image_url": "https://static1.squarespace.com/static/5e5ea8f504afde4f80979bfe/t/60afe254fca1533a781a3ce0/1624805559539/PCPA+Social+Share.png?format=1500w",
+      "image_credit": "Polaris Centre",
+      "image_source_url": "https://polariscentre.ca/upcoming-events/lbj",
+      "unsplash_id": null
+    },
+    "808": {
+      "kind": "own",
+      "image_url": "https://static1.squarespace.com/static/5e5ea8f504afde4f80979bfe/t/60afe254fca1533a781a3ce0/1624805559539/PCPA+Social+Share.png?format=1500w",
+      "image_credit": "Polaris Centre",
+      "image_source_url": "https://polariscentre.ca/upcoming-events/brc-carpenters",
+      "unsplash_id": null
+    },
+    "809": {
+      "kind": "own",
+      "image_url": "https://static1.squarespace.com/static/5e5ea8f504afde4f80979bfe/t/60afe254fca1533a781a3ce0/1624805559539/PCPA+Social+Share.png?format=1500w",
+      "image_credit": "Polaris Centre",
+      "image_source_url": "https://polariscentre.ca/upcoming-events/lewis-royal",
+      "unsplash_id": null
+    },
+    "810": {
+      "kind": "own",
+      "image_url": "https://static1.squarespace.com/static/5e5ea8f504afde4f80979bfe/t/60afe254fca1533a781a3ce0/1624805559539/PCPA+Social+Share.png?format=1500w",
+      "image_credit": "Polaris Centre",
+      "image_source_url": "https://polariscentre.ca/upcoming-events/brc-may-cabaret-2",
+      "unsplash_id": null
+    },
+    "1119": {
+      "kind": "own",
+      "image_url": "https://static1.squarespace.com/static/5e5ea8f504afde4f80979bfe/t/60afe254fca1533a781a3ce0/1624805559539/PCPA+Social+Share.png?format=1500w",
+      "image_credit": "Polaris Centre",
+      "image_source_url": "https://www.polariscentre.ca/upcoming-events/john-prine",
+      "unsplash_id": null
+    },
+    "1142": {
+      "kind": "own",
+      "image_url": "https://static1.squarespace.com/static/5e5ea8f504afde4f80979bfe/t/60afe254fca1533a781a3ce0/1624805559539/PCPA+Social+Share.png?format=1500w",
+      "image_credit": "Blue Room Collective",
+      "image_source_url": "https://www.polariscentre.ca/upcoming-events/brc-second-take",
+      "unsplash_id": null
+    },
+    "1250": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events2/banners/45dcb9d5aa6fa5ed08be1b20af8b8583764869facfaa6ce7c4c4133ed73a51c6-rimg-w1024-h1024-dce8e8e8-gmir?v=1791042415",
+      "image_credit": "Sweet Williams Co",
+      "image_source_url": "https://allevents.in/airdrie/small-winter-box-workshop/200030766519055",
+      "unsplash_id": null
+    },
+    "1303": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_06_05_11_43_28.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/tumbletime",
+      "unsplash_id": null
+    },
+    "1304": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/data/feat_img/4302/8546/1754945184.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/littlescientist",
+      "unsplash_id": null
+    },
+    "1305": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_06_08_14_14_49.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/fall--junior-artists",
+      "unsplash_id": null
+    },
+    "1308": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/data/feat_img/4302/8546/1763669509.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/emerging-leaders",
+      "unsplash_id": null
+    },
+    "1310": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_06_26_10_53_51.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/lifewithbaby",
+      "unsplash_id": null
+    },
+    "1317": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_03_09_15_05_04.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/drop-inrhymessongs",
+      "unsplash_id": null
+    },
+    "1319": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_07_20_09_33_34.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/homehangout",
+      "unsplash_id": null
+    },
+    "1322": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_06_08_14_21_09.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/crochetBegin",
+      "unsplash_id": null
+    },
+    "1326": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_03_09_15_05_04.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/drop-inrhymessongs",
+      "unsplash_id": null
+    },
+    "1327": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_03_10_13_27_37.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/creative",
+      "unsplash_id": null
+    },
+    "1330": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_03_10_13_12_02.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/familylego",
+      "unsplash_id": null
+    },
+    "1336": {
+      "kind": "own",
+      "image_url": "https://static1.squarespace.com/static/5e5ea8f504afde4f80979bfe/t/60afe254fca1533a781a3ce0/1624805559539/PCPA+Social+Share.png?format=1500w",
+      "image_credit": "What's On? Events Inc.",
+      "image_source_url": "https://polariscentre.ca/upcoming-events/garth-brooks-tribute",
+      "unsplash_id": null
+    },
+    "1338": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/data/feat_img/4302/8546/1762962603.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/SMARTrecovery",
+      "unsplash_id": null
+    },
+    "1339": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_06_05_10_57_51.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/toddler-times",
+      "unsplash_id": null
+    },
+    "1340": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_03_09_14_37_21.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/drop-incraftykid",
+      "unsplash_id": null
+    },
+    "1341": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_03_10_12_16_44.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/thursdaybabytime",
+      "unsplash_id": null
+    },
+    "1342": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_07_20_14_56_56.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/babble",
+      "unsplash_id": null
+    },
+    "1344": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_07_16_13_54_28.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/good-books-club",
+      "unsplash_id": null
+    },
+    "1345": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_06_16_15_45_27.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/stitches",
+      "unsplash_id": null
+    },
+    "1350": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_07_16_08_58_30.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/HistoiresetBricole",
+      "unsplash_id": null
+    },
+    "1351": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_07_16_09_11_55.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/LEGOenFrancais",
+      "unsplash_id": null
+    },
+    "1359": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/data/feat_img/4302/8546/1763669509.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/emerging-leaders",
+      "unsplash_id": null
+    },
+    "1364": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_30_14_21_42.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/teencouncilseptember",
+      "unsplash_id": null
+    },
+    "1369": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/data/feat_img/4302/8546/1762962603.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/SMARTrecovery",
+      "unsplash_id": null
+    },
+    "1378": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_06_09_36_39.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/slam",
+      "unsplash_id": null
+    },
+    "1383": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/data/feat_img/4302/8546/1762962603.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/SMARTrecovery",
+      "unsplash_id": null
+    },
+    "1395": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/data/feat_img/4302/8546/1762962603.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/SMARTrecovery",
+      "unsplash_id": null
+    },
+    "1402": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_30_14_21_42.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/teencouncilseptember",
+      "unsplash_id": null
+    },
+    "1416": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events3/banners/d274f397c83ae172d2a0f353c7aa7b799619647d37c6c5464fe7cf18a4500dac-rimg-w1200-h675-dc080808-gmir?v=1792691906",
+      "image_credit": "Glitch Gaming Lounge",
+      "image_source_url": "https://allevents.in/airdrie/jg-n-the-district-live-at-glitch/200030881911427",
+      "unsplash_id": null
+    },
+    "1417": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events2/banners/55d38b7ce3959bf19efb3a8076d79a83e2e6e2a07f4164a33ac07564a725961e-rimg-w1200-h675-dc080808-gmir?v=1791979323",
+      "image_credit": "Glitch Gaming Lounge",
+      "image_source_url": "https://allevents.in/airdrie/stompin-john-connor-live-glitch-where-country-meets-rock/200030834532104",
+      "unsplash_id": null
+    },
+    "1418": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events3/banners/93317724b19827026ce6508674a9d4b91991609bd02c21f5143e70ac349c108e-rimg-w1200-h675-dc080808-gmir?v=1792691912",
+      "image_credit": "Glitch Gaming Lounge",
+      "image_source_url": "https://allevents.in/airdrie/diamond-road-live-glitch-90s-2000s-party-hits/200030881912533",
+      "unsplash_id": null
+    },
+    "1419": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events8/banners/0d7d1d53014d15d861e672e9a84ac7e788151949b7ed4833772926bef3bacf2a-rimg-w1200-h675-dc080808-gmir?v=1794749586",
+      "image_credit": "Glitch Gaming Lounge",
+      "image_source_url": "https://allevents.in/airdrie/puttin-on-the-foil-hillbilly-punk-n-roll-glitch-debut/200030881925144",
+      "unsplash_id": null
+    },
+    "1420": {
+      "kind": "own",
+      "image_url": "https://dyn-image.allevents.in/generate-image?v=4&amp;title=Next+Stop+Comedy+at+Glitch+Gaming+Lounge&amp;date=Thu%2C+14+Jan%2C+2027+at+07%3A00+pm&amp;bg=4",
+      "image_credit": "Next Stop Comedy",
+      "image_source_url": "https://allevents.in/airdrie/next-stop-comedy-at-glitch-gaming-lounge/200030858010028",
+      "unsplash_id": null
+    },
+    "1425": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_06_09_36_39.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/slam",
+      "unsplash_id": null
+    },
+    "1431": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_09_02_09_22_04.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/teenhang",
+      "unsplash_id": null
+    },
+    "1436": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events6/banners/3302ca23fc62dac091a5b8f63e70328ff66458b3585d4f1d5ee0457cfede4271-rimg-w1024-h1024-dcf8f8d8-gmir?v=1792691906",
+      "image_credit": "Glitch Gaming Lounge",
+      "image_source_url": "https://allevents.in/airdrie/100-watt-headcase-80s-90s-and-beyond/200030881911327",
+      "unsplash_id": null
+    },
+    "1441": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_30_14_21_42.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/teencouncilseptember",
+      "unsplash_id": null
+    },
+    "1454": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_13_16_13_39.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/teenmovienight",
+      "unsplash_id": null
+    },
+    "1466": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_29_10_58_40.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/emerging",
+      "unsplash_id": null
+    },
+    "1467": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_29_10_58_40.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/emerging",
+      "unsplash_id": null
+    },
+    "1468": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_29_10_58_40.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/emerging",
+      "unsplash_id": null
+    },
+    "1469": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_29_10_58_40.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/emerging",
+      "unsplash_id": null
+    },
+    "1480": {
+      "kind": "own",
+      "image_url": "https://www.airdrie.ca/documents/GP_Skate_with_Santa.jpg",
+      "image_credit": "City of Airdrie",
+      "image_source_url": "https://www.airdrie.ca/index.cfm?serviceID=2556",
+      "unsplash_id": null
+    },
+    "1485": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_30_15_55_59.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/creativetuesdays2027",
+      "unsplash_id": null
+    },
+    "1489": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_08_29_12_16_08.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/sewfun",
+      "unsplash_id": null
+    },
+    "1492": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_30_15_55_59.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/creativetuesdays2027",
+      "unsplash_id": null
+    },
+    "1497": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/data/feat_img/4302/8546/1762962603.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/SMARTrecovery2027",
+      "unsplash_id": null
+    },
+    "1498": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_30_13_26_24.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/LostinSpace",
+      "unsplash_id": null
+    },
+    "1501": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_29_16_19_11.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/Righttorepair",
+      "unsplash_id": null
+    },
+    "1502": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_14_26_13.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/PreschoolStorytime",
+      "unsplash_id": null
+    },
+    "1505": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_20_11_55_47.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/lifewithababy",
+      "unsplash_id": null
+    },
+    "1506": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/data/feat_img/4302/8546/1762962603.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/SMARTrecovery2027",
+      "unsplash_id": null
+    },
+    "1510": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_14_29_32.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/PreKStorytime",
+      "unsplash_id": null
+    },
+    "1513": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_15_00_08.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/LEGO-en-Francais",
+      "unsplash_id": null
+    },
+    "1514": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_14_26_13.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/PreschoolStorytime",
+      "unsplash_id": null
+    },
+    "1515": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_05_10_40_38.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/creativeconnections",
+      "unsplash_id": null
+    },
+    "1517": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_20_11_55_47.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/lifewithababy",
+      "unsplash_id": null
+    },
+    "1520": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_26_05.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/CraftyKids",
+      "unsplash_id": null
+    },
+    "1521": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_43_50.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/rhymes-songs",
+      "unsplash_id": null
+    },
+    "1522": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_05_15_40_54.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/healthstarts",
+      "unsplash_id": null
+    },
+    "1523": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_56_13.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/craftykids2",
+      "unsplash_id": null
+    },
+    "1525": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_43_50.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/rhymes-songs",
+      "unsplash_id": null
+    },
+    "1526": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_14_56_50.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/wiiconnect",
+      "unsplash_id": null
+    },
+    "1527": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_09_14_34_48.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/booksandbrushes",
+      "unsplash_id": null
+    },
+    "1528": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_26_05.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/CraftyKids",
+      "unsplash_id": null
+    },
+    "1529": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_43_11.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/Juniorartists",
+      "unsplash_id": null
+    },
+    "1530": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_43_50.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/rhymes-songs",
+      "unsplash_id": null
+    },
+    "1532": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_43_50.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/rhymes-songs",
+      "unsplash_id": null
+    },
+    "1533": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_14_56_50.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/wiiconnect",
+      "unsplash_id": null
+    },
+    "1557": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_04_14_14_34.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/toddler-time",
+      "unsplash_id": null
+    },
+    "1558": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_04_14_30_44.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/dropintoddlertime",
+      "unsplash_id": null
+    },
+    "1560": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_03_13_13_35.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/calmcurious",
+      "unsplash_id": null
+    },
+    "1562": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_03_10_13_27_37.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/CHM",
+      "unsplash_id": null
+    },
+    "1565": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_06_11_51_41.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/tween",
+      "unsplash_id": null
+    },
+    "1578": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events5/banners/249df9791b2ee148b6290141c319fbe95b491cac1f4d1c1208805d6bbb64c355-rimg-w1200-h600-dcf8f8f8-gmir?v=1794573545",
+      "image_credit": "Airdrie Abilities Centre",
+      "image_source_url": "https://allevents.in/airdrie/aac-2026-christmas-party-at-tandc/100002004204171629",
+      "unsplash_id": null
+    },
+    "1585": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_05_08_12_00.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/monthlymovie",
+      "unsplash_id": null
+    },
+    "1587": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_04_14_14_34.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/toddler-time",
+      "unsplash_id": null
+    },
+    "1592": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events8/banners/2396c13332eb6faeda49f7ac0826de4d00cda9b43892d1d4d857f3003303e170-rimg-w1024-h1536-dce8e8e8-gmir?v=1793603387",
+      "image_credit": "Sweet Williams Co",
+      "image_source_url": "https://allevents.in/airdrie/winter-bulb-workshop/200030951666247",
+      "unsplash_id": null
+    },
+    "1593": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events1/banners/d9e81ba2cd122770cf98fdd91abd3fa3b524b75cad9acc30e9069ba3d450052f-rimg-w1080-h1350-dcd8b868-gmir?v=1793603384",
+      "image_credit": "Sweet Williams Co",
+      "image_source_url": "https://allevents.in/airdrie/large-winter-box/200030951665845",
+      "unsplash_id": null
+    },
+    "1594": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events2/banners/ceda105be43f574bf48de7b873a7381f743debd576188d7b30d0cee873e57494-rimg-w1200-h600-dc181818-gmir.jpg?v=1793997973",
+      "image_credit": "Event organizer",
+      "image_source_url": "https://allevents.in/airdrie/rat-taxidermy-workshop/100002004263323554",
+      "unsplash_id": null
+    },
+    "1597": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_04_14_42_12.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/homeschool-hangout",
+      "unsplash_id": null
+    },
+    "1598": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_04_14_10_06.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/family-lego",
+      "unsplash_id": null
+    },
+    "1599": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_06_05_11_43_28.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/tumbletime1",
+      "unsplash_id": null
+    },
+    "1604": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events3/banners/d9ee99ef5039d419d630f9abb86272ef938c5f90fc2626be37046752445dd7ce-rimg-w1200-h857-dc181818-gmir?v=1794107057",
+      "image_credit": "Megan's Rescue Efforts Society",
+      "image_source_url": "https://allevents.in/airdrie/santa-photos-coopers-crossing-pet-valu/200030996916417",
+      "unsplash_id": null
+    },
+    "1608": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_09_14_34_48.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/booksandbrushes",
+      "unsplash_id": null
+    },
+    "1609": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/data/feat_img/4302/8546/1762962603.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/SMARTrecovery2027",
+      "unsplash_id": null
+    },
+    "1611": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_03_10_13_27_37.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/CHM",
+      "unsplash_id": null
+    },
+    "1614": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_14_29_32.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/PreKStorytime",
+      "unsplash_id": null
+    },
+    "1620": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_06_11_51_41.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/tween",
+      "unsplash_id": null
+    },
+    "1623": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_29_16_19_11.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/Righttorepair",
+      "unsplash_id": null
+    },
+    "1627": {
+      "kind": "own",
+      "image_url": "https://www.airdrie.ca/documents/View_of_the_amphitheater_pathway_and_creek_in_Airdries_Nose_Creek_Park.jpg",
+      "image_credit": "City of Airdrie",
+      "image_source_url": "https://www.airdrie.ca/index.cfm?serviceID=2856",
+      "unsplash_id": null
+    },
+    "1628": {
+      "kind": "own",
+      "image_url": "https://www.airdrie.ca/documents/Snap_a_pic_with_Santa.jpg",
+      "image_credit": "City of Airdrie",
+      "image_source_url": "https://www.airdrie.ca/index.cfm?serviceID=2574",
+      "unsplash_id": null
+    },
+    "1629": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events6/banners/cf7c56e97056a0b218b85dca35a7ec37a37007323eae177847b71e01e50fbe2e-rimg-w1080-h1350-dc688878-gmir?v=1794573527",
+      "image_credit": "The Sparrows Table Airdrie",
+      "image_source_url": "https://allevents.in/airdrie/christmas-shoppe/200031040383247",
+      "unsplash_id": null
+    },
+    "1630": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events6/banners/cf7c56e97056a0b218b85dca35a7ec37a37007323eae177847b71e01e50fbe2e-rimg-w1080-h1350-dc688878-gmir?v=1794573527",
+      "image_credit": "The Sparrows Table Airdrie",
+      "image_source_url": "https://allevents.in/airdrie/christmas-shoppe/200031040383247",
+      "unsplash_id": null
+    },
+    "1631": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events6/banners/cf7c56e97056a0b218b85dca35a7ec37a37007323eae177847b71e01e50fbe2e-rimg-w1080-h1350-dc688878-gmir?v=1794573527",
+      "image_credit": "The Sparrows Table Airdrie",
+      "image_source_url": "https://allevents.in/airdrie/christmas-shoppe/200031040383247",
+      "unsplash_id": null
+    },
+    "1632": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events6/banners/cf7c56e97056a0b218b85dca35a7ec37a37007323eae177847b71e01e50fbe2e-rimg-w1080-h1350-dc688878-gmir?v=1794573527",
+      "image_credit": "The Sparrows Table Airdrie",
+      "image_source_url": "https://allevents.in/airdrie/christmas-shoppe/200031040383247",
+      "unsplash_id": null
+    },
+    "1635": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_07_16_08_58_30.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/Histoire-et-Bricolage",
+      "unsplash_id": null
+    },
+    "1637": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_15_00_08.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/LEGO-en-Francais",
+      "unsplash_id": null
+    },
+    "1638": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_04_14_14_34.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/toddler-time",
+      "unsplash_id": null
+    },
+    "1639": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_14_26_13.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/PreschoolStorytime",
+      "unsplash_id": null
+    },
+    "1640": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_04_14_30_44.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/dropintoddlertime",
+      "unsplash_id": null
+    },
+    "1641": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_26_05.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/CraftyKids",
+      "unsplash_id": null
+    },
+    "1645": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_20_11_55_47.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/lifewithababy",
+      "unsplash_id": null
+    },
+    "1646": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_43_50.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/rhymes-songs",
+      "unsplash_id": null
+    },
+    "1647": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_04_14_10_06.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/family-lego",
+      "unsplash_id": null
+    },
+    "1648": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_56_13.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/craftykids2",
+      "unsplash_id": null
+    },
+    "1649": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_06_05_11_43_28.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/tumbletime1",
+      "unsplash_id": null
+    },
+    "1652": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_43_50.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/rhymes-songs",
+      "unsplash_id": null
+    },
+    "1653": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_14_56_50.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/wiiconnect",
+      "unsplash_id": null
+    },
+    "1654": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_09_14_34_48.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/booksandbrushes",
+      "unsplash_id": null
+    },
+    "1659": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/data/feat_img/4302/8546/1762962603.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/SMARTrecovery2027",
+      "unsplash_id": null
+    },
+    "1661": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_03_10_13_27_37.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/CHM",
+      "unsplash_id": null
+    },
+    "1665": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events3/banners/728c91cd5f1817d8c4e9638352953eea927b6c107cb3840d46b20b8e8cf4232b-rimg-w1200-h675-dc080808-gmir.jpg?v=1793998143",
+      "image_credit": "The Church of Jesus Christ of Latter-day Saints",
+      "image_source_url": "https://allevents.in/airdrie/airdrie-stake-carol-festival/100002004356569455",
+      "unsplash_id": null
+    },
+    "1666": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events4/banners/46fdae89340153a776b27722d7e523381c670c7b4e0eab95ac72da8b3ab23a32-rimg-w1200-h800-dcf8f8e8-gmir.jpg?v=1794882670",
+      "image_credit": "RMD Life",
+      "image_source_url": "https://allevents.in/airdrie/south-asian-community-ramadan-markat/100002004856361346",
+      "unsplash_id": null
+    },
+    "1667": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events7/banners/f9bc5453cec8fb6698e3273b5987ed79964c7a0879223d27bd53b386e124c223-rimg-w1200-h1553-dcf8f8f8-gmir?v=1794573517",
+      "image_credit": "Dotable Mandalas",
+      "image_source_url": "https://allevents.in/airdrie/airdrie-frozen-theme-dot-painting-workshop-for-rock-candle-holder-or-a-mug/200031040382638",
+      "unsplash_id": null
+    },
+    "1669": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_14_29_32.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/PreKStorytime",
+      "unsplash_id": null
+    },
+    "1674": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events7/banners/769dcf45a322bb908cf042115c211c9f80f06f0f758205b2d1fc2526f7e7baf7-rimg-w1200-h630-dc184838-gmir.jpg?v=1793997989",
+      "image_credit": "Where Memories Are Made",
+      "image_source_url": "https://allevents.in/airdrie/pearl-and-resin-angel-workshop/100002004434791419",
+      "unsplash_id": null
+    },
+    "1676": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events7/banners/208c8559875abafa393d3a62f4a0e5294ab8e737737827ea429b244f57825aaf-rimg-w768-h1376-dcf8e8c8-gmir?v=1794691865",
+      "image_credit": "Royal Canadian Legion Branch #288",
+      "image_source_url": "https://allevents.in/airdrie/veterans-coffee-hour/200031049095105",
+      "unsplash_id": null
+    },
+    "1682": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_06_11_51_41.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/tween",
+      "unsplash_id": null
+    },
+    "1684": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_07_20_11_27_46.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/fallteenhangout",
+      "unsplash_id": null
+    },
+    "1686": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_07_16_08_58_30.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/Histoire-et-Bricolage",
+      "unsplash_id": null
+    },
+    "1688": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_15_00_08.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/LEGO-en-Francais",
+      "unsplash_id": null
+    },
+    "1689": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_04_14_14_34.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/toddler-time",
+      "unsplash_id": null
+    },
+    "1690": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_14_26_13.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/PreschoolStorytime",
+      "unsplash_id": null
+    },
+    "1691": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_04_14_30_44.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/dropintoddlertime",
+      "unsplash_id": null
+    },
+    "1692": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_26_05.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/CraftyKids",
+      "unsplash_id": null
+    },
+    "1693": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_43_11.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/Juniorartists",
+      "unsplash_id": null
+    },
+    "1694": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_29_10_58_40.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/emerging",
+      "unsplash_id": null
+    },
+    "1697": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events3/banners/c3c36b37083f5a556f14969ca3374ed01411f351c489cc0fc580abb36a6e877e-rimg-w1200-h801-dc080808-gmir.jpg?v=1793357709",
+      "image_credit": "Next Stop Comedy",
+      "image_source_url": "https://allevents.in/airdrie/next-stop-comedy-at-glitch-gaming-lounge-airdrie-ab/100001985591251885",
+      "unsplash_id": null
+    },
+    "1699": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events6/banners/30d7c1aec69c0ec1e28b3e9733fb040c140af4cb93da4557a4cf208328be6e94-rimg-w1200-h444-dc381808-gmir?v=1795279324",
+      "image_credit": "Kinder Artists",
+      "image_source_url": "https://allevents.in/airdrie/gingerbread-literacy-week/200031092309104",
+      "unsplash_id": null
+    },
+    "1700": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_20_11_55_47.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/lifewithababy",
+      "unsplash_id": null
+    },
+    "1702": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_43_50.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/rhymes-songs",
+      "unsplash_id": null
+    },
+    "1703": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_04_14_42_12.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/homeschool-hangout",
+      "unsplash_id": null
+    },
+    "1709": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_04_14_10_06.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/family-lego",
+      "unsplash_id": null
+    },
+    "1711": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_06_05_11_43_28.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/tumbletime1",
+      "unsplash_id": null
+    },
+    "1713": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_43_50.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/rhymes-songs",
+      "unsplash_id": null
+    },
+    "1714": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_14_56_50.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/wiiconnect",
+      "unsplash_id": null
+    },
+    "1715": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events7/banners/7c7b68b45de98acbdd05473f941be9b7e76ceb6b76d18934ad8b104b39f7f1b1-rimg-w1200-h675-dcc83838-gmir.jpg?v=1795476068",
+      "image_credit": "Kingdom City Church",
+      "image_source_url": "https://allevents.in/airdrie/christmas-dinner-at-the-table/100002004785169409",
+      "unsplash_id": null
+    },
+    "1720": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events3/banners/76dd6849a8bf8caa5d3850d3d9018d3fefb56efaf7035467acd78dbb4ec2b710-rimg-w1200-h600-dc081848-gmir.png?v=1795781829",
+      "image_credit": "Nailed It Events Inc.",
+      "image_source_url": "https://allevents.in/airdrie/voices-of-airdrie-rising-together/100002005100334075",
+      "unsplash_id": null
+    },
+    "1721": {
+      "kind": "own",
+      "image_url": "https://www.airdrie.ca/documents/Comm_DevPurple_and_blue_illustration_of_orange_and_white_fireworks.jpg",
+      "image_credit": "City of Airdrie",
+      "image_source_url": "https://www.airdrie.ca/index.cfm?serviceID=2374",
+      "unsplash_id": null
+    },
+    "1722": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/data/feat_img/4302/8546/1762962603.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/SMARTrecovery2027",
+      "unsplash_id": null
+    },
+    "1724": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_03_10_13_27_37.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/CHM",
+      "unsplash_id": null
+    },
+    "1727": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_14_29_32.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/PreKStorytime",
+      "unsplash_id": null
+    },
+    "1729": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_30_14_21_42.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/teencouncilseptember",
+      "unsplash_id": null
+    },
+    "1736": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_07_16_08_58_30.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/Histoire-et-Bricolage",
+      "unsplash_id": null
+    },
+    "1738": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_15_00_08.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/LEGO-en-Francais",
+      "unsplash_id": null
+    },
+    "1739": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_04_14_14_34.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/toddler-time",
+      "unsplash_id": null
+    },
+    "1741": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events1/banners/f632cf0219caecaeea5257358f9cca195d0df6405089857ef85cd71481ebacb2-rimg-w960-h503-dc080808-gmir?v=1795784955",
+      "image_credit": "Airdrie Festival of Lights Society",
+      "image_source_url": "https://allevents.in/airdrie/home-for-the-holidays-well-leave-the-lights-on/200031152084315",
+      "unsplash_id": null
+    },
+    "1743": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events9/banners/c725af90c5bde40449313b1d6fda313ec393acfa43b632e0d65896238664ad01-rimg-w746-h960-dcf8f8f8-gmir?v=1796004249",
+      "image_credit": "Welcoming Airdrie",
+      "image_source_url": "https://allevents.in/airdrie/welcoming-airdrie-community-connection-series/200031171574910",
+      "unsplash_id": null
+    },
+    "1744": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events8/banners/a51de627bcb1b346c2e8e71c79b21c31b2d925ad2b4ad04da2c706f48e9d3629-rimg-w851-h315-dcf8f8f8-gmir?v=1795863711",
+      "image_credit": "FallCon",
+      "image_source_url": "https://allevents.in/airdrie/fallcon-presents-airdrie-board-game-day-airdrie-public-libary/200031159741151",
+      "unsplash_id": null
+    },
+    "1745": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events6/banners/dce372696e89e842e41b53df9ccc639cb53550593f0112e948ef43037882d7e5-rimg-w851-h315-dc080828-gmir?v=1795863711",
+      "image_credit": "Hag of The Holler",
+      "image_source_url": "https://allevents.in/airdrie/tarot-nights/200031159741251",
+      "unsplash_id": null
+    },
+    "1746": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events5/banners/a1483f218cdc9d56393b89bc6db7e4ace8ade4999b9a65b4b686df5ddf5bc2ce-rimg-w960-h720-dc080808-gmir?v=1795784959",
+      "image_credit": "Balzac Craft Brewing Company",
+      "image_source_url": "https://allevents.in/airdrie/xmas-eve-with-lifzgood-acoustic-at-balzac-craft-brewing-company/200031152085019",
+      "unsplash_id": null
+    },
+    "1747": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_14_26_13.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/PreschoolStorytime",
+      "unsplash_id": null
+    },
+    "1749": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_26_05.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/CraftyKids",
+      "unsplash_id": null
+    },
+    "1752": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_29_11_17_43.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/emergingl",
+      "unsplash_id": null
+    },
+    "1753": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_20_11_55_47.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/lifewithababy",
+      "unsplash_id": null
+    },
+    "1756": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events5/banners/ce78826605fd54f162b157ca3a7b9484f0662aaf1b41b3b29cedbdb03e1b2d72-rimg-w960-h540-dc080808-gmir?v=1795771224",
+      "image_credit": "Glitch Gaming Lounge",
+      "image_source_url": "https://allevents.in/airdrie/midnight-masquerade-new-years-eve-2026-joyride-live/200031149179925",
+      "unsplash_id": null
+    },
+    "1758": {
+      "kind": "own",
+      "image_url": "https://jumpcomedy.b-cdn.net/waffle/uploads/qsCd-Misfits.png?width=1200",
+      "image_credit": "Comedy Misfits",
+      "image_source_url": "https://www.jumpcomedy.com/e/comedy-misfits-airdrie-observe-andrea/",
+      "unsplash_id": null
+    },
+    "1760": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_43_50.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/rhymes-songs",
+      "unsplash_id": null
+    },
+    "1761": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_05_15_40_22.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/blackhistory",
+      "unsplash_id": null
+    },
+    "1762": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_30_15_55_59.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/creativetuesdays2027",
+      "unsplash_id": null
+    },
+    "1769": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_03_13_13_35.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/calmcurious",
+      "unsplash_id": null
+    },
+    "1770": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_05_08_12_00.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/monthlymovie",
+      "unsplash_id": null
+    },
+    "1771": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_06_09_36_39.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/slam",
+      "unsplash_id": null
+    },
+    "1774": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_43_50.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/rhymes-songs",
+      "unsplash_id": null
+    },
+    "1775": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_14_56_50.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/wiiconnect",
+      "unsplash_id": null
+    },
+    "1779": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events8/banners/dafacdb202250ab5448e3452ecc943e828291817f03c1f72e9b635c6c40b2877-rimg-w1200-h675-dc0858a8-gmir?v=1795499571",
+      "image_credit": "Highland Primary Care Network",
+      "image_source_url": "https://allevents.in/airdrie/diabetes-basics/200031114657651",
+      "unsplash_id": null
+    },
+    "1780": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events6/banners/71c7605c248966c0cfcab1a3c767646c43ec54906d54fba5bd70b9210a5ff040-rimg-w960-h540-dc0848a8-gmir?v=1796142675",
+      "image_credit": "Highland Primary Care Network",
+      "image_source_url": "https://allevents.in/airdrie/menopause-myths-and-truths/200031184994115",
+      "unsplash_id": null
+    },
+    "1781": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events7/banners/02ff7db0-e64b-11f1-b8a0-65efcc089f98-rimg-w800-h800-dcf8f8e8-gmir.jpg?v=1795334527",
+      "image_credit": "Event organizer",
+      "image_source_url": "https://allevents.in/airdrie/isa-and-maryam-as/4700031095768007",
+      "unsplash_id": null
+    },
+    "1782": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events8/banners/d90827fdc28379c0cb7af15959c0fba0aa52c2375d8e63b9ce905d0f29451946-rimg-w1200-h1574-dcf8e8d8-gmir?v=1791148362",
+      "image_credit": "Sweet Williams Co",
+      "image_source_url": "https://allevents.in/airdrie/christmas-trees-and-ornaments-workshop/200030776763742",
+      "unsplash_id": null
+    },
+    "1783": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events6/banners/e27f69f78386ebf81edc6a6c295d6ef574cda032617dc1ee01e1ded6fa2e6c71-rimg-w1200-h1200-dcf8f8d8-gmir?v=1795499568",
+      "image_credit": "Event organizer",
+      "image_source_url": "https://allevents.in/airdrie/soul-float/200031114657148",
+      "unsplash_id": null
+    },
+    "1788": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/data/feat_img/4302/8546/1762962603.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/SMARTrecovery2027",
+      "unsplash_id": null
+    },
+    "1790": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_03_10_13_27_37.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/CHM",
+      "unsplash_id": null
+    },
+    "1794": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_14_26_13.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/PreschoolStorytime",
+      "unsplash_id": null
+    },
+    "1797": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_05_07_46_09.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/houseplant",
+      "unsplash_id": null
+    },
+    "1799": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_06_11_51_41.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/tween",
+      "unsplash_id": null
+    },
+    "1800": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_07_20_11_27_46.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/fallteenhangout",
+      "unsplash_id": null
+    },
+    "1801": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_29_16_19_11.png",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/Righttorepair",
+      "unsplash_id": null
+    },
+    "1805": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_20_11_55_47.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/lifewithababy",
+      "unsplash_id": null
+    },
+    "1806": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_02_13_43_50.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/rhymes-songs",
+      "unsplash_id": null
+    },
+    "1807": {
+      "kind": "own",
+      "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_11_04_14_42_12.jpg",
+      "image_credit": "Airdrie Public Library",
+      "image_source_url": "https://bookings.yourapl.ca/calendar/programs/homeschool-hangout",
+      "unsplash_id": null
+    },
+    "1809": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events10/banners/e24b8f934e40786fc37c910f47b0a3e75e59ff6b439ef80aa92fb9e096133fce-rimg-w1024-h635-dcf8f8f8-gmir?v=1796218916",
+      "image_credit": "Airdrie's Awesome Run & Walk Club",
+      "image_source_url": "https://allevents.in/airdrie/holiday-glow-night-run-and-walk/200031192800756",
+      "unsplash_id": null
+    },
+    "1810": {
+      "kind": "own",
+      "image_url": "https://cdn-az.allevents.in/events6/banners/be964463872df8df0c5997bd817b14b9094c6b15ee77a69f51d1e73edbb82412-rimg-w1200-h600-dc08f828-gmir?v=1795863731",
+      "image_credit": "Riverside Worship Ministries",
+      "image_source_url": "https://allevents.in/airdrie/riverside-worship-service/200031159743014",
+      "unsplash_id": null
+    }
+  }
+}
