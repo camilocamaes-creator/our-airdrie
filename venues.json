@@ -1,0 +1,234 @@
+{
+  "generated": "2026-12-07T17:45:53.515Z",
+  "source": "OpenStreetMap Nominatim",
+  "venues": {
+    "Airdrie Public Library": {
+      "lat": 51.285799,
+      "lng": -114.014302,
+      "label": "Airdrie Public Library",
+      "address": "805 Main Street S, Airdrie, AB T4B 3M2",
+      "query": "Airdrie Public Library (amenity=library POI)"
+    },
+    "Bert Church LIVE Theatre": {
+      "lat": 51.283443,
+      "lng": -113.992248,
+      "label": "Bert Church LIVE Theatre",
+      "address": "1000 East Lake Boulevard NE, Airdrie, AB T4A 2A1",
+      "query": "1000 East Lake Boulevard NE, Airdrie, Alberta, Canada"
+    },
+    "Atlas Brewing": {
+      "lat": 51.268913,
+      "lng": -113.9934,
+      "label": "Atlas Brewing",
+      "address": "2000 Market St #100, Airdrie, AB T4A 0R8",
+      "query": "2000 Market St #100, Airdrie, Alberta, Canada"
+    },
+    "Glitch Gaming Lounge": {
+      "lat": 51.259267,
+      "lng": -113.998884,
+      "label": "Glitch Gaming Lounge",
+      "address": "127 Kingsview Rd SE, Airdrie, AB T4A 0A8",
+      "query": "127 Kingsview Rd SE, Airdrie, Alberta, Canada"
+    },
+    "Inspire": {
+      "lat": 51.285799,
+      "lng": -114.014302,
+      "label": "Inspire",
+      "address": "805 Main Street S, Airdrie, AB T4B 3M2",
+      "query": "Inspire / Airdrie Public Library (amenity=library POI)"
+    },
+    "Town and Country Centre": {
+      "lat": 51.297339,
+      "lng": -114.005185,
+      "label": "Town and Country Centre",
+      "address": "275 Jensen Dr NE, Airdrie, AB",
+      "query": "275 Jensen Dr NE, Airdrie, Alberta, Canada"
+    },
+    "Oxygen Yoga & Fitness Airdrie": {
+      "lat": 51.288517,
+      "lng": -114.02475,
+      "label": "Oxygen Yoga & Fitness Airdrie",
+      "address": "403 MacKenzie Way SW #7130, Airdrie, AB",
+      "query": "403 MacKenzie Way SW #7130, Airdrie, Alberta, Canada"
+    },
+    "Inspire (Airdrie Library) front doors": {
+      "lat": 51.285799,
+      "lng": -114.014302,
+      "label": "Inspire (Airdrie Library) front doors",
+      "address": "805 Main St S, Airdrie, AB T4B 3M2",
+      "query": "805 Main St S, Airdrie, Alberta, Canada"
+    },
+    "Airdrie Arenas": {
+      "lat": 51.285721,
+      "lng": -113.99861,
+      "label": "Airdrie Arenas",
+      "address": "200 East Lake Crescent, Airdrie, AB",
+      "query": "200 East Lake Crescent, Airdrie, Alberta, Canada"
+    },
+    "Ron Ebbesen Arena": {
+      "lat": 51.285067,
+      "lng": -113.999093,
+      "label": "Ron Ebbesen Arena",
+      "address": "200 East Lake Crescent NE, Airdrie, AB",
+      "query": "200 East Lake Crescent NE, Airdrie, Alberta, Canada"
+    },
+    "Genesis Place": {
+      "lat": 51.284978,
+      "lng": -113.993381,
+      "label": "Genesis Place",
+      "address": "800 East Lake Blvd NE, Airdrie, AB T4A 2K9",
+      "query": "800 East Lake Blvd NE, Airdrie, Alberta, Canada"
+    },
+    "Highland Primary Care Network": {
+      "lat": 51.290856,
+      "lng": -114.016171,
+      "label": "Highland Primary Care Network",
+      "address": "#101, 217 Centre Avenue, Airdrie, AB",
+      "query": "#101, 217 Centre Avenue, Airdrie, Alberta, Canada"
+    },
+    "Pet Valu Cooper's Crossing": {
+      "lat": 51.271202,
+      "lng": -114.027018,
+      "label": "Pet Valu Cooper's Crossing",
+      "address": "1001-401 Coopers Blvd SW, Airdrie, AB",
+      "query": "1001-401 Coopers Blvd SW, Airdrie, Alberta, Canada"
+    },
+    "Kingdom City Church": {
+      "lat": 51.279163,
+      "lng": -114.005253,
+      "label": "Kingdom City Church",
+      "address": "1604 Summerfield Blvd SE, Airdrie, AB T4B 1C7",
+      "query": "1604 Summerfield Blvd SE, Airdrie, Alberta, Canada"
+    },
+    "Chinook Winds Regional Park": {
+      "lat": 51.265898,
+      "lng": -114.037823,
+      "label": "Chinook Winds Regional Park",
+      "address": "2853 Chinook Winds Dr SW, Airdrie, AB T4B 5J6",
+      "query": "2853 Chinook Winds Dr SW, Airdrie, Alberta, Canada"
+    },
+    "Soleil Chiropractic & Wellness": {
+      "lat": 51.304382,
+      "lng": -114.010762,
+      "label": "Soleil Chiropractic & Wellness",
+      "address": "44 Gateway Drive NE, Airdrie, AB T4B 0J6",
+      "query": "44 Gateway Drive NE, Airdrie, Alberta, Canada"
+    },
+    "Nose Creek Park": {
+      "lat": 51.281052,
+      "lng": -114.01214,
+      "label": "Nose Creek Park",
+      "address": "Nose Creek Park (east side of the CPKC tracks), Airdrie, AB",
+      "query": "Nose Creek Park, Airdrie, Alberta, Canada"
+    },
+    "Nose Creek Valley Museum": {
+      "lat": 51.277762,
+      "lng": -114.014084,
+      "label": "Nose Creek Valley Museum",
+      "address": "1701 Main Street SW, Airdrie, AB",
+      "query": "Nose Creek Valley Museum, Airdrie, Alberta, Canada"
+    },
+    "Balzac Craft Brewing Company": {
+      "lat": 51.25779,
+      "lng": -114.023163,
+      "label": "Balzac Craft Brewing Company",
+      "address": "#306, 401 Coopers Blvd, Airdrie, AB T4B 4J3",
+      "query": "Balzac Craft Brewing Company, Airdrie, Alberta, Canada"
+    },
+    "Canalta Hotel": {
+      "lat": 51.286869,
+      "lng": -113.998133,
+      "label": "Canalta Hotel",
+      "address": "191 East Lake Crescent NE, Airdrie, AB T4A 2H7",
+      "query": "191 East Lake Crescent NE, Airdrie, Alberta, Canada"
+    },
+    "The Church of Jesus Christ of Latter-day Saints": {
+      "lat": 51.301062,
+      "lng": -114.040218,
+      "label": "The Church of Jesus Christ of Latter-day Saints",
+      "address": "900 Reunion Gateway NW, Airdrie, AB T4B 0H1",
+      "query": "900 Reunion Gateway NW, Airdrie, Alberta, Canada"
+    },
+    "Atlas Brewing Airdrie": {
+      "lat": 51.268913,
+      "lng": -113.9934,
+      "label": "Atlas Brewing Airdrie",
+      "address": "2000 Market St SE #100, Airdrie, AB",
+      "query": "2000 Market St SE #100, Airdrie, Alberta, Canada"
+    },
+    "Where Memories Are Made": {
+      "lat": 51.28696,
+      "lng": -114.04279,
+      "label": "Where Memories Are Made",
+      "address": "201 Sagewood Landing SW, Airdrie, AB",
+      "query": "201 Sagewood Landing SW, Airdrie, Alberta, Canada"
+    },
+    "Royal Canadian Legion Branch #288": {
+      "lat": 51.292756,
+      "lng": -114.024679,
+      "label": "Royal Canadian Legion Branch #288",
+      "address": "132 1 Ave NW, Airdrie, AB",
+      "query": "132 1 Ave NW, Airdrie, Alberta, Canada"
+    },
+    "Lil Bettas Swim School": {
+      "lat": 51.2665,
+      "lng": -114.002633,
+      "label": "Lil Bettas Swim School",
+      "address": "130 Sierra Springs Dr SE, Airdrie, AB T4B 3G6",
+      "query": "130 Sierra Springs Dr SE, Airdrie, Alberta, Canada"
+    },
+    "Inspire - Presenter Space": {
+      "lat": 51.285799,
+      "lng": -114.014302,
+      "label": "Inspire - Presenter Space",
+      "address": "805 Main St S, Airdrie, AB",
+      "query": "805 Main St S, Airdrie, Alberta, Canada"
+    },
+    "Elements Dance Co.": {
+      "lat": 51.307,
+      "lng": -114.00412,
+      "label": "Elements Dance Co.",
+      "address": "1021-521 Gateway Road NE, Airdrie, AB",
+      "query": "Elements Dance Co., Airdrie, Alberta, Canada"
+    },
+    "525 Restaurant, Woodside Golf Course": {
+      "lat": 51.296758,
+      "lng": -114.035439,
+      "label": "525 Restaurant, Woodside Golf Course",
+      "address": "525 Woodside Drive NW, Airdrie, AB T4B 2C6",
+      "query": "525 Woodside Drive NW, Airdrie, Alberta, Canada"
+    },
+    "Polaris Centre": {
+      "lat": 51.199674,
+      "lng": -113.961983,
+      "label": "Polaris Centre",
+      "address": "261051 Wagon Wheel View, Rocky View County, Alberta",
+      "query": "261051 Wagon Wheel View, Rocky View County, Alberta, Canada"
+    },
+    "Sweet Williams Co": {
+      "lat": 51.260722,
+      "lng": -113.994365,
+      "label": "Sweet Williams Co",
+      "address": "2920 Kingsview Boulevard SE, Airdrie, Alberta",
+      "query": "2920 Kingsview Boulevard SE, Airdrie, Alberta, Canada"
+    }
+  },
+  "misses": [
+    {
+      "venue": "Old United Church",
+      "count": 4,
+      "address": "216 First Ave NE, Airdrie, AB"
+    },
+    {
+      "venue": "Nose Creek Regional Park",
+      "count": 4,
+      "address": "Nose Creek Regional Park, Airdrie, AB"
+    },
+    {
+      "venue": "Ed Eggerer Athletic Field",
+      "count": 1,
+      "address": ""
+    }
+  ],
+  "skipped": []
+}
