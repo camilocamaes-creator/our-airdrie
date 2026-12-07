@@ -1,0 +1,5 @@
+{
+  "generated": "2026-12-07",
+  "note": "Sponsored 'Local spotlight' listings, managed in the CRM (sponsors.html). placement: 'home' (homepage slot), 'directory' (directory results sidebar), or 'all' (both). Dates are YYYY-MM-DD in Mountain time; blank start/end means always active. When no sponsor is active for a slot, the slot is hidden. Fields per entry: business_name, category, blurb, url, phone, placement, start, end, business_id (optional).",
+  "sponsors": []
+}
