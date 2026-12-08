@@ -1,0 +1,50 @@
+{
+  "period": "December 2026",
+  "updated": "December 1, 2026",
+  "expires": "2026-12-31",
+  "url": "https://www.ourairdrie.ca/volunteer",
+  "roles": [
+    {
+      "role": "Santa Claus Parade",
+      "org": "",
+      "tag": "December 5 · Main Street",
+      "youth": true,
+      "date": "2026-12-05"
+    },
+    {
+      "role": "Airdrie Festival of Lights",
+      "org": "",
+      "tag": "Seasonal",
+      "youth": true,
+      "date": null
+    },
+    {
+      "role": "The Christmas Shoppe",
+      "org": "The Sparrow’s Table",
+      "tag": "Through December",
+      "youth": true,
+      "date": null
+    },
+    {
+      "role": "Board Treasurer & Board Secretary",
+      "org": "Volunteer Airdrie",
+      "tag": "Ongoing · Board role",
+      "youth": false,
+      "date": null
+    },
+    {
+      "role": "Board Secretary & Vice-Chair",
+      "org": "Airdrie Urban Farm Collective",
+      "tag": "Ongoing · Board role",
+      "youth": false,
+      "date": null
+    },
+    {
+      "role": "Cross-Country Skiing",
+      "org": "Airdrie Special Olympics",
+      "tag": "Saturday mornings · Seasonal",
+      "youth": false,
+      "date": null
+    }
+  ]
+}
