@@ -15,7 +15,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..700&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{--navy:#173445;--blue:#1E5677;--orange:#E07A4F;--deepO:#D2683C;--gold:#E7A15E;--cream:#FBF7F0;--page:#EAE3D6;--ink:#22302E;--body:#46544F;--mute:#7B847F;--border:#EAE2D3}
+  :root{--navy:#173445;--blue:#1E5677;--orange:#E07A4F;--deepO:#D2683C;--gold:#E7A15E;--cream:#FBF7F0;--page:#EAE3D6;--ink:#22302E;--body:#46544F;--mute:#5C665F;--border:#EAE2D3;--orangeT:#BE5530}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
   *{box-sizing:border-box;margin:0;padding:0}
   body{background:var(--page);color:var(--body);font-family:'Hanken Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
   a{color:var(--blue);text-decoration:none}
@@ -28,7 +29,7 @@
   nav.main{margin-left:auto;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center}
   nav.main a{color:#CBDBE3;font-size:14.5px;font-weight:600;padding:4px 2px;border-bottom:2px solid transparent}
   nav.main a:hover{color:#fff}
-  nav.main a.on{color:#fff;border-bottom-color:var(--orange)}
+  nav.main a.on{color:#fff;border-bottom-color:#A8491F}
   /* hero band */
   .hero{background:var(--navy);color:#fff;padding:30px 0 40px}
   .hero .in{max-width:1040px;margin:0 auto;padding:0 20px}
@@ -38,7 +39,7 @@
   .hero .upd{color:#9FB8C4;font-size:13px;margin-top:14px}
   /* sponsor */
   .sponsor{background:#fff;border:1px solid var(--border);border-left:5px solid var(--orange);border-radius:14px;padding:16px 20px;margin:-22px 0 22px;position:relative;box-shadow:0 10px 26px rgba(23,52,69,.08)}
-  .sp-label{color:var(--deepO);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+  .sp-label{color:#A8491F;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
   .sp-name{font-family:'Bricolage Grotesque';color:var(--navy);font-size:19px;font-weight:700;margin:4px 0 2px}
   .sp-tag{color:var(--body);font-size:14px}
   .sp-link{display:inline-block;margin-top:6px;color:var(--blue);font-weight:700;font-size:13.5px}
@@ -52,19 +53,19 @@
   .role .num{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font-family:'Bricolage Grotesque';font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;margin-top:2px}
   .rbody{flex:1;min-width:0}
   .rtitle{font-family:'Bricolage Grotesque';color:var(--navy);font-size:19px;font-weight:700;line-height:1.2;margin:0}
-  .rorg{color:var(--deepO);font-weight:600;font-size:13.5px;margin:2px 0 0}
+  .rorg{color:#A8491F;font-weight:600;font-size:13.5px;margin:2px 0 0}
   .rdesc{color:var(--body);font-size:14.5px;line-height:1.55;margin:9px 0 12px}
   .pills{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:14px}
   .pill{display:inline-block;font-size:12px;padding:3px 11px;border-radius:999px;line-height:1.5}
   .btns{display:flex;flex-wrap:wrap;gap:10px}
   .btn{font-weight:700;font-size:14px;padding:10px 18px;border-radius:11px;display:inline-block}
-  .btn-primary{background:var(--orange);color:#fff}
+  .btn-primary{background:var(--orangeT);color:#fff}
   .btn-primary:hover{background:var(--deepO)}
   .btn-ghost{background:#fff;color:var(--navy);border:1.5px solid #D7E0E7}
   .btn-ghost:hover{border-color:var(--navy)}
   .email-addr{font-size:12.5px;color:var(--mute);margin-top:9px}
   .email-addr a{color:var(--blue)}
-  .pill-passed{background:#F1EDE6;color:#9A8E7C;border:1px solid #E6DECF}
+  .pill-passed{background:#F1EDE6;color:#6E665A;border:1px solid #E6DECF}
   .empty{display:none;background:#fff;border:1px dashed var(--border);border-radius:14px;padding:26px;text-align:center;color:var(--mute)}
   /* coming soon (expiry) */
   #expired{display:none;background:#fff;border:1px solid var(--border);border-radius:16px;padding:34px 24px;text-align:center;margin-top:8px}
@@ -74,7 +75,7 @@
   .more{background:var(--navy);color:#fff;border-radius:18px;padding:26px 24px;margin-top:30px}
   .more h2{font-family:'Bricolage Grotesque';font-size:22px;margin-bottom:8px}
   .more p{color:#CBDBE3;font-size:14.5px;margin-bottom:6px}
-  .more .cta{display:inline-block;background:var(--orange);color:#fff;font-weight:700;font-size:15px;padding:12px 22px;border-radius:11px;margin-top:10px}
+  .more .cta{display:inline-block;background:var(--orangeT);color:#fff;font-weight:700;font-size:15px;padding:12px 22px;border-radius:11px;margin-top:10px}
   .credit{color:#9FB8C4;font-size:12.5px;margin-top:16px}
   /* footer */
   footer.site{background:var(--navy);color:#fff;margin-top:8px}
@@ -82,10 +83,10 @@
   .fin .brand{max-width:280px}
   .fin .brand img{height:30px;margin-bottom:10px}
   .fin .brand p{color:#9FB8C4;font-size:13.5px}
-  .fcol h4{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#7F9AA8;margin-bottom:10px}
+  .fcol h4{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#AEBFC8;margin-bottom:10px}
   .fcol a{display:block;color:#CBDBE3;font-size:14px;margin-bottom:7px}
   .fcol a:hover{color:#fff}
-  .fbot{border-top:1px solid rgba(255,255,255,.1);color:#7F9AA8;font-size:12.5px;text-align:center;padding:14px 20px}
+  .fbot{border-top:1px solid rgba(255,255,255,.1);color:#AEBFC8;font-size:12.5px;text-align:center;padding:14px 20px}
   @media(max-width:640px){.topin{flex-wrap:wrap;gap:10px}nav.main{margin-left:0;width:100%;gap:2px 14px}.hero h1{font-size:30px}.role{padding:17px}.fin{gap:22px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Top 10 volunteer opportunities in Airdrie","url":"https://www.ourairdrie.ca/volunteer","numberOfItems":10,"itemListElement":[{"@type":"ListItem","position":1,"name":"Santa Claus Parade","url":"https://www.ourairdrie.ca/volunteer#role-1"},{"@type":"ListItem","position":2,"name":"Airdrie Festival of Lights","url":"https://www.ourairdrie.ca/volunteer#role-2"},{"@type":"ListItem","position":3,"name":"The Christmas Shoppe","url":"https://www.ourairdrie.ca/volunteer#role-3"},{"@type":"ListItem","position":4,"name":"Board Treasurer & Board Secretary","url":"https://www.ourairdrie.ca/volunteer#role-4"},{"@type":"ListItem","position":5,"name":"Board Secretary & Vice-Chair","url":"https://www.ourairdrie.ca/volunteer#role-5"},{"@type":"ListItem","position":6,"name":"Cross-Country Skiing","url":"https://www.ourairdrie.ca/volunteer#role-6"},{"@type":"ListItem","position":7,"name":"Duke of Edinburgh Award Leaders","url":"https://www.ourairdrie.ca/volunteer#role-7"},{"@type":"ListItem","position":8,"name":"Snow Angels","url":"https://www.ourairdrie.ca/volunteer#role-8"},{"@type":"ListItem","position":9,"name":"Cat Shelter Support & Volunteer Coordinator","url":"https://www.ourairdrie.ca/volunteer#role-9"},{"@type":"ListItem","position":10,"name":"Client Liaison & Client Assistant","url":"https://www.ourairdrie.ca/volunteer#role-10"}]}</script>
@@ -183,7 +184,7 @@
       <h3 class="rtitle">Duke of Edinburgh Award Leaders</h3>
       <p class="rorg">Volunteer Airdrie</p>
       <p class="rdesc">Mentor youth aged 14 to 24 as they work toward their Duke of Edinburgh’s Award. A Vulnerable Sector Check and references are required.</p>
-      <div class="pills"><span class="pill" style="background:#EEF3F6;color:#1E5677;border:1px solid #DCE6EC;">Ongoing</span><span class="pill" style="background:#FBEEE8;color:#D2683C;border:1px solid #F3D9CC;font-weight:600;">VSC required</span></div>
+      <div class="pills"><span class="pill" style="background:#EEF3F6;color:#1E5677;border:1px solid #DCE6EC;">Ongoing</span><span class="pill" style="background:#FBEEE8;color:#A8491F;border:1px solid #F3D9CC;font-weight:600;">VSC required</span></div>
       <div class="btns"><a class="btn btn-primary" href="mailto:naomi.slipp@volunteerairdrie.ca?subject=Volunteering%3A%20Duke%20of%20Edinburgh%20Award%20Leaders%20(via%20Our%20Airdrie)">✉ Email to volunteer</a></div>
       <p class="email-addr">or copy <a href="mailto:naomi.slipp@volunteerairdrie.ca?subject=Volunteering%3A%20Duke%20of%20Edinburgh%20Award%20Leaders%20(via%20Our%20Airdrie)">naomi.slipp@volunteerairdrie.ca</a></p>
     </div>
@@ -227,7 +228,7 @@
   <div id="expired">
     <h2>January's list is coming soon</h2>
     <p>This month's Top 10 has wrapped up. Volunteer Airdrie's next list will appear here shortly — in the meantime, plenty of roles are always open.</p>
-    <a class="cta" href="https://volunteerairdrie.ca" target="_blank" rel="noopener" style="display:inline-block;background:var(--orange);color:#fff;font-weight:700;padding:12px 22px;border-radius:11px">Browse roles at volunteerairdrie.ca →</a>
+    <a class="cta" href="https://volunteerairdrie.ca" target="_blank" rel="noopener" style="display:inline-block;background:var(--orangeT);color:#fff;font-weight:700;padding:12px 22px;border-radius:11px">Browse roles at volunteerairdrie.ca →</a>
   </div>
 
   <div class="more">

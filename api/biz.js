@@ -22,19 +22,20 @@ const bizSlugOf = b => slugify(b.name) + "-" + b.id;
 const normUrl = u => { u = String(u || "").trim(); if (!u) return ""; return /^https?:\/\//i.test(u) ? u : "https://" + u; };
 const telHref = p => { const d = String(p || "").replace(/[^0-9]/g, ""); if (!d) return ""; return "tel:+" + (d.length === 10 ? "1" + d : d); };
 
-const C = { navy: "#173445", blue: "#1E5677", orange: "#E07A4F", deepO: "#D2683C", cream: "#FBF7F0", page: "#EAE3D6", ink: "#22302E", body: "#46544F", mute: "#7B847F", border: "#EAE2D3", gold: "#E7A15E", green: "#3F8E6E" };
+const C = { navy: "#173445", blue: "#1E5677", orange: "#E07A4F", deepO: "#D2683C", cream: "#FBF7F0", page: "#EAE3D6", ink: "#22302E", body: "#46544F", mute: "#5C665F", border: "#EAE2D3", gold: "#E7A15E", green: "#3F8E6E" };
 const GA = `<script async src="https://www.googletagmanager.com/gtag/js?id=G-E8N04KE72N"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E8N04KE72N');</script>`;
 const TRACK = `<script>/* oa-track-page (anon key, public-safe) */(function(){if(location.protocol==="file:")return;var K="${ANON_KEY}",U="https://qehxqhgpypublcqxocgt.supabase.co/rest/v1/interactions";function sid(){try{var s=localStorage.getItem("oa_sid");if(!s){s=Date.now().toString(36)+Math.random().toString(36).slice(2,10);localStorage.setItem("oa_sid",s);}return s;}catch(e){return"anon";}}function log(t,v){try{fetch(U,{method:"POST",keepalive:true,headers:{apikey:K,Authorization:"Bearer "+K,"Content-Type":"application/json","Prefer":"return=minimal"},body:JSON.stringify({interaction_type:t,value:v,session_id:sid()})}).catch(function(){});}catch(e){}}try{log("page_view",location.pathname);}catch(e){}})();</script>`;
 const SUB_URL = "https://qehxqhgpypublcqxocgt.supabase.co/rest/v1/form_submissions";
-const SIGNUP = `<div class="signup"><h3>Never miss what's on in Airdrie</h3><p>Everything on in Airdrie, in one free email each week. Unsubscribe in one click.</p><div id="oa-sub-form" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:430px;margin:16px auto 0;"><input id="oa-sub-email" type="email" placeholder="you@email.com" style="flex:1;min-width:190px;padding:12px 14px;border:none;border-radius:10px;font-size:15px;outline:none;color:#22302E;"><button id="oa-sub-btn" onclick="oaSubscribe()" style="border:none;background:var(--orange);color:#fff;font-weight:700;font-size:15px;padding:12px 22px;border-radius:10px;cursor:pointer;">Subscribe</button></div></div>`;
+const SIGNUP = `<div class="signup"><h3>Never miss what's on in Airdrie</h3><p>Everything on in Airdrie, in one free email each week. Unsubscribe in one click.</p><div id="oa-sub-form" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:430px;margin:16px auto 0;"><input id="oa-sub-email" type="email" placeholder="you@email.com" style="flex:1;min-width:190px;padding:12px 14px;border:none;border-radius:10px;font-size:15px;color:#22302E;"><button id="oa-sub-btn" onclick="oaSubscribe()" style="border:none;background:var(--orangeT);color:#fff;font-weight:700;font-size:15px;padding:12px 22px;border-radius:10px;cursor:pointer;">Subscribe</button></div></div>`;
 const SUBJS = `<script>function oaSubscribe(){var K="${ANON_KEY}";var el=document.getElementById("oa-sub-email"),email=(el&&el.value||"").trim();if(!email||email.indexOf("@")<1||email.indexOf(".",email.indexOf("@"))<0){alert("Please enter a valid email address.");return;}var btn=document.getElementById("oa-sub-btn");btn.textContent="Subscribing…";btn.disabled=true;fetch("${SUB_URL}",{method:"POST",headers:{apikey:K,Authorization:"Bearer "+K,"Content-Type":"application/json","Prefer":"return=minimal"},body:JSON.stringify({form_type:"newsletter",payload:{email:email,source:"directory"}})}).then(function(r){if(!r.ok)throw new Error("http");try{fetch("/api/welcome-email",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:email,type:"resident"})}).catch(function(){});}catch(e){}document.getElementById("oa-sub-form").innerHTML='<p style="margin:0;font-weight:700;color:#fff;">✓ Thanks! You are subscribed. Check your inbox to confirm.</p>';}).catch(function(){btn.textContent="Subscribe";btn.disabled=false;alert("Sorry, something went wrong. Please try again.");});}</script>`;
 const FOOT = `<footer><p>Listing details are drawn from public business records and may change — always worth a quick call ahead.<br><a href="${SITE}">ourairdrie.ca</a> · A free community directory for Airdrie, Alberta · Updated regularly.</p></footer>`;
 
 const STYLE = `<style>
-  :root{--navy:${C.navy};--orange:${C.orange};--deepO:${C.deepO};--cream:${C.cream};--page:${C.page};--ink:${C.ink};--body:${C.body};--mute:${C.mute};--border:${C.border};--blue:${C.blue};--gold:${C.gold};--green:${C.green}}
+  :root{--navy:${C.navy};--orange:${C.orange};--deepO:${C.deepO};--cream:${C.cream};--page:${C.page};--ink:${C.ink};--body:${C.body};--mute:${C.mute};--border:${C.border};--blue:${C.blue};--gold:${C.gold};--green:${C.green};--orangeT:#BE5530}
   *{box-sizing:border-box;margin:0;padding:0}
   body{background:var(--page);color:var(--body);font-family:'Hanken Grotesk',-apple-system,Segoe UI,Arial,sans-serif;line-height:1.6}
   a{color:var(--blue)}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
   .wrap{max-width:1040px;margin:0 auto;padding:0 18px 60px}
   header.top{background:var(--navy);color:#fff}
   .topin{max-width:1040px;margin:0 auto;padding:16px 18px;display:flex;align-items:center;gap:12px}
@@ -42,14 +43,14 @@ const STYLE = `<style>
   .topin a{margin-left:auto;color:#CBDBE3;text-decoration:none;font-size:14px;font-weight:600}
   h1{font-family:'Bricolage Grotesque',Georgia,serif;font-weight:700;line-height:1.1}
   .crumb{font-size:13px;color:var(--mute);margin:16px 0 0}
-  .crumb a{color:var(--blue);text-decoration:none}
+  .crumb a{color:var(--blue);text-decoration:underline}
   .biz-hero{background:#0e2b38;border-radius:18px;margin-top:14px;padding:28px 26px;color:#fff}
-  .biz-hero .tag{display:inline-block;background:var(--orange);color:#fff;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+  .biz-hero .tag{display:inline-block;background:var(--orangeT);color:#fff;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
   .biz-hero h1{font-size:32px;margin:12px 0 6px;color:#fff}
   .biz-hero .sub{color:#E5EEF4;font-weight:600;font-size:16px}
   .acts{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 6px}
   .btn{display:inline-flex;align-items:center;gap:7px;border:none;border-radius:10px;font:700 14px 'Hanken Grotesk',Arial;cursor:pointer;text-decoration:none;padding:11px 16px}
-  .btn.p{background:var(--orange);color:#fff}.btn.s{background:#fff;color:var(--navy);border:1px solid var(--border)}
+  .btn.p{background:var(--orangeT);color:#fff}.btn.s{background:#fff;color:var(--navy);border:1px solid var(--border)}
   .body{background:#fff;border:1px solid var(--border);border-radius:14px;padding:22px 24px;margin-top:16px}
   .body h2{font-family:'Bricolage Grotesque',Georgia,serif;color:var(--navy);font-size:18px;margin:0 0 8px}
   .body p{margin:0 0 12px;font-size:16px;color:#3f4b47}
