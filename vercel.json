@@ -11,5 +11,8 @@
     { "source": "/", "has": [{ "type": "query", "key": "page", "value": "events" }], "destination": "/events", "permanent": true },
     { "source": "/", "has": [{ "type": "query", "key": "page", "value": "directory" }], "destination": "/directory", "permanent": true },
     { "source": "/", "has": [{ "type": "query", "key": "event", "value": "(?<eid>[0-9]+)" }], "destination": "/api/e?id=:eid", "permanent": false }
+  ],
+  "headers": [
+    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
   ]
 }
