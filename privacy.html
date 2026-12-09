@@ -3,74 +3,101 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy - Our Airdrie</title>
+<title>Privacy Policy — Our Airdrie</title>
+<meta name="description" content="How Our Airdrie handles your information: forms, analytics, reminders, the newsletter, calendar subscriptions and what we store on your device.">
 <style>
+  :root {
+    --navy: #173445; --blue: #1e5677; --terracotta: #c25a30;
+    --cream: #fbf7f0; --ink: #26313a; --muted: #5c6b75; --sand: #e7decf;
+  }
   body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    color: #2B2B2B;
-    background: #FBF7F0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--ink);
+    background: var(--cream);
     line-height: 1.65;
     max-width: 720px;
     margin: 0 auto;
-    padding: 50px 24px 80px;
+    padding: 48px 24px 80px;
   }
-  h1 { color: #1B3A4B; font-size: 30px; margin-bottom: 6px; }
-  .updated { color: #6B6B6B; font-size: 13px; margin-bottom: 36px; }
-  h2 { color: #1B3A4B; font-size: 19px; margin: 32px 0 10px; }
-  p, li { font-size: 15.5px; color: #2B2B2B; }
+  h1, h2 { font-family: Georgia, "Times New Roman", serif; color: var(--navy); }
+  h1 { font-size: 30px; margin-bottom: 6px; }
+  .updated { color: var(--muted); font-size: 13px; margin: 0 0 32px; }
+  h2 { font-size: 20px; margin: 34px 0 10px; }
+  p, li { font-size: 15.5px; color: var(--ink); }
   ul { padding-left: 22px; margin: 8px 0; }
-  a { color: #1B3A4B; font-weight: 700; text-decoration: none; }
-  a:hover { color: #E0703E; }
-  .back-link { display: inline-block; margin-bottom: 30px; font-size: 14px; }
+  a { color: var(--blue); font-weight: 700; text-decoration: underline; }
+  a:hover, a:focus { color: var(--terracotta); }
+  a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+  .back-link { display: inline-block; margin-bottom: 28px; font-size: 14px; }
+  .note { background: #fff; border: 1px solid var(--sand); border-radius: 8px; padding: 14px 16px; margin: 14px 0; }
 </style>
 </head>
 <body>
 
-<a class="back-link" href="index.html">&larr; Back to Our Airdrie</a>
+<a class="back-link" href="/">&larr; Back to Our Airdrie</a>
 
-<h1>Privacy Policy</h1>
-<p class="updated">Last updated: June 2026</p>
+<h1>Privacy policy</h1>
+<p class="updated">Last updated: December 2026</p>
 
-<p>Our Airdrie ("we," "us," "the site," "the app") is an independent community directory for Airdrie, Alberta. This policy explains what information we collect, how we use it, and your choices. We are not affiliated with the City of Airdrie or the Airdrie Regional Chamber of Commerce.</p>
+<p>Our Airdrie ("we," "us," "the site") is an independent, free community directory for Airdrie, Alberta. This policy explains what information we collect, how we use it, and the choices you have. We are not affiliated with the City of Airdrie.</p>
 
-<h2>What we collect</h2>
-<p>We collect different information depending on how you use the site:</p>
+<p>You can use almost everything on the site, the directory, events, resources, weather, garbage and transit info, and search, without giving us any personal information or creating an account.</p>
+
+<h2>What we store on your device</h2>
+<p>The site saves two small settings in your browser's local storage so your choices stick between visits. These stay on your device and are not sent to us:</p>
 <ul>
-  <li><strong>If you browse the directory, events, or resources:</strong> we don't collect any personal information from you. The business directory contains publicly available business information sourced from the City of Airdrie's licensing records and the Airdrie Regional Chamber of Commerce - not personal data about private individuals.</li>
-  <li><strong>If you submit a form</strong> (resident signup, business listing, missing-business report, sponsorship inquiry, event submission, or suggestion): we collect whatever you enter, typically a name, email address, and the content of your message. Forms are processed through FormSubmit.co, a third-party form-processing service, which forwards submissions to our email inbox. We do not store this information in a database beyond our email records at this time.</li>
-  <li><strong>Basic usage analytics:</strong> if enabled, we use Google Analytics to understand how visitors use the site (pages viewed, general location at a city level, device type). Google Analytics uses cookies and may collect your IP address as part of standard analytics processing. We do not use this data to identify individuals personally.</li>
-  <li><strong>Weather data:</strong> the daily weather shown on the site is fetched from a third-party weather service (Open-Meteo) for Airdrie's general location. No personal or device information is sent to that service on your behalf.</li>
+  <li><strong>Your neighbourhood</strong> (<code>oa_hood</code>) — so the garbage and transit pages can show your collection days and nearest buses.</li>
+  <li><strong>Your language choice</strong> (<code>oa_lang</code>) — the language shown in the top-bar selector.</li>
 </ul>
+<p>You can clear these at any time by clearing your browser's site data for ourairdrie.ca.</p>
+
+<h2>Information you choose to send us</h2>
+<p>Some features let you send us information. When you use one, we store what you enter in our database (hosted by Supabase) so we can act on it:</p>
+<ul>
+  <li><strong>Weekly newsletter signup</strong> — your email address, so we can send the free Weekend Guide each Friday. Every issue has an unsubscribe link, and you can ask us to remove you at any time.</li>
+  <li><strong>Garbage &amp; pickup reminders</strong> — if you sign up for pickup reminders, we store your email address and the neighbourhood you chose so we can remind you of your collection days. (The site also links to the City of Airdrie's own official reminder service, which is run by the City, not by us.)</li>
+  <li><strong>Business listing, "add a missing business," claim-a-listing, event submissions and other forms</strong> — whatever you enter, typically a name, email and the details of the listing or request, so we can review and add or update it.</li>
+</ul>
+<p>We use this information only to do the thing you asked for, and to reply to you. We do not sell or rent it, and you can ask us to correct or delete it at any time (see Contact below).</p>
+
+<h2>Calendar add and subscribe</h2>
+<p>When you add an event to your calendar or subscribe to an Our Airdrie calendar feed, the site uses our own calendar endpoints (under <code>/cal/</code>) to generate a standard calendar (<code>.ics</code>) file. If you <em>subscribe</em> to a feed, your calendar app will periodically request that feed from our server on its own schedule, which means our server receives those requests (including your IP address, as with any web request). We don't tie these requests to your identity, and subscribing needs no account.</p>
+
+<h2>Analytics</h2>
+<p>We use Google Analytics to understand how the site is used (which pages are viewed, general city-level location, device type). Google Analytics uses cookies and may process your IP address as part of standard analytics. We use it only in aggregate and do not use it to identify you personally.</p>
+
+<h2>Weather</h2>
+<p>The daily weather shown on the site comes from Open-Meteo, a third-party weather service, for Airdrie's general location. No personal or device information about you is sent to that service.</p>
+
+<h2>Language selector</h2>
+<p>The top-bar language selector saves your preferred language on your device (see above). The site's own content is written in English; any translation into another language is handled by your browser or an external translation tool you choose to use, not by us, and we send no personal information to any translation service on your behalf.</p>
 
 <h2>What we don't do</h2>
 <ul>
-  <li>We do not require an account, password, or login to use the site.</li>
-  <li>We do not sell or rent your personal information to third parties.</li>
-  <li>We do not knowingly collect information from children under 13.</li>
-  <li>We do not process payments or store any financial or payment card information.</li>
+  <li>We don't require an account, password or login to use the site.</li>
+  <li>We don't sell or rent your personal information.</li>
+  <li>We don't process payments or store any card or financial information.</li>
+  <li>We don't knowingly collect information from children under 13.</li>
 </ul>
 
-<h2>How we use information you submit</h2>
-<p>Information submitted through our forms is used solely to respond to your request - for example, to add your business to the directory, follow up on a sponsorship inquiry, or send the weekly community update if you signed up for it. We do not use it for any other purpose, and you can ask us to stop contacting you or delete your information at any time (see Contact below).</p>
+<h2>Where the directory data comes from</h2>
+<p>The business directory contains publicly available business information, drawn mainly from the City of Airdrie business licence register and public sources. It is business information, not personal data about private individuals. If your business is listed and you'd like it corrected or removed, contact us using the email below.</p>
 
-<h2>Third-party services</h2>
-<p>We rely on a small number of third-party services to operate the site:</p>
+<h2>Third-party services we rely on</h2>
 <ul>
-  <li><strong>FormSubmit.co</strong> - processes form submissions and forwards them to us by email.</li>
-  <li><strong>Open-Meteo</strong> - provides the daily weather data shown on the site.</li>
-  <li><strong>Google Analytics</strong> (if enabled) - provides anonymized usage statistics.</li>
-  <li><strong>Google Translate</strong> - provides optional page translation if you choose a different language from the language selector.</li>
+  <li><strong>Supabase</strong> — hosts the database that stores listings and the information you submit through forms.</li>
+  <li><strong>Vercel</strong> — hosts the website and serves its pages.</li>
+  <li><strong>Google Analytics</strong> — provides aggregated, anonymized usage statistics.</li>
+  <li><strong>Open-Meteo</strong> — provides the daily weather.</li>
+  <li><strong>Zoho Mail</strong> — the email service we use to send the newsletter and to reply to you.</li>
 </ul>
-<p>Each of these services has its own privacy practices, which we encourage you to review on their respective websites.</p>
-
-<h2>Your choices</h2>
-<p>You can use almost all of the site - the directory, events, resources, weather, and search - without submitting any personal information at all. If you've submitted a form and want your information corrected or deleted, contact us using the email below and we'll action your request.</p>
+<p>Each of these has its own privacy practices, which we encourage you to review on their websites.</p>
 
 <h2>Changes to this policy</h2>
-<p>We may update this policy as the site evolves - for example, if we add user accounts or a backend database in the future. We'll update the "last updated" date above when that happens. Material changes will be reflected on this page.</p>
+<p>We may update this policy as the site changes. When we do, we'll update the "last updated" date above, and material changes will be reflected on this page.</p>
 
 <h2>Contact</h2>
-<p>Questions about this policy or your information can be sent to <a href="mailto:contact@ourairdrie.ca">contact@ourairdrie.ca</a>.</p>
+<p>Questions about this policy, or requests to correct or delete your information, can be sent to <a href="mailto:contact@ourairdrie.ca">contact@ourairdrie.ca</a>.</p>
 
 </body>
 </html>
