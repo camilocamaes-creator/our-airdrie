@@ -1,6 +1,7 @@
 {
   "generated": "2026-12-07",
-  "note": "Per-event image assignments for Our Airdrie homepage cards. kind=own: the organizer's og:image from the event's own source page. kind=picked: admin-chosen Unsplash photo. Category default photos are NOT here; they live in index.html.",
+  "note": "Per-event image assignments for Our Airdrie homepage cards. kind=own: the organizer's og:image from the event's own source page. kind=picked: admin-chosen Unsplash photo. Category default photos are NOT here; they live in index.html. 'seasonal' holds the homepage seasonal block's per-season photo (winter/spring/summer/fall); empty seasons fall back to the approved default baked into index.html _seasonBlock().",
+  "seasonal": {},
   "images": {
     "228": {
       "kind": "own",
