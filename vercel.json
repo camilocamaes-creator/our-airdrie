@@ -2,6 +2,11 @@
   "rewrites": [
     { "source": "/cal/event/:id.ics", "destination": "/api/cal/event?id=:id" },
     { "source": "/cal/go/:c/:id", "destination": "/api/cal/go?c=:c&id=:id" },
-    { "source": "/cal/go/:c/:z/:a", "destination": "/api/cal/go?c=:c&z=:z&a=:a" }
+    { "source": "/cal/go/:c/:z/:a", "destination": "/api/cal/go?c=:c&z=:z&a=:a" },
+    { "source": "/e/:id", "destination": "/api/e?id=:id" }
+  ],
+  "redirects": [
+    { "source": "/", "has": [{ "type": "query", "key": "page", "value": "events" }], "destination": "/events", "permanent": true },
+    { "source": "/", "has": [{ "type": "query", "key": "event", "value": "(?<eid>[0-9]+)" }], "destination": "/api/e?id=:eid", "permanent": false }
   ]
 }
