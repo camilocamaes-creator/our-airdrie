@@ -110,7 +110,11 @@ function buildIcs(e) {
     dtStart, dtEnd, "SUMMARY:" + esc(e.name), "URL:" + esc(pageUrl));
   if (loc) lines.push("LOCATION:" + esc(loc));
   if (desc) lines.push("DESCRIPTION:" + esc(desc));
-  lines.push("BEGIN:VALARM", "TRIGGER:-PT1H", "ACTION:DISPLAY", "DESCRIPTION:" + esc(e.name + " starts in 1 hour"),
+  // All-day events have no start time, so "1 hour before" would fire at 11 PM the
+  // night before. Remind at 9 AM on the day instead (PT9H after the midnight start).
+  const alarmTrigger = t.allDay ? "TRIGGER:PT9H" : "TRIGGER:-PT1H";
+  const alarmText = t.allDay ? (e.name + " today") : (e.name + " starts in 1 hour");
+  lines.push("BEGIN:VALARM", alarmTrigger, "ACTION:DISPLAY", "DESCRIPTION:" + esc(alarmText),
     "END:VALARM", "END:VEVENT", "END:VCALENDAR");
   return lines.map(fold).join("\r\n") + "\r\n";
 }
