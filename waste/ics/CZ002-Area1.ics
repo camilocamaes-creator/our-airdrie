@@ -9,2680 +9,2680 @@ REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260407@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260407
 DTEND;VALUE=DATE:20260408
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260407@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260407
 DTEND;VALUE=DATE:20260408
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260408@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260414@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260414
 DTEND;VALUE=DATE:20260415
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260414@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260414
 DTEND;VALUE=DATE:20260415
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260415@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260415
 DTEND;VALUE=DATE:20260416
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260421@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260421@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260422@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260428@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260428
 DTEND;VALUE=DATE:20260429
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260428@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260428
 DTEND;VALUE=DATE:20260429
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260429@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260429
 DTEND;VALUE=DATE:20260430
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260505@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260505
 DTEND;VALUE=DATE:20260506
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260505@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260505
 DTEND;VALUE=DATE:20260506
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260506@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260506
 DTEND;VALUE=DATE:20260507
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260512@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260512
 DTEND;VALUE=DATE:20260513
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260512@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260512
 DTEND;VALUE=DATE:20260513
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260513@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260519@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260519
 DTEND;VALUE=DATE:20260520
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260519@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260519
 DTEND;VALUE=DATE:20260520
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260520@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260526@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260526@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260527@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260602@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260602
 DTEND;VALUE=DATE:20260603
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260602@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260602
 DTEND;VALUE=DATE:20260603
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260603@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260603
 DTEND;VALUE=DATE:20260604
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260609@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260609
 DTEND;VALUE=DATE:20260610
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260609@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260609
 DTEND;VALUE=DATE:20260610
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260610@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260616@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260616
 DTEND;VALUE=DATE:20260617
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260616@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260616
 DTEND;VALUE=DATE:20260617
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260617@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260617
 DTEND;VALUE=DATE:20260618
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260623@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260624
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260623@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260624
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260624@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260630@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20260701
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260630@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20260701
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260701@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260707@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260707
 DTEND;VALUE=DATE:20260708
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260707@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260707
 DTEND;VALUE=DATE:20260708
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260708@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260708
 DTEND;VALUE=DATE:20260709
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260714@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260714
 DTEND;VALUE=DATE:20260715
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260714@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260714
 DTEND;VALUE=DATE:20260715
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260715@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260715
 DTEND;VALUE=DATE:20260716
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260721@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260721@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260722@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260728@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260728
 DTEND;VALUE=DATE:20260729
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260728@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260728
 DTEND;VALUE=DATE:20260729
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260729@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260729
 DTEND;VALUE=DATE:20260730
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260804@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260804
 DTEND;VALUE=DATE:20260805
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260804@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260804
 DTEND;VALUE=DATE:20260805
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260805@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260811@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260811
 DTEND;VALUE=DATE:20260812
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260811@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260811
 DTEND;VALUE=DATE:20260812
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260812@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260813
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260818@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260818
 DTEND;VALUE=DATE:20260819
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260818@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260818
 DTEND;VALUE=DATE:20260819
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260819@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260819
 DTEND;VALUE=DATE:20260820
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260825@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260825@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260826@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260901@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260901@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260902@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260908@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260908@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260909@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260915@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260915@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260916@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260922@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260922@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260923@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20260929@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20260929@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20260930@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20261006@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20261006@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20261007@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20261013@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20261013@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20261014@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20261020@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20261020@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20261021@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20261027@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20261027@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20261028@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20261103@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20261103@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20261104@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20261110@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20261110@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20261111@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20261117@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20261118@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20261124@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20261124@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20261125@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20261201@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20261202@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20261208@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20261208@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20261209@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20261215@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20261216@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20261222@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20261222@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20261223@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20261229@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20261230@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270105@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20270105@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270106@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270112@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270113@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270119@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20270119@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270120@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270126@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270127@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270202@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20270202@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270203@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270209@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270210@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270216@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20270216@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270217@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270223@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270224@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270302@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20270302@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270303@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270309@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270310@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270316@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20270316@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270317@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270323@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270324@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270330@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-o-20270330@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
-SUMMARY:Organics (green cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Green cart
+DESCRIPTION:Organics collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Organics (green cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Green cart out tonight — Organics pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270331@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270406@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270407@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270413@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270414@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270420@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270421@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270427@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270428@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270504@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270505@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270511@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270512@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270518@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270519@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270525@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270526@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270601@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270602@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270608@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270609@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270615@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270616@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270622@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270623@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270629@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270630@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270706@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270707@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270713@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270714@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270720@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270721@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270727@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270728@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270803@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270804
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270804@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270810@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270811
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270811@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270812
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270817@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270818@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270824@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270825@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270831@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270901@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270907@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270908@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270914@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270915@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270921@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270922@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20270928@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270929
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20270929@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20271005@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271006
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20271006@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20271012@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20271013@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20271013
 DTEND;VALUE=DATE:20271014
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20271019@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271020
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20271020@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271021
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-g-20271026@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271027
-SUMMARY:Garbage (black cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Black cart
+DESCRIPTION:Garbage collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Garbage (black cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Black cart out tonight — Garbage pickup tomorrow
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CZ002-Area1-r-20271027@ourairdrie.ca
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
-SUMMARY:Recycling (blue cart) pickup
-DESCRIPTION:Set carts out by 7 a.m. Source: City of Airdrie. Confirm at airdrie.ca.
+SUMMARY:Blue cart
+DESCRIPTION:Recycling collection — set your cart out by 7 a.m. Schedule from the City of Airdrie; confirm at airdrie.ca.
 BEGIN:VALARM
-TRIGGER:-PT15H
+TRIGGER:-PT5H
 ACTION:DISPLAY
-DESCRIPTION:Recycling (blue cart) pickup tomorrow — set carts out tonight
+DESCRIPTION:Blue cart out tonight — Recycling pickup tomorrow
 END:VALARM
 END:VEVENT
 END:VCALENDAR
