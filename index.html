@@ -326,13 +326,19 @@ document.addEventListener('DOMContentLoaded', async function() {
   var KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFlaHhxaGdweXB1YmxjcXhvY2d0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIzMDM4MDUsImV4cCI6MjA5Nzg3OTgwNX0.sj8mCISeMRHqSP-6nOgMtuzn8segvXiD4BccVDXB8jA";
   function sid(){try{var s=localStorage.getItem("oa_sid");if(!s){s=Date.now().toString(36)+Math.random().toString(36).slice(2,10);localStorage.setItem("oa_sid",s);}return s;}catch(e){return "anon";}}
   var SID=sid();
+  /* oa_internal: visit ourairdrie.ca/?oa_internal=1 once per device to tag your own visits out of analytics (=0 clears it) */
+  try{var _iq=new URLSearchParams(location.search);if(_iq.get("oa_internal")==="1"){localStorage.setItem("oa_internal","1");}else if(_iq.get("oa_internal")==="0"){localStorage.removeItem("oa_internal");}}catch(e){}
+  var INTERNAL=false;try{INTERNAL=localStorage.getItem("oa_internal")==="1";}catch(e){}
   var of=window.fetch;
   function log(type,value,rc){
+    if(INTERNAL)return;
     try{
       of(URL,{method:"POST",keepalive:true,headers:{"apikey":KEY,"Authorization":"Bearer "+KEY,"Content-Type":"application/json","Prefer":"return=minimal"},
         body:JSON.stringify({interaction_type:type,value:(value==null?null:(""+value).slice(0,200)),result_count:(rc==null?null:rc),session_id:SID})}).catch(function(){});
     }catch(e){}
   }
+  /* session_meta: record device once per session so analytics can split phone vs desktop */
+  try{if(!INTERNAL){var _mk="oa_meta_"+SID;if(!localStorage.getItem(_mk)){var _dev=(window.matchMedia&&window.matchMedia("(max-width:760px)").matches)?"phone":"desktop";localStorage.setItem(_mk,"1");log("session_meta",_dev);}}}catch(e){}
   var NAV=/^(add my business|business directory|events calendar|free resources|resources|about|about & faq|transit|garbage|garbage & recycling|weather|weather & closures|contact|contact & sponsorship|privacy|privacy policy|volunteer airdrie|full calendar|browse all|ask|search|home|our airdrie)/i;
   (function(){function firePV(){var p=location.pathname.replace(/\/index\.html?$/i,"/"),n=Date.now();try{window.__oapv=window.__oapv||{};if(n-(window.__oapv[p]||0)<5000)return;window.__oapv[p]=n;var k="oa_pv_"+p;if(n-(+(localStorage.getItem(k)||0))<5000)return;localStorage.setItem(k,n);}catch(e){}log("page_view",p);}if(document.prerendering){document.addEventListener("prerenderingchange",firePV,{once:true});}else{firePV();}})();
   try{var _dq=new URLSearchParams(location.search);var _dft=(_dq.get("find")||_dq.get("dir")||_dq.get("q")||_dq.get("search")||"").trim();var _dpg=(_dq.get("page")||_dq.get("go")||_dq.get("view")||"").trim();if(_dft&&_dft.indexOf("{{")===-1)log("deeplink","find:"+_dft.slice(0,60));else if(_dpg&&_dpg.indexOf("{{")===-1)log("deeplink","page:"+_dpg.slice(0,40));}catch(e){}
