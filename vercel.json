@@ -3,10 +3,13 @@
     { "source": "/cal/event/:id.ics", "destination": "/api/cal/event?id=:id" },
     { "source": "/cal/go/:c/:id", "destination": "/api/cal/go?c=:c&id=:id" },
     { "source": "/cal/go/:c/:z/:a", "destination": "/api/cal/go?c=:c&z=:z&a=:a" },
-    { "source": "/e/:id", "destination": "/api/e?id=:id" }
+    { "source": "/e/:id", "destination": "/api/e?id=:id" },
+    { "source": "/b/:id", "destination": "/api/biz?id=:id" },
+    { "source": "/directory/:category/:slug", "destination": "/api/biz?category=:category&slug=:slug" }
   ],
   "redirects": [
     { "source": "/", "has": [{ "type": "query", "key": "page", "value": "events" }], "destination": "/events", "permanent": true },
+    { "source": "/", "has": [{ "type": "query", "key": "page", "value": "directory" }], "destination": "/directory", "permanent": true },
     { "source": "/", "has": [{ "type": "query", "key": "event", "value": "(?<eid>[0-9]+)" }], "destination": "/api/e?id=:eid", "permanent": false }
   ]
 }

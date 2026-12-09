@@ -66,6 +66,16 @@ async function fetchEvent(id) {
   return (Array.isArray(rows) && rows[0]) || null;
 }
 
+async function fetchBusiness(id) {
+  const clean = String(id || "").replace(/[^0-9]/g, "");
+  if (!clean) return null;
+  const r = await fetch(`${SUPABASE_BASE}/businesses?id=eq.${clean}&select=id,name,category,address,phone,website&limit=1`,
+    { headers: { apikey: ANON_KEY, Authorization: "Bearer " + ANON_KEY } });
+  if (!r.ok) return null;
+  const rows = await r.json();
+  return (Array.isArray(rows) && rows[0]) || null;
+}
+
 // Resolve an event's start/end into the pieces every output format needs.
 function resolveTimes(e) {
   const [y, mo, da] = String(e.event_date).split("-").map(Number);
@@ -83,7 +93,7 @@ function resolveTimes(e) {
 }
 
 function locationOf(e) { return [e.venue, e.address].filter(Boolean).join(", "); }
-function pageUrlOf(e) { return SITE + "/?event=" + e.id; }
+function pageUrlOf(e) { return SITE + "/e/" + e.id; } // stable shortlink; /api/e 301s to /events/<slug>
 function descriptionOf(e) {
   const parts = [];
   if (e.description) parts.push(String(e.description).trim());
@@ -172,6 +182,6 @@ async function logInteraction(type, value) {
 }
 
 module.exports = {
-  SITE, TZID, esc, fetchEvent, resolveTimes, buildIcs, googleUrl, outlookUrl,
-  locationOf, pageUrlOf, descriptionOf, logInteraction
+  SITE, TZID, SUPABASE_BASE, ANON_KEY, esc, fetchEvent, fetchBusiness, resolveTimes,
+  buildIcs, googleUrl, outlookUrl, locationOf, pageUrlOf, descriptionOf, logInteraction
 };
