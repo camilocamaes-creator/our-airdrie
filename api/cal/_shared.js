@@ -247,7 +247,7 @@ const _ICON = {
   today: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 3l9 6.5"/><path d="M5 10v10h14V10"/></svg>',
   events: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>',
   directory: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>',
-  pickup: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19a2 2 0 0 1-2-2l-1-9h16l-1 9a2 2 0 0 1-2 2Z"/><path d="M9 8V5a3 3 0 0 1 6 0v3"/></svg>',
+  pickup: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19H4.8a1.8 1.8 0 0 1-1.6-.9 1.8 1.8 0 0 1 0-1.8L7.2 9.5"/><path d="M11 19h8.2a1.8 1.8 0 0 0 1.6-.9 1.8 1.8 0 0 0 0-1.8l-1.2-2.1"/><path d="m14 16-3 3 3 3"/><path d="M8.3 13.6 7.2 9.5 3.1 10.6"/><path d="m9.3 5.8 1.1-1.9A1.8 1.8 0 0 1 12 3a1.8 1.8 0 0 1 1.5.9l3.9 6.8"/><path d="m13.4 9.6 4.1 1.1 1.1-4.1"/></svg>',
   more: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
 };
 function chromeTabbar(active) {
@@ -354,15 +354,19 @@ function oaSetLang(c){var h=location.hostname,exp="googtrans=;expires=Thu, 01 Ja
     setTimeout(function(){ closed=true; cleanup(); removeNode(); },6000);
   }
   function subscribed(){ return lg("oa_subscribed")==="1"; }
-  function secInView(){ var s=secEl(); if(!s)return false; var r=s.getBoundingClientRect(); return r.top<window.innerHeight&&r.bottom>0; }
+  function inView(el){ if(!el)return false; var r=el.getBoundingClientRect(); if(!r.width&&!r.height)return false; return r.top<window.innerHeight&&r.bottom>0; }
+  function secEls(){ var out=[],i,els; var main=document.getElementById("oa-wg-signup"); if(main)out.push(main); els=document.getElementsByClassName("signup"); for(i=0;i<els.length;i++)out.push(els[i]); els=document.querySelectorAll('input[placeholder="you@email.com"]'); for(i=0;i<els.length;i++){ var e=els[i]; if(e.id==="oa-wg-email")continue; if(node&&node.contains(e))continue; out.push(e); } return out; }
+  function secInView(){ var a=secEls(); for(var i=0;i<a.length;i++){ if(inView(a[i]))return true; } return false; }
   function refreshVis(){ if(subscribed()){ if(node){closed=true; cleanup(); removeNode();} return; } if(node)node.style.visibility=secInView()?"hidden":"visible"; }
   function pct(){ var se=document.documentElement; var sTop=window.pageYOffset||se.scrollTop||0; var h=(se.scrollHeight||document.body.scrollHeight||0)-window.innerHeight; return h>0?(sTop/h):0; }
   function render(){ if(fired||closed||!want)return; if(subscribed()){closed=true; cleanup(); return;} if(secInView())return; if(formOpen())return; fired=true; build(); }
   function arm(){ if(!window.IntersectionObserver)return; var s=secEl(); if(!s||s===observed)return; if(io){try{io.disconnect();}catch(e){}} observed=s; io=new IntersectionObserver(function(es){ sectionOn=es[0].isIntersecting; refreshVis(); if(!sectionOn)render(); },{threshold:0}); io.observe(s); }
-  function onScroll(){ arm(); if(!fired){ if(pct()>=0.6){ want=true; render(); } } else { refreshVis(); } }
+  function pastFirst(){ return (window.pageYOffset||document.documentElement.scrollTop||0) > window.innerHeight*0.6; }
+  function startTimer(){ if(tid||fired)return; tid=setTimeout(function(){ want=true; render(); },30000); }
+  function onScroll(){ arm(); if(pastFirst())startTimer(); if(!fired){ if(pct()>=0.6){ want=true; render(); } } else { refreshVis(); } }
   function onBlur(){ setTimeout(render,60); }
   function cleanup(){ if(tid)clearTimeout(tid); if(armIv){clearInterval(armIv);armIv=null;} if(visIv){clearInterval(visIv);visIv=null;} if(io){try{io.disconnect();}catch(e){}io=null;} window.removeEventListener("scroll",onScroll); document.removeEventListener("focusout",onBlur); }
-  tid=setTimeout(function(){ want=true; render(); },30000);
+  /* 30s timer starts only after the visitor scrolls past the first screen (see onScroll/startTimer) */
   window.addEventListener("scroll",onScroll,{passive:true});
   document.addEventListener("focusout",onBlur);
   arm(); armIv=setInterval(function(){ armTries++; arm(); if(armTries>60){clearInterval(armIv);armIv=null;} },400);
