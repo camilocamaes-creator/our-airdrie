@@ -181,7 +181,82 @@ async function logInteraction(type, value) {
   } catch (_) { /* never block the redirect on a logging failure */ }
 }
 
+/* ---- Shared site chrome for the edge-rendered detail pages (biz.js, e.js) ----
+ * Keeps /directory/<cat>/<slug> and /events/<slug> matching the static pages and
+ * the app: same header + nav + CTA, phone bottom tab bar, footer. displayName is
+ * the app's _tc title-casing (only fixes mostly-uppercase names; keeps acronyms).
+ */
+function displayName(s) {
+  s = String(s == null ? "" : s);
+  if (!s) return "";
+  var L = s.replace(/[^A-Za-z]/g, "").length, U = s.replace(/[^A-Z]/g, "").length;
+  if (L && U / L < 0.7) return s;
+  var ACR = { ab: "AB", bc: "BC", sk: "SK", hvac: "HVAC", bbq: "BBQ", llp: "LLP", llc: "LLC", ltd: "Ltd.", inc: "Inc.", co: "Co.", corp: "Corp.", lp: "LP", pc: "PC", dj: "DJ", atv: "ATV", rv: "RV", tv: "TV", ac: "AC", it: "IT", led: "LED", pvc: "PVC", usa: "USA", ii: "II", iii: "III", iv: "IV" };
+  return s.toLowerCase().replace(/[a-z0-9'.&-]+/g, function (w) {
+    var b = w.replace(/[^a-z0-9]/g, "");
+    if (ACR[b]) return ACR[b];
+    if (/^[0-9]/.test(w)) return w;
+    return w.charAt(0).toUpperCase() + w.slice(1);
+  });
+}
+const CHROME_CSS = `
+  header.oa-top{background:var(--navy);color:#fff;position:relative;z-index:30}
+  .oa-topin{max-width:1040px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;gap:14px}
+  .oa-topin .oa-logo{height:30px;width:auto;display:block;flex:0 0 auto}
+  .oa-nav{margin-left:auto;display:flex;align-items:center;gap:4px}
+  .oa-nav a{color:#CBDBE3;text-decoration:none;font-size:14px;font-weight:600;padding:7px 10px;border-radius:999px;white-space:nowrap}
+  .oa-nav a:hover{color:#fff}
+  .oa-nav a.on{color:#fff;font-weight:700;background:rgba(255,255,255,.12)}
+  .oa-cta{margin-left:6px;display:inline-flex;align-items:center;gap:6px;background:#c2542c;color:#fff !important;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
+  .oa-burger{margin-left:auto;display:none;background:none;border:0;color:#fff;padding:8px;border-radius:8px;cursor:pointer}
+  .oa-menu{display:none;background:#102A3A;border-top:1px solid rgba(255,255,255,.08)}
+  .oa-menu a{display:block;color:#E5EEF4;text-decoration:none;font-weight:600;padding:12px 18px;border-bottom:1px solid rgba(255,255,255,.06)}
+  .oa-menu a.on{color:#fff;background:rgba(255,255,255,.06)}
+  .oa-menu.open{display:block}
+  @media(max-width:900px){.oa-nav{display:none}.oa-burger{display:inline-flex}}
+  .oa-tabbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid #ECE3D6;padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));justify-content:space-around}
+  .oa-tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;color:#5C665F;text-decoration:none;font-size:11px;font-weight:600;padding:4px 2px;border-radius:10px}
+  .oa-tabbar a[aria-current="page"]{color:#C2542C}
+  @media(max-width:760px){.oa-tabbar{display:flex}body{padding-bottom:70px}}
+  footer.oa-foot{background:var(--navy);color:#CBDBE3;margin-top:40px}
+  .oa-footin{max-width:1040px;margin:0 auto;padding:30px 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px}
+  .oa-foot h4{color:#fff;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 10px}
+  .oa-foot a{display:block;color:#CBDBE3;text-decoration:none;font-size:14px;padding:3px 0}
+  .oa-foot a:hover{color:#fff;text-decoration:underline}
+  .oa-footbar{border-top:1px solid rgba(255,255,255,.1);text-align:center;font-size:13px;color:#9FB4C0;padding:16px}
+`;
+const _NAV = [["home", "Home", "/"], ["events", "Events", "/events"], ["directory", "Directory", "/directory"], ["resources", "Resources", "/?page=resources"], ["garbage", "Garbage", "/?page=garbage"], ["transit", "Transit", "/?page=transit"], ["about", "About", "/?page=about"], ["volunteer", "Volunteer", "/volunteer"]];
+function chromeHeader(active) {
+  const nav = _NAV.map(([k, l, h]) => `<a href="${h}"${k === active ? ' class="on" aria-current="page"' : ""}>${l}</a>`).join("");
+  const menu = _NAV.map(([k, l, h]) => `<a href="${h}"${k === active ? ' class="on" aria-current="page"' : ""}>${l}</a>`).join("") + `<a href="/?page=contact">List your business free</a>`;
+  return `<header class="oa-top"><div class="oa-topin">
+  <a href="/"><img class="oa-logo" src="/assets/brand/logo/our-airdrie-wordmark-reversed.svg" alt="Our Airdrie"></a>
+  <nav class="oa-nav" aria-label="Primary">${nav}<a class="oa-cta" href="/?page=contact">List your business free</a></nav>
+  <button class="oa-burger" aria-label="Menu" aria-expanded="false" aria-controls="oaMenu" onclick="oaMenu(this)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="oa-bi" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div><div class="oa-menu" id="oaMenu">${menu}</div></header>`;
+}
+const _ICON = {
+  today: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 3l9 6.5"/><path d="M5 10v10h14V10"/></svg>',
+  events: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>',
+  directory: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>',
+  pickup: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19a2 2 0 0 1-2-2l-1-9h16l-1 9a2 2 0 0 1-2 2Z"/><path d="M9 8V5a3 3 0 0 1 6 0v3"/></svg>',
+  more: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
+};
+function chromeTabbar(active) {
+  const T = [["today", "Today", "/"], ["events", "Events", "/events"], ["directory", "Directory", "/directory"], ["pickup", "Pickup", "/?page=garbage"], ["more", "More", "/?page=about"]];
+  return `<nav class="oa-tabbar" aria-label="Primary">` + T.map(([k, l, h]) => `<a href="${h}"${k === active ? ' aria-current="page"' : ""}>${_ICON[k] || ""}<span>${l}</span></a>`).join("") + `</nav>`;
+}
+function chromeFooter() {
+  return `<footer class="oa-foot"><div class="oa-footin">
+  <div><h4>Explore</h4><a href="/events">Events</a><a href="/directory">Directory</a><a href="/?page=resources">Resources</a><a href="/volunteer">Volunteer Airdrie</a></div>
+  <div><h4>Living in Airdrie</h4><a href="/?page=garbage">Garbage &amp; recycling</a><a href="/?page=transit">Transit</a><a href="/?page=about">About &amp; FAQ</a></div>
+  <div><h4>Our Airdrie</h4><a href="/?page=contact">List your business free</a><a href="/?page=contact">Contact</a><a href="/privacy">Privacy</a></div>
+</div><div class="oa-footbar">A free community directory for Airdrie, Alberta · Updated daily · <a href="/" style="color:#CBDBE3">ourairdrie.ca</a></div></footer>`;
+}
+const CHROME_JS = `<script>function oaMenu(b){var m=document.getElementById("oaMenu");if(!m)return;var open=m.classList.toggle("open");b.setAttribute("aria-expanded",open?"true":"false");var p=b.querySelector(".oa-bi");if(p)p.setAttribute("d",open?"M6 6l12 12M18 6 6 18":"M4 7h16M4 12h16M4 17h16");}</script>`;
+
 module.exports = {
   SITE, TZID, SUPABASE_BASE, ANON_KEY, esc, fetchEvent, fetchBusiness, resolveTimes,
-  buildIcs, googleUrl, outlookUrl, locationOf, pageUrlOf, descriptionOf, logInteraction
+  buildIcs, googleUrl, outlookUrl, locationOf, pageUrlOf, descriptionOf, logInteraction,
+  displayName, CHROME_CSS, CHROME_JS, chromeHeader, chromeTabbar, chromeFooter
 };

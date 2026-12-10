@@ -11,7 +11,7 @@
  * (in the sitemap, index,follow); the rest render noindex,follow - reachable and
  * shareable, kept out of Google's index to avoid thin-content signals.
  */
-const { SITE, ANON_KEY, fetchBusiness, logInteraction } = require("./cal/_shared");
+const { SITE, ANON_KEY, fetchBusiness, logInteraction, displayName, CHROME_CSS, CHROME_JS, chromeHeader, chromeTabbar, chromeFooter } = require("./cal/_shared");
 
 const esc = s => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const attr = s => esc(s).replace(/'/g, "&#39;");
@@ -28,7 +28,7 @@ const TRACK = `<script>/* oa-track-page (anon key, public-safe) */(function(){if
 const SUB_URL = "https://qehxqhgpypublcqxocgt.supabase.co/rest/v1/form_submissions";
 const SIGNUP = `<div class="signup"><h3>Never miss what's on in Airdrie</h3><p>Everything on in Airdrie, in one free email each week. Unsubscribe in one click.</p><div id="oa-sub-form" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:430px;margin:16px auto 0;"><input id="oa-sub-email" type="email" placeholder="you@email.com" style="flex:1;min-width:190px;padding:12px 14px;border:none;border-radius:10px;font-size:15px;color:#22302E;"><button id="oa-sub-btn" onclick="oaSubscribe()" style="border:none;background:var(--orangeT);color:#fff;font-weight:700;font-size:15px;padding:12px 22px;border-radius:10px;cursor:pointer;">Subscribe</button></div></div>`;
 const SUBJS = `<script>function oaSubscribe(){var K="${ANON_KEY}";var el=document.getElementById("oa-sub-email"),email=(el&&el.value||"").trim();if(!email||email.indexOf("@")<1||email.indexOf(".",email.indexOf("@"))<0){alert("Please enter a valid email address.");return;}var btn=document.getElementById("oa-sub-btn");btn.textContent="Subscribing…";btn.disabled=true;fetch("${SUB_URL}",{method:"POST",headers:{apikey:K,Authorization:"Bearer "+K,"Content-Type":"application/json","Prefer":"return=minimal"},body:JSON.stringify({form_type:"newsletter",payload:{email:email,source:"directory"}})}).then(function(r){if(!r.ok)throw new Error("http");try{fetch("/api/welcome-email",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:email,type:"resident"})}).catch(function(){});}catch(e){}document.getElementById("oa-sub-form").innerHTML='<p style="margin:0;font-weight:700;color:#fff;">✓ Thanks! You are subscribed. Check your inbox to confirm.</p>';}).catch(function(){btn.textContent="Subscribe";btn.disabled=false;alert("Sorry, something went wrong. Please try again.");});}</script>`;
-const FOOT = `<footer><p>Listing details are drawn from public business records and may change — always worth a quick call ahead.<br><a href="${SITE}">ourairdrie.ca</a> · A free community directory for Airdrie, Alberta · Updated regularly.</p></footer>`;
+const FOOT = `<div class="note" style="color:var(--mute);font-size:13px;text-align:center;margin-top:30px"><p>Listing details are drawn from public business records and may change — always worth a quick call ahead.</p></div>`;
 
 const STYLE = `<style>
   :root{--navy:${C.navy};--orange:${C.orange};--deepO:${C.deepO};--cream:${C.cream};--page:${C.page};--ink:${C.ink};--body:${C.body};--mute:${C.mute};--border:${C.border};--blue:${C.blue};--gold:${C.gold};--green:${C.green};--orangeT:#BE5530}
@@ -64,6 +64,7 @@ const STYLE = `<style>
   .signup h3{font-family:'Bricolage Grotesque',Georgia,serif;font-size:22px}.signup p{color:#AEC6D2;margin:8px 0 14px}
   footer{color:var(--mute);font-size:13px;text-align:center;margin-top:34px}footer a{color:var(--blue)}
   @media(max-width:600px){.biz-hero h1{font-size:25px}}
+${CHROME_CSS}
 </style>`;
 
 function page(b) {
@@ -71,16 +72,17 @@ function page(b) {
   const bizSlug = bizSlugOf(b);
   const url = `${SITE}/directory/${catSlug}/${bizSlug}`;
   const cat = b.category || "Business";
+  const dn = displayName(b.name);
   const addr = (b.address || "").trim();
   const site = normUrl(b.website);
   const tel = telHref(b.phone);
   const noindex = !addr; // data gate: index only businesses with a street address
-  const title = `${b.name} — ${cat} in Airdrie, AB | Our Airdrie`;
-  const desc = trim(`${b.name} — ${cat} in Airdrie, Alberta.` + (addr ? ` ${addr}.` : "") + (b.phone ? ` Phone ${b.phone}.` : "") + ` Find local businesses on Our Airdrie.`, 155);
+  const title = `${dn} — ${cat} in Airdrie, AB | Our Airdrie`;
+  const desc = trim(`${dn} — ${cat} in Airdrie, Alberta.` + (addr ? ` ${addr}.` : "") + (b.phone ? ` Phone ${b.phone}.` : "") + ` Find local businesses on Our Airdrie.`, 155);
   const dest = encodeURIComponent([b.name, addr || "Airdrie AB"].filter(Boolean).join(", "));
 
   // LocalBusiness JSON-LD, only the fields we actually have.
-  const ld = { "@context": "https://schema.org", "@type": "LocalBusiness", "name": b.name, "url": url };
+  const ld = { "@context": "https://schema.org", "@type": "LocalBusiness", "name": dn, "url": url };
   if (addr) {
     const pa = { "@type": "PostalAddress", "streetAddress": addr, "addressCountry": "CA" };
     if (/airdrie/i.test(addr)) pa.addressLocality = "Airdrie";
@@ -105,7 +107,7 @@ function page(b) {
 <link rel="canonical" href="${url}">
 <meta name="robots" content="${noindex ? "noindex,follow" : "index,follow"}">
 <meta property="og:type" content="website">
-<meta property="og:title" content="${attr(b.name + " · " + cat + " · Airdrie")}">
+<meta property="og:title" content="${attr(dn + " · " + cat + " · Airdrie")}">
 <meta property="og:description" content="${attr(desc)}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${SITE}/assets/brand/social/share-image-1200x630.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -116,12 +118,12 @@ function page(b) {
 ${STYLE}
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 ${GA}</head><body>
-<header class="top"><div class="topin"><img src="/assets/brand/logo/our-airdrie-wordmark-reversed.svg" alt="Our Airdrie"><a href="${SITE}">Full site &rarr;</a></div></header>`;
+${chromeHeader("directory")}`;
 
   const body = `
 <main class="wrap">
-  <div class="crumb"><a href="${SITE}/directory">Directory</a> › <a href="${SITE}/directory/${catSlug}">${esc(cat)}</a> › ${esc(trim(b.name, 60))}</div>
-  <div class="biz-hero"><span class="tag">${esc(cat)}</span><h1>${esc(b.name)}</h1><div class="sub">${addr ? esc(addr) : "Airdrie, Alberta"}</div></div>
+  <div class="crumb"><a href="${SITE}/directory">Directory</a> › <a href="${SITE}/directory/${catSlug}">${esc(cat)}</a> › ${esc(trim(dn, 60))}</div>
+  <div class="biz-hero"><span class="tag">${esc(cat)}</span><h1>${esc(dn)}</h1><div class="sub">${addr ? esc(addr) : "Airdrie, Alberta"}</div></div>
   <div class="acts">
     <a class="btn p" href="https://www.google.com/maps/dir/?api=1&destination=${dest}" target="_blank" rel="noopener">📍 Directions</a>
     ${tel ? `<a class="btn s" href="${attr(tel)}">📞 Call</a>` : ""}
@@ -129,7 +131,7 @@ ${GA}</head><body>
     <button class="btn s" onclick="oaShare()">🔗 Share</button>
   </div>
   <div class="body">
-    <p>${esc(b.name)} is listed under ${esc(cat)} in the Our Airdrie community business directory${addr ? "." : " for Airdrie, Alberta."}</p>
+    <p>${esc(dn)} is listed under ${esc(cat)} in the Our Airdrie community business directory${addr ? "." : " for Airdrie, Alberta."}</p>
     <h2>Details</h2>
     <ul class="facts">${facts}</ul>
     <a class="back" href="${SITE}/directory/${catSlug}">&larr; More ${esc(cat.toLowerCase())} in Airdrie</a>
@@ -137,8 +139,9 @@ ${GA}</head><body>
   ${SIGNUP}
   ${FOOT}
 </main>
-<script>function oaShare(){var d={title:${JSON.stringify(b.name)},text:${JSON.stringify(trim(b.name + " · Airdrie", 90))},url:location.href};if(navigator.share){navigator.share(d).catch(function(){});}else{navigator.clipboard&&navigator.clipboard.writeText(location.href);var bt=event.currentTarget;var t=bt.textContent;bt.textContent="✓ Link copied";setTimeout(function(){bt.textContent=t;},1800);}}</script>
-${TRACK}${SUBJS}
+${chromeFooter()}${chromeTabbar("directory")}
+<script>function oaShare(){var d={title:${JSON.stringify(dn)},text:${JSON.stringify(trim(dn + " · Airdrie", 90))},url:location.href};if(navigator.share){navigator.share(d).catch(function(){});}else{navigator.clipboard&&navigator.clipboard.writeText(location.href);var bt=event.currentTarget;var t=bt.textContent;bt.textContent="✓ Link copied";setTimeout(function(){bt.textContent=t;},1800);}}</script>
+${CHROME_JS}${TRACK}${SUBJS}
 </body></html>`;
   return { html: head + body, url, catSlug, bizSlug, noindex };
 }

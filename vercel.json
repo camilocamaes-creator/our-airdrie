@@ -10,7 +10,13 @@
   "redirects": [
     { "source": "/", "has": [{ "type": "query", "key": "page", "value": "events" }], "destination": "/events", "permanent": true },
     { "source": "/", "has": [{ "type": "query", "key": "page", "value": "directory" }], "destination": "/directory", "permanent": true },
-    { "source": "/", "has": [{ "type": "query", "key": "event", "value": "(?<eid>[0-9]+)" }], "destination": "/api/e?id=:eid", "permanent": false }
+    { "source": "/", "has": [{ "type": "query", "key": "event", "value": "(?<eid>[0-9]+)" }], "destination": "/api/e?id=:eid", "permanent": false },
+    { "source": "/this-weekend", "destination": "/events/this-weekend", "permanent": true },
+    { "source": "/this-week", "destination": "/events/this-week", "permanent": true },
+    { "source": "/garbage", "destination": "/?page=garbage", "permanent": true },
+    { "source": "/garbage/:hood", "destination": "/?page=garbage", "permanent": true },
+    { "source": "/transit", "destination": "/?page=transit", "permanent": true },
+    { "source": "/resources", "destination": "/?page=resources", "permanent": true }
   ],
   "headers": [
     { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
