@@ -213,7 +213,7 @@ const CHROME_CSS = `
   .oa-menu a{display:block;color:#E5EEF4;text-decoration:none;font-weight:600;padding:12px 18px;border-bottom:1px solid rgba(255,255,255,.06)}
   .oa-menu a.on{color:#fff;background:rgba(255,255,255,.06)}
   .oa-menu.open{display:block}
-  @media(max-width:900px){.oa-nav{display:none}.oa-burger{display:inline-flex}}
+  @media(max-width:1200px){.oa-nav{display:none}.oa-burger{display:inline-flex}}
   .oa-tabbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid #ECE3D6;padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));justify-content:space-around}
   .oa-tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;color:#5C665F;text-decoration:none;font-size:11px;font-weight:600;padding:4px 2px;border-radius:10px}
   .oa-tabbar a[aria-current="page"]{color:#C2542C}
@@ -224,7 +224,15 @@ const CHROME_CSS = `
   .oa-foot a{display:block;color:#CBDBE3;text-decoration:none;font-size:14px;padding:3px 0}
   .oa-foot a:hover{color:#fff;text-decoration:underline}
   .oa-footbar{border-top:1px solid rgba(255,255,255,.1);text-align:center;font-size:13px;color:#9FB4C0;padding:16px}
+  @media(max-width:1200px){#oa-lang{display:none !important}}
+  .oa-menu-lang{padding:12px 18px 14px;border-top:1px solid rgba(255,255,255,.08)}
+  .oa-menu-lh{display:block;color:#9FB4C0;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:9px}
+  .oa-menu-lang button{display:inline-block;background:rgba(255,255,255,.06);color:#E5EEF4;border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:8px 13px;margin:0 7px 7px 0;font-size:14px;font-weight:600;cursor:pointer;min-height:40px}
+  .oa-menu-lang button:hover{background:rgba(255,255,255,.12);color:#fff}
 `;
+const _LANG_MENU = `<div class="oa-menu-lang notranslate" translate="no" role="group" aria-label="Language"><span class="oa-menu-lh">Language</span>`
+  + [["en","English"],["es","Español"],["fr","Français"],["zh-CN","中文"],["hi","हिन्दी"],["pa","ਪੰਜਾਬੀ"]]
+    .map(([c, l]) => `<button type="button" onclick="oaSetLang('${c}')">${l}</button>`).join("") + `</div>`;
 const _NAV = [["home", "Home", "/"], ["events", "Events", "/events"], ["directory", "Directory", "/directory"], ["resources", "Resources", "/?page=resources"], ["garbage", "Garbage", "/?page=garbage"], ["transit", "Transit", "/?page=transit"], ["about", "About", "/?page=about"], ["volunteer", "Volunteer", "/volunteer"]];
 function chromeHeader(active) {
   const nav = _NAV.map(([k, l, h]) => `<a href="${h}"${k === active ? ' class="on" aria-current="page"' : ""}>${l}</a>`).join("");
@@ -233,7 +241,7 @@ function chromeHeader(active) {
   <a href="/"><img class="oa-logo" src="/assets/brand/logo/our-airdrie-wordmark-reversed.svg" alt="Our Airdrie"></a>
   <nav class="oa-nav" aria-label="Primary">${nav}<a class="oa-cta" href="/?page=contact">List your business free</a></nav>
   <button class="oa-burger" aria-label="Menu" aria-expanded="false" aria-controls="oaMenu" onclick="oaMenu(this)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="oa-bi" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-</div><div class="oa-menu" id="oaMenu">${menu}</div></header>`;
+</div><div class="oa-menu" id="oaMenu">${menu}${_LANG_MENU}</div></header>`;
 }
 const _ICON = {
   today: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 3l9 6.5"/><path d="M5 10v10h14V10"/></svg>',
@@ -250,10 +258,11 @@ function chromeFooter() {
   return `<footer class="oa-foot"><div class="oa-footin">
   <div><h4>Explore</h4><a href="/events">Events</a><a href="/directory">Directory</a><a href="/?page=resources">Resources</a><a href="/volunteer">Volunteer Airdrie</a></div>
   <div><h4>Living in Airdrie</h4><a href="/?page=garbage">Garbage &amp; recycling</a><a href="/?page=transit">Transit</a><a href="/?page=about">About &amp; FAQ</a></div>
-  <div><h4>Our Airdrie</h4><a href="/?page=contact">List your business free</a><a href="/?page=contact">Contact</a><a href="/privacy">Privacy</a></div>
+  <div><h4 class="notranslate" translate="no">Our Airdrie</h4><a href="/?page=contact">List your business free</a><a href="/?page=contact">Contact</a><a href="/privacy.html">Privacy</a></div>
 </div><div class="oa-footbar">A free community directory for Airdrie, Alberta · Updated daily · <a href="/" style="color:#CBDBE3">ourairdrie.ca</a></div></footer>`;
 }
-const CHROME_JS = `<script>function oaMenu(b){var m=document.getElementById("oaMenu");if(!m)return;var open=m.classList.toggle("open");b.setAttribute("aria-expanded",open?"true":"false");var p=b.querySelector(".oa-bi");if(p)p.setAttribute("d",open?"M6 6l12 12M18 6 6 18":"M4 7h16M4 12h16M4 17h16");}</script>`;
+const CHROME_JS = `<script>function oaMenu(b){var m=document.getElementById("oaMenu");if(!m)return;var open=m.classList.toggle("open");b.setAttribute("aria-expanded",open?"true":"false");var p=b.querySelector(".oa-bi");if(p)p.setAttribute("d",open?"M6 6l12 12M18 6 6 18":"M4 7h16M4 12h16M4 17h16");}
+function oaSetLang(c){var h=location.hostname,exp="googtrans=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/",root=(h.indexOf(".")>0&&!/^\\d{1,3}(\\.\\d{1,3}){3}$/.test(h))?h.split(".").slice(-2).join("."):null;document.cookie=exp;if(root)document.cookie=exp+";domain=."+root;if(c&&c!=="en"){document.cookie="googtrans=/en/"+c+";path=/";if(root)document.cookie="googtrans=/en/"+c+";path=/;domain=."+root;}location.reload();}</script>`;
 
 module.exports = {
   SITE, TZID, SUPABASE_BASE, ANON_KEY, esc, fetchEvent, fetchBusiness, resolveTimes,

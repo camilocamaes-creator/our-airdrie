@@ -20,6 +20,22 @@ function slugify(s) { return String(s || "item").toLowerCase().normalize("NFKD")
 const catSlugOf = c => slugify(c || "other-uncategorized");
 const bizSlugOf = b => slugify(b.name) + "-" + b.id;
 const normUrl = u => { u = String(u || "").trim(); if (!u) return ""; return /^https?:\/\//i.test(u) ? u : "https://" + u; };
+// item 11: only return a usable URL for a plausible website. Rejects junk data
+// (http://NA, "Under Construction", bare emails, URLs with spaces, no-dot hosts)
+// so the Website button is hidden rather than linking nowhere. Source unchanged.
+const validSite = raw => {
+  let u = String(raw || "").trim();
+  if (!u || /\s/.test(u)) return "";
+  if (/@/.test(u) && !/^https?:\/\//i.test(u)) return "";
+  if (/^(na|n\/a|n\.a\.?|none|nil|tbd|tba|undefined|null|pending|unknown|under[-\s]?construction|coming[-\s]?soon)$/i.test(u)) return "";
+  if (!/^https?:\/\//i.test(u)) u = "https://" + u;
+  let pu;
+  try { pu = new URL(u); } catch (e) { return ""; }
+  if (pu.username || pu.password) return "";   // reject e.g. http://name@gmail.com (a bare email given a scheme)
+  const host = pu.hostname;
+  if (!host || !/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(host)) return "";
+  return u;
+};
 const telHref = p => { const d = String(p || "").replace(/[^0-9]/g, ""); if (!d) return ""; return "tel:+" + (d.length === 10 ? "1" + d : d); };
 
 const C = { navy: "#173445", blue: "#1E5677", orange: "#E07A4F", deepO: "#D2683C", cream: "#FBF7F0", page: "#EAE3D6", ink: "#22302E", body: "#46544F", mute: "#5C665F", border: "#EAE2D3", gold: "#E7A15E", green: "#3F8E6E" };
@@ -74,7 +90,7 @@ function page(b) {
   const cat = b.category || "Business";
   const dn = displayName(b.name);
   const addr = (b.address || "").trim();
-  const site = normUrl(b.website);
+  const site = validSite(b.website);
   const tel = telHref(b.phone);
   const noindex = !addr; // data gate: index only businesses with a street address
   const title = `${dn} — ${cat} in Airdrie, AB | Our Airdrie`;
@@ -102,7 +118,7 @@ function page(b) {
   const head = `<!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(title)}</title>
+<title translate="no">${esc(title)}</title>
 <meta name="description" content="${attr(desc)}">
 <link rel="canonical" href="${url}">
 <meta name="robots" content="${noindex ? "noindex,follow" : "index,follow"}">
@@ -123,7 +139,7 @@ ${chromeHeader("directory")}`;
   const body = `
 <main class="wrap">
   <div class="crumb"><a href="${SITE}/directory">Directory</a> › <a href="${SITE}/directory/${catSlug}">${esc(cat)}</a> › ${esc(trim(dn, 60))}</div>
-  <div class="biz-hero"><span class="tag">${esc(cat)}</span><h1>${esc(dn)}</h1><div class="sub">${addr ? esc(addr) : "Airdrie, Alberta"}</div></div>
+  <div class="biz-hero"><span class="tag">${esc(cat)}</span><h1 class="notranslate" translate="no">${esc(dn)}</h1><div class="sub">${addr ? esc(addr) : "Airdrie, Alberta"}</div></div>
   <div class="acts">
     <a class="btn p" href="https://www.google.com/maps/dir/?api=1&destination=${dest}" target="_blank" rel="noopener">📍 Directions</a>
     ${tel ? `<a class="btn s" href="${attr(tel)}">📞 Call</a>` : ""}
