@@ -215,7 +215,111 @@
 </div><div class="oa-footbar">A free community directory for Airdrie, Alberta · Updated daily · <a href="/" style="color:#CBDBE3">ourairdrie.ca</a></div></footer><nav class="oa-tabbar" aria-label="Primary"><a href="/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 3l9 6.5"/><path d="M5 10v10h14V10"/></svg><span>Today</span></a><a href="/events" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg><span>Events</span></a><a href="/directory"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span>Directory</span></a><a href="/?page=garbage"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19a2 2 0 0 1-2-2l-1-9h16l-1 9a2 2 0 0 1-2 2Z"/><path d="M9 8V5a3 3 0 0 1 6 0v3"/></svg><span>Pickup</span></a><a href="/?page=about"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>More</span></a></nav>
 <script>function oaShare(){var d={title:"Family Steam",text:"Family Steam · Airdrie",url:location.href};if(navigator.share){navigator.share(d).catch(function(){});}else{navigator.clipboard&&navigator.clipboard.writeText(location.href);var b=event.currentTarget;var t=b.textContent;b.textContent="✓ Link copied";setTimeout(function(){b.textContent=t;},1800);}}</script>
 <script>function oaMenu(b){var m=document.getElementById("oaMenu");if(!m)return;var open=m.classList.toggle("open");b.setAttribute("aria-expanded",open?"true":"false");var p=b.querySelector(".oa-bi");if(p)p.setAttribute("d",open?"M6 6l12 12M18 6 6 18":"M4 7h16M4 12h16M4 17h16");}
-function oaSetLang(c){var h=location.hostname,exp="googtrans=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/",root=(h.indexOf(".")>0&&!/^\d{1,3}(\.\d{1,3}){3}$/.test(h))?h.split(".").slice(-2).join("."):null;document.cookie=exp;if(root)document.cookie=exp+";domain=."+root;if(c&&c!=="en"){document.cookie="googtrans=/en/"+c+";path=/";if(root)document.cookie="googtrans=/en/"+c+";path=/;domain=."+root;}location.reload();}</script><script>/* oa-track-page (anon key, public-safe) */(function(){if(location.protocol==="file:")return;var K="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFlaHhxaGdweXB1YmxjcXhvY2d0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIzMDM4MDUsImV4cCI6MjA5Nzg3OTgwNX0.sj8mCISeMRHqSP-6nOgMtuzn8segvXiD4BccVDXB8jA",U="https://qehxqhgpypublcqxocgt.supabase.co/rest/v1/interactions";function sid(){try{var s=localStorage.getItem("oa_sid");if(!s){s=Date.now().toString(36)+Math.random().toString(36).slice(2,10);localStorage.setItem("oa_sid",s);}return s;}catch(e){return"anon";}}function log(t,v){try{fetch(U,{method:"POST",keepalive:true,headers:{apikey:K,Authorization:"Bearer "+K,"Content-Type":"application/json","Prefer":"return=minimal"},body:JSON.stringify({interaction_type:t,value:v,session_id:sid()})}).catch(function(){});}catch(e){}}firePV();function firePV(){try{log("page_view",location.pathname);}catch(e){}}})();</script><script>function oaSubscribe(){var K="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFlaHhxaGdweXB1YmxjcXhvY2d0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIzMDM4MDUsImV4cCI6MjA5Nzg3OTgwNX0.sj8mCISeMRHqSP-6nOgMtuzn8segvXiD4BccVDXB8jA";var el=document.getElementById("oa-sub-email"),email=(el&&el.value||"").trim();if(!email||email.indexOf("@")<1||email.indexOf(".",email.indexOf("@"))<0){alert("Please enter a valid email address.");return;}var btn=document.getElementById("oa-sub-btn");btn.textContent="Subscribing…";btn.disabled=true;fetch("https://qehxqhgpypublcqxocgt.supabase.co/rest/v1/form_submissions",{method:"POST",headers:{apikey:K,Authorization:"Bearer "+K,"Content-Type":"application/json","Prefer":"return=minimal"},body:JSON.stringify({form_type:"newsletter",payload:{email:email,source:(location.pathname||"").split("/").join("")||"events"}})}).then(function(r){if(!r.ok)throw new Error("http");try{fetch("/api/welcome-email",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:email,type:"resident"})}).catch(function(){});}catch(e){}document.getElementById("oa-sub-form").innerHTML='<p style="margin:0;font-weight:700;color:#fff;">✓ Thanks! You are subscribed. Check your inbox to confirm.</p>';}).catch(function(){btn.textContent="Subscribe";btn.disabled=false;alert("Sorry, something went wrong. Please try again.");});}</script>
+function oaSetLang(c){var h=location.hostname,exp="googtrans=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/",root=(h.indexOf(".")>0&&!/^\d{1,3}(\.\d{1,3}){3}$/.test(h))?h.split(".").slice(-2).join("."):null;document.cookie=exp;if(root)document.cookie=exp+";domain=."+root;if(c&&c!=="en"){document.cookie="googtrans=/en/"+c+";path=/";if(root)document.cookie="googtrans=/en/"+c+";path=/;domain=."+root;}location.reload();}</script>
+<script>/*oa-weekend-guide-v2*/(function(){
+  if(window.__oaWG)return; window.__oaWG=1;
+  var DAY=2592000000;
+  var SB="https://qehxqhgpypublcqxocgt.supabase.co/rest/v1/";
+  var KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFlaHhxaGdweXB1YmxjcXhvY2d0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIzMDM4MDUsImV4cCI6MjA5Nzg3OTgwNX0.sj8mCISeMRHqSP-6nOgMtuzn8segvXiD4BccVDXB8jA";
+  function lg(k){try{return localStorage.getItem(k);}catch(e){return null;}}
+  function st(k,v){try{localStorage.setItem(k,v);}catch(e){}}
+  function sid(){try{var s=localStorage.getItem("oa_sid");if(!s){s=Date.now().toString(36)+Math.random().toString(36).slice(2,10);localStorage.setItem("oa_sid",s);}return s;}catch(e){return "anon";}}
+  function track(v){try{fetch(SB+"interactions",{method:"POST",keepalive:true,headers:{apikey:KEY,Authorization:"Bearer "+KEY,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify({interaction_type:"subscribe_box",value:v,session_id:sid()})}).catch(function(){});}catch(e){}}
+  if(lg("oa_subscribed")==="1")return;
+  var lastc=parseInt(lg("oa_sub_banner")||"0",10); if(lastc&&Date.now()-lastc<DAY)return;
+  var io=null,node=null,shown=false,closed=false,fired=false,want=false,sectionOn=false,tid=null,armTries=0,armIv=null,observed=null,visIv=null;
+  var CSS=".oa-wg{position:fixed;z-index:2147483000;box-sizing:border-box;right:24px;bottom:72px;width:380px;max-width:calc(100vw - 24px);opacity:0;transform:translateY(16px);transition:opacity .4s ease,transform .4s ease;}"
+    +".oa-wg.oa-wg-in{opacity:1;transform:translateY(0);}"
+    +".oa-wg-card{position:relative;background:#fff;border:1px solid #ece3d6;border-radius:20px;box-shadow:0 14px 34px -10px rgba(22,60,79,.45);padding:16px 16px 14px;font-family:'Hanken Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:#163c4f;}"
+    +".oa-wg-x{position:absolute;top:8px;right:8px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:0;background:transparent;color:#163c4f;cursor:pointer;border-radius:50%;padding:0;}"
+    +".oa-wg-x:hover{background:#f4efe7;}.oa-wg-x svg{width:18px;height:18px;}"
+    +".oa-wg-top{display:flex;gap:12px;align-items:flex-start;padding-right:30px;}"
+    +".oa-wg-icon{flex:none;width:44px;height:44px;border-radius:12px;background:#163c4f;position:relative;overflow:hidden;}"
+    +".oa-wg-icon:before{content:'';position:absolute;left:12px;top:9px;width:20px;height:20px;border-radius:50%;background:#f0b55c;}"
+    +".oa-wg-icon:after{content:'';position:absolute;left:-4px;right:-4px;bottom:7px;height:9px;border-top:3px solid #fbf6f0;border-radius:50% 50% 0 0;}"
+    +".oa-wg-eye{font:800 11px/1 'Hanken Grotesk',Arial,sans-serif;letter-spacing:.14em;color:#c8572f;margin:1px 0 3px;}"
+    +".oa-wg-head{font-family:'Bricolage Grotesque','Hanken Grotesk',Georgia,serif;font-weight:700;font-size:18px;line-height:1.15;margin:0;color:#163c4f;}"
+    +".oa-wg-sub{font-size:12.5px;color:#5b6b75;margin:4px 0 0;line-height:1.4;}"
+    +".oa-wg form{display:flex;gap:8px;margin-top:12px;align-items:stretch;}"
+    +".oa-wg-email{flex:1;min-width:0;height:44px;border:1.5px solid #d8cdbd;border-radius:12px;padding:0 12px;font:500 15px 'Hanken Grotesk',Arial,sans-serif;color:#163c4f;background:#fbf6f0;}"
+    +".oa-wg-go{flex:none;height:44px;border:0;border-radius:12px;background:#c8572f;color:#fff;font:700 15px 'Hanken Grotesk',Arial,sans-serif;padding:0 16px;cursor:pointer;}"
+    +".oa-wg-go:disabled{opacity:.7;cursor:default;}"
+    +".oa-wg-hp{position:absolute !important;left:-9999px !important;width:1px;height:1px;opacity:0;}"
+    +".oa-wg-sr{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;}"
+    +".oa-wg-fine{font-size:11px;color:#8a979f;margin:8px 0 0;}"
+    +".oa-wg-msg{display:none;font-size:12px;color:#c8572f;margin:8px 0 0;}"
+    +".oa-wg-ok{display:flex;gap:12px;align-items:center;padding-right:30px;}"
+    +".oa-wg-tick{flex:none;width:44px;height:44px;border-radius:50%;background:#e9f1ee;color:#2e6b5a;display:flex;align-items:center;justify-content:center;}"
+    +"@media(max-width:760px){.oa-wg{left:12px;right:12px;width:auto;bottom:76px;}}";
+  var CARD='<div class="oa-wg-card">'
+    +'<button class="oa-wg-x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>'
+    +'<div class="oa-wg-top"><div class="oa-wg-icon" aria-hidden="true"></div>'
+    +'<div><p class="oa-wg-eye">THE WEEKEND GUIDE</p>'
+    +'<p class="oa-wg-head">Your Airdrie weekend, sorted every Friday</p>'
+    +'<p class="oa-wg-sub">The best events, markets and free things to do. One email a week.</p></div></div>'
+    +'<form novalidate>'
+    +'<input type="text" class="oa-wg-hp" tabindex="-1" autocomplete="off" aria-hidden="true">'
+    +'<label class="oa-wg-sr" for="oa-wg-email">Email address</label>'
+    +'<input id="oa-wg-email" class="oa-wg-email notranslate" translate="no" type="email" inputmode="email" autocomplete="email" placeholder="you@email.com">'
+    +'<button class="oa-wg-go" type="submit">Sign me up</button>'
+    +'</form>'
+    +'<p class="oa-wg-msg" role="alert"></p>'
+    +'<p class="oa-wg-fine">Free. Unsubscribe anytime.</p>'
+    +'</div>';
+  var OKAY='<button class="oa-wg-x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>'
+    +'<div class="oa-wg-ok"><div class="oa-wg-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg></div>'
+    +'<div><p class="oa-wg-head">You&#39;re in!</p><p class="oa-wg-sub">Check your inbox to confirm. See you Friday.</p></div></div>';
+  function addFont(){ if(document.getElementById("oa-wg-font"))return; try{var l=document.createElement("link");l.id="oa-wg-font";l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..700&family=Hanken+Grotesk:wght@400;600;700&display=swap";(document.head||document.documentElement).appendChild(l);}catch(e){} }
+  function addCss(){ if(document.getElementById("oa-wg-css"))return; var s=document.createElement("style");s.id="oa-wg-css";s.appendChild(document.createTextNode(CSS));(document.head||document.documentElement).appendChild(s); }
+  function secEl(){ return document.getElementById("oa-wg-signup"); }
+  function formOpen(){ var a=document.activeElement; if(!a)return false; var t=(a.tagName||"").toLowerCase(); if(t==="input"||t==="textarea"||t==="select")return true; if(a.isContentEditable)return true; return false; }
+  function build(){
+    if(closed||node||document.getElementById("oa-wg-box"))return;
+    addFont(); addCss();
+    node=document.createElement("div"); node.id="oa-wg-box"; node.className="oa-wg"; node.setAttribute("role","complementary"); node.setAttribute("aria-label","The Weekend Guide newsletter signup");
+    node.innerHTML=CARD;
+    (document.body||document.documentElement).appendChild(node);
+    requestAnimationFrame(function(){ if(node)node.className="oa-wg oa-wg-in"; });
+    var x=node.querySelector(".oa-wg-x"); if(x)x.onclick=function(){dismiss(true);};
+    var f=node.querySelector("form"); var inp=node.querySelector("input[type=email]"); var hp=node.querySelector(".oa-wg-hp"); var msg=node.querySelector(".oa-wg-msg"); var btn=node.querySelector("button[type=submit]");
+    if(f)f.addEventListener("submit",function(e){e.preventDefault(); doSub(inp,hp,msg,btn);});
+    refreshVis();
+    if(!visIv)visIv=setInterval(refreshVis,500);
+    if(!shown){shown=true; track("shown");}
+  }
+  function removeNode(){ if(!node)return; var n=node; node.className="oa-wg"; node=null; setTimeout(function(){try{n&&n.parentNode&&n.parentNode.removeChild(n);}catch(e){}},420); }
+  function dismiss(user){ if(user){st("oa_sub_banner",String(Date.now())); track("closed");} closed=true; cleanup(); removeNode(); }
+  function doSub(inp,hp,msg,btn){
+    if(hp&&hp.value){ okState(); return; }
+    var email=(inp.value||"").trim();
+    if(!email||email.indexOf("@")<1||email.indexOf(".",email.indexOf("@"))<0){ if(msg){msg.textContent="Please enter a valid email address.";msg.style.display="block";} try{inp.focus();}catch(e){} return; }
+    if(node&&node.__busy)return; if(node)node.__busy=true; if(btn){btn.disabled=true;btn.textContent="Signing you up...";} if(msg)msg.style.display="none";
+    fetch(SB+"form_submissions",{method:"POST",headers:{apikey:KEY,Authorization:"Bearer "+KEY,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify({form_type:"newsletter",payload:{email:email,source:"weekend-guide-box"}})})
+      .then(function(r){ if(!r.ok)throw new Error("w"+r.status);
+        try{fetch("/api/welcome-email",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:email,type:"resident"})}).catch(function(){});}catch(e){}
+        st("oa_subscribed","1"); track("signup"); okState();
+      })
+      .catch(function(){ if(node)node.__busy=false; if(btn){btn.disabled=false;btn.textContent="Sign me up";} if(msg){msg.textContent="Sorry, that did not go through. Please try again.";msg.style.display="block";} });
+  }
+  function okState(){
+    if(!node)return; var card=node.querySelector(".oa-wg-card"); if(card)card.innerHTML=OKAY;
+    var x=node.querySelector(".oa-wg-x"); if(x)x.onclick=function(){dismiss(false);};
+    setTimeout(function(){ closed=true; cleanup(); removeNode(); },6000);
+  }
+  function subscribed(){ return lg("oa_subscribed")==="1"; }
+  function secInView(){ var s=secEl(); if(!s)return false; var r=s.getBoundingClientRect(); return r.top<window.innerHeight&&r.bottom>0; }
+  function refreshVis(){ if(subscribed()){ if(node){closed=true; cleanup(); removeNode();} return; } if(node)node.style.visibility=secInView()?"hidden":"visible"; }
+  function pct(){ var se=document.documentElement; var sTop=window.pageYOffset||se.scrollTop||0; var h=(se.scrollHeight||document.body.scrollHeight||0)-window.innerHeight; return h>0?(sTop/h):0; }
+  function render(){ if(fired||closed||!want)return; if(subscribed()){closed=true; cleanup(); return;} if(secInView())return; if(formOpen())return; fired=true; build(); }
+  function arm(){ if(!window.IntersectionObserver)return; var s=secEl(); if(!s||s===observed)return; if(io){try{io.disconnect();}catch(e){}} observed=s; io=new IntersectionObserver(function(es){ sectionOn=es[0].isIntersecting; refreshVis(); if(!sectionOn)render(); },{threshold:0}); io.observe(s); }
+  function onScroll(){ arm(); if(!fired){ if(pct()>=0.6){ want=true; render(); } } else { refreshVis(); } }
+  function onBlur(){ setTimeout(render,60); }
+  function cleanup(){ if(tid)clearTimeout(tid); if(armIv){clearInterval(armIv);armIv=null;} if(visIv){clearInterval(visIv);visIv=null;} if(io){try{io.disconnect();}catch(e){}io=null;} window.removeEventListener("scroll",onScroll); document.removeEventListener("focusout",onBlur); }
+  tid=setTimeout(function(){ want=true; render(); },30000);
+  window.addEventListener("scroll",onScroll,{passive:true});
+  document.addEventListener("focusout",onBlur);
+  arm(); armIv=setInterval(function(){ armTries++; arm(); if(armTries>60){clearInterval(armIv);armIv=null;} },400);
+})();</script><script>/* oa-track-page (anon key, public-safe) */(function(){if(location.protocol==="file:")return;var K="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFlaHhxaGdweXB1YmxjcXhvY2d0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIzMDM4MDUsImV4cCI6MjA5Nzg3OTgwNX0.sj8mCISeMRHqSP-6nOgMtuzn8segvXiD4BccVDXB8jA",U="https://qehxqhgpypublcqxocgt.supabase.co/rest/v1/interactions";function sid(){try{var s=localStorage.getItem("oa_sid");if(!s){s=Date.now().toString(36)+Math.random().toString(36).slice(2,10);localStorage.setItem("oa_sid",s);}return s;}catch(e){return"anon";}}function log(t,v){try{fetch(U,{method:"POST",keepalive:true,headers:{apikey:K,Authorization:"Bearer "+K,"Content-Type":"application/json","Prefer":"return=minimal"},body:JSON.stringify({interaction_type:t,value:v,session_id:sid()})}).catch(function(){});}catch(e){}}firePV();function firePV(){try{log("page_view",location.pathname);}catch(e){}}})();</script><script>function oaSubscribe(){var K="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFlaHhxaGdweXB1YmxjcXhvY2d0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIzMDM4MDUsImV4cCI6MjA5Nzg3OTgwNX0.sj8mCISeMRHqSP-6nOgMtuzn8segvXiD4BccVDXB8jA";var el=document.getElementById("oa-sub-email"),email=(el&&el.value||"").trim();if(!email||email.indexOf("@")<1||email.indexOf(".",email.indexOf("@"))<0){alert("Please enter a valid email address.");return;}var btn=document.getElementById("oa-sub-btn");btn.textContent="Subscribing…";btn.disabled=true;fetch("https://qehxqhgpypublcqxocgt.supabase.co/rest/v1/form_submissions",{method:"POST",headers:{apikey:K,Authorization:"Bearer "+K,"Content-Type":"application/json","Prefer":"return=minimal"},body:JSON.stringify({form_type:"newsletter",payload:{email:email,source:(location.pathname||"").split("/").join("")||"events"}})}).then(function(r){if(!r.ok)throw new Error("http");try{fetch("/api/welcome-email",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:email,type:"resident"})}).catch(function(){});}catch(e){}try{localStorage.setItem("oa_subscribed","1")}catch(e){}document.getElementById("oa-sub-form").innerHTML='<p style="margin:0;font-weight:700;color:#fff;">✓ Thanks! You are subscribed. Check your inbox to confirm.</p>';}).catch(function(){btn.textContent="Subscribe";btn.disabled=false;alert("Sorry, something went wrong. Please try again.");});}</script>
 <div id="oa-lang" translate="no" class="notranslate" aria-label="Language">
   <button id="oa-lang-btn" aria-haspopup="true" aria-expanded="false">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
