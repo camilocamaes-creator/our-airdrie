@@ -10,7 +10,7 @@
  */
 'use strict';
 
-var CACHE_VERSION = 'oa-v1-2026-12-09';
+var CACHE_VERSION = 'oa-v1-2026-12-10';
 var SHELL_CACHE = 'oa-shell-' + CACHE_VERSION;
 var DATA_CACHE = 'oa-data-' + CACHE_VERSION;
 var IMG_CACHE = 'oa-img-' + CACHE_VERSION;
