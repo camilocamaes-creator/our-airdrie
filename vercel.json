@@ -21,7 +21,11 @@
     { "source": "/garbage/:hood", "destination": "/?page=garbage", "permanent": true },
     { "source": "/transit", "destination": "/?page=transit", "permanent": true },
     { "source": "/resources", "destination": "/?page=resources", "permanent": true },
-    { "source": "/privacy", "destination": "/privacy.html", "permanent": true }
+    { "source": "/privacy", "destination": "/privacy.html", "permanent": true },
+    { "source": "/newsletter", "destination": "/subscribe", "permanent": true },
+    { "source": "/newsletter/", "destination": "/subscribe", "permanent": true },
+    { "source": "/signup", "destination": "/subscribe", "permanent": true },
+    { "source": "/signup/", "destination": "/subscribe", "permanent": true }
   ],
   "headers": [
     { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },

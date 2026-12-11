@@ -733,5 +733,19 @@ document.addEventListener('DOMContentLoaded', async function() {
   }, true);
 })();
 </script>
+<script>/* oa-scroll-to-signup: #oa-wg-signup or ?subscribe=1 scrolls to the homepage signup after the app renders */
+(function(){
+  function wants(){try{if(location.hash==="#oa-wg-signup")return true;var p=new URLSearchParams(location.search||"");return p.get("subscribe")==="1";}catch(e){return location.hash==="#oa-wg-signup";}}
+  if(!wants())return;
+  var tries=0,iv=setInterval(function(){
+    var el=document.getElementById("oa-wg-signup");
+    if(el){clearInterval(iv);
+      try{el.scrollIntoView({behavior:"smooth",block:"center"});}catch(e){try{el.scrollIntoView();}catch(_){}}
+      var inp=el.querySelector("input[type=email]")||el.querySelector('input[placeholder="you@email.com"]');
+      if(inp){try{inp.focus({preventScroll:true});}catch(e){}}
+    } else if(++tries>60){clearInterval(iv);}
+  },100);
+})();
+</script>
 </body>
 </html>
