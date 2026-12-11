@@ -8,8 +8,8 @@
 <meta property="og:title" content="Give back in Airdrie — Top 10 volunteer roles">
 <meta property="og:description" content="This month's top 10 volunteer roles in Airdrie (December 2026), shared by Volunteer Airdrie — festivals, ongoing roles, board seats and youth/family-friendly ways to give back. Free community listing.">
 <meta property="og:url" content="https://www.ourairdrie.ca/volunteer">
-<meta property="og:image" content="https://www.ourairdrie.ca/assets/brand/social/share-image-1200x630.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Give back in Airdrie — Top 10 volunteer roles"><meta name="twitter:description" content="This month's top 10 volunteer roles in Airdrie (December 2026), shared by Volunteer Airdrie — festivals, ongoing roles, board seats and youth/family-friendly ways to give back. Free community listing."><meta name="twitter:image" content="https://www.ourairdrie.ca/assets/brand/social/share-image-1200x630.png">
+<meta property="og:image" content="https://www.ourairdrie.ca/assets/brand/social/share-image-1200x630.png?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Give back in Airdrie — Top 10 volunteer roles"><meta name="twitter:description" content="This month's top 10 volunteer roles in Airdrie (December 2026), shared by Volunteer Airdrie — festivals, ongoing roles, board seats and youth/family-friendly ways to give back. Free community listing."><meta name="twitter:image" content="https://www.ourairdrie.ca/assets/brand/social/share-image-1200x630.png?v=2">
 <meta name="robots" content="index,follow">
 <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="icon" href="/assets/brand/favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png"><meta name="theme-color" content="#163c4f">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -437,9 +437,9 @@ function oaSetLang(c){var h=location.hostname,exp="googtrans=;expires=Thu, 01 Ja
   var CARD='<div class="oa-wg-card">'
     +'<button class="oa-wg-x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>'
     +'<div class="oa-wg-top"><div class="oa-wg-icon" aria-hidden="true"></div>'
-    +'<div><p class="oa-wg-eye">THE WEEKEND GUIDE</p>'
-    +'<p class="oa-wg-head">Your Airdrie weekend, sorted every Friday</p>'
-    +'<p class="oa-wg-sub">The best events, markets and free things to do. One email a week.</p></div></div>'
+    +'<div><p class="oa-wg-eye">IN YOUR INBOX</p>'
+    +'<p class="oa-wg-head">What&#39;s on in Airdrie, every Monday &amp; Friday</p>'
+    +'<p class="oa-wg-sub">Monday: your week ahead. Friday: your weekend plans. Free, unsubscribe anytime.</p></div></div>'
     +'<form novalidate>'
     +'<input type="text" class="oa-wg-hp" tabindex="-1" autocomplete="off" aria-hidden="true">'
     +'<label class="oa-wg-sr" for="oa-wg-email">Email address</label>'
@@ -451,7 +451,7 @@ function oaSetLang(c){var h=location.hostname,exp="googtrans=;expires=Thu, 01 Ja
     +'</div>';
   var OKAY='<button class="oa-wg-x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>'
     +'<div class="oa-wg-ok"><div class="oa-wg-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg></div>'
-    +'<div><p class="oa-wg-head">You&#39;re in!</p><p class="oa-wg-sub">Check your inbox to confirm. See you Friday.</p></div></div>';
+    +'<div><p class="oa-wg-head">You&#39;re in!</p><p class="oa-wg-sub">Check your inbox to confirm. See you soon.</p></div></div>';
   function addFont(){ if(document.getElementById("oa-wg-font"))return; try{var l=document.createElement("link");l.id="oa-wg-font";l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..700&family=Hanken+Grotesk:wght@400;600;700&display=swap";(document.head||document.documentElement).appendChild(l);}catch(e){} }
   function addCss(){ if(document.getElementById("oa-wg-css"))return; var s=document.createElement("style");s.id="oa-wg-css";s.appendChild(document.createTextNode(CSS));(document.head||document.documentElement).appendChild(s); }
   function secEl(){ return document.getElementById("oa-wg-signup"); }
@@ -459,7 +459,7 @@ function oaSetLang(c){var h=location.hostname,exp="googtrans=;expires=Thu, 01 Ja
   function build(){
     if(closed||node||document.getElementById("oa-wg-box"))return;
     addFont(); addCss();
-    node=document.createElement("div"); node.id="oa-wg-box"; node.className="oa-wg"; node.setAttribute("role","complementary"); node.setAttribute("aria-label","The Weekend Guide newsletter signup");
+    node=document.createElement("div"); node.id="oa-wg-box"; node.className="oa-wg"; node.setAttribute("role","complementary"); node.setAttribute("aria-label","Our Airdrie newsletter signup");
     node.innerHTML=CARD;
     (document.body||document.documentElement).appendChild(node);
     requestAnimationFrame(function(){ if(node)node.className="oa-wg oa-wg-in"; });

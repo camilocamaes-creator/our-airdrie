@@ -12,7 +12,6 @@ All wordmark SVGs are outlined, so they need no font. Use the SVG files on the w
 | `logo/our-airdrie-wordmark-reversed.svg` | On navy or dark photos. Cream with a yellow sphere. |
 | `logo/our-airdrie-wordmark-on-sunrise.svg` | On sunrise yellow. Navy with a cream sphere. |
 | `logo/our-airdrie-wordmark-one-colour.svg` | One-colour printing (stamps, t-shirts, engraving). |
-| `logo/our-airdrie-wordmark-tagline.svg` and `-tagline-reversed.svg` | Footer, posters and the About page, with "THE KING'S HEIGHT · 1889". |
 | `icon/our-airdrie-icon.svg` (+ `-cream`, `-sunrise`) | The tower-and-sun icon, for places where the name won't fit. |
 | `icon/our-airdrie-icon-small.svg` | Simplified icon for 32 px and smaller. |
 | `favicon.svg`, `favicon.ico` | Browser tab icon. |
@@ -26,7 +25,7 @@ All wordmark SVGs are outlined, so they need no font. Use the SVG files on the w
 |---|---|---|
 | Prairie night | `#163C4F` | Text, logo, dark sections |
 | Sunrise | `#F0B55C` | The sphere and highlights |
-| Brick | `#C8572F` | Main buttons and the tagline |
+| Brick | `#C8572F` | Main buttons and accents |
 | Grassland | `#2E6B5A` | Secondary accent |
 | Nose Creek | `#9CC4D6` (lines on light backgrounds: `#5F9BB8`) | Water and creek lines |
 | Cream | `#FBF6F0` | Page background |
@@ -35,7 +34,6 @@ All wordmark SVGs are outlined, so they need no font. Use the SVG files on the w
 
 - Headings: Bricolage Grotesque 800.
 - Body: Inter.
-- The tagline is Inter Bold with wide letter-spacing (0.3em).
 
 ## Rules
 

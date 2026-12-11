@@ -205,7 +205,7 @@
     <h2>Details</h2>
     <ul class="facts"><li><b>When</b> Saturday, December 12, 2026 · 9:30 AM</li><li><b>Where</b> Old United Church, 216 First Ave NE, Airdrie, AB</li><li><b>Organizer</b> The Sparrows Table Airdrie</li></ul>
   </div>
-  <div class="signup"><h3>Get the Weekend Guide, every Friday</h3><p>One friendly email with everything happening in Airdrie this weekend. Free, no spam.</p><div id="oa-sub-form" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:430px;margin:16px auto 0;"><input id="oa-sub-email" type="email" placeholder="you@email.com" style="flex:1;min-width:190px;padding:12px 14px;border:none;border-radius:10px;font-size:15px;color:#22302E;"><button id="oa-sub-btn" onclick="oaSubscribe()" style="border:none;background:var(--orangeT);color:#fff;font-weight:700;font-size:15px;padding:12px 22px;border-radius:10px;cursor:pointer;">Sign me up</button></div></div>
+  <div class="signup"><h3>What&#39;s on in Airdrie, every Monday &amp; Friday</h3><p>Monday: your week ahead. Friday: your weekend plans. Free, unsubscribe anytime.</p><div id="oa-sub-form" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:430px;margin:16px auto 0;"><input id="oa-sub-email" type="email" placeholder="you@email.com" style="flex:1;min-width:190px;padding:12px 14px;border:none;border-radius:10px;font-size:15px;color:#22302E;"><button id="oa-sub-btn" onclick="oaSubscribe()" style="border:none;background:var(--orangeT);color:#fff;font-weight:700;font-size:15px;padding:12px 22px;border-radius:10px;cursor:pointer;">Sign me up</button></div></div>
   <div class="note" style="color:var(--mute);font-size:13px;text-align:center;margin-top:30px"><p>Times and details are current as of publishing — always worth a quick check with the venue.</p></div>
 </main>
 <footer class="oa-foot"><div class="oa-footin">
@@ -254,9 +254,9 @@ function oaSetLang(c){var h=location.hostname,exp="googtrans=;expires=Thu, 01 Ja
   var CARD='<div class="oa-wg-card">'
     +'<button class="oa-wg-x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>'
     +'<div class="oa-wg-top"><div class="oa-wg-icon" aria-hidden="true"></div>'
-    +'<div><p class="oa-wg-eye">THE WEEKEND GUIDE</p>'
-    +'<p class="oa-wg-head">Your Airdrie weekend, sorted every Friday</p>'
-    +'<p class="oa-wg-sub">The best events, markets and free things to do. One email a week.</p></div></div>'
+    +'<div><p class="oa-wg-eye">IN YOUR INBOX</p>'
+    +'<p class="oa-wg-head">What&#39;s on in Airdrie, every Monday &amp; Friday</p>'
+    +'<p class="oa-wg-sub">Monday: your week ahead. Friday: your weekend plans. Free, unsubscribe anytime.</p></div></div>'
     +'<form novalidate>'
     +'<input type="text" class="oa-wg-hp" tabindex="-1" autocomplete="off" aria-hidden="true">'
     +'<label class="oa-wg-sr" for="oa-wg-email">Email address</label>'
@@ -268,7 +268,7 @@ function oaSetLang(c){var h=location.hostname,exp="googtrans=;expires=Thu, 01 Ja
     +'</div>';
   var OKAY='<button class="oa-wg-x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>'
     +'<div class="oa-wg-ok"><div class="oa-wg-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg></div>'
-    +'<div><p class="oa-wg-head">You&#39;re in!</p><p class="oa-wg-sub">Check your inbox to confirm. See you Friday.</p></div></div>';
+    +'<div><p class="oa-wg-head">You&#39;re in!</p><p class="oa-wg-sub">Check your inbox to confirm. See you soon.</p></div></div>';
   function addFont(){ if(document.getElementById("oa-wg-font"))return; try{var l=document.createElement("link");l.id="oa-wg-font";l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..700&family=Hanken+Grotesk:wght@400;600;700&display=swap";(document.head||document.documentElement).appendChild(l);}catch(e){} }
   function addCss(){ if(document.getElementById("oa-wg-css"))return; var s=document.createElement("style");s.id="oa-wg-css";s.appendChild(document.createTextNode(CSS));(document.head||document.documentElement).appendChild(s); }
   function secEl(){ return document.getElementById("oa-wg-signup"); }
@@ -276,7 +276,7 @@ function oaSetLang(c){var h=location.hostname,exp="googtrans=;expires=Thu, 01 Ja
   function build(){
     if(closed||node||document.getElementById("oa-wg-box"))return;
     addFont(); addCss();
-    node=document.createElement("div"); node.id="oa-wg-box"; node.className="oa-wg"; node.setAttribute("role","complementary"); node.setAttribute("aria-label","The Weekend Guide newsletter signup");
+    node=document.createElement("div"); node.id="oa-wg-box"; node.className="oa-wg"; node.setAttribute("role","complementary"); node.setAttribute("aria-label","Our Airdrie newsletter signup");
     node.innerHTML=CARD;
     (document.body||document.documentElement).appendChild(node);
     requestAnimationFrame(function(){ if(node)node.className="oa-wg oa-wg-in"; });

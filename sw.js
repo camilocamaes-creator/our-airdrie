@@ -10,7 +10,7 @@
  */
 'use strict';
 
-var CACHE_VERSION = 'oa-v1-2026-12-10';
+var CACHE_VERSION = 'oa-v1-2026-12-11';
 var SHELL_CACHE = 'oa-shell-' + CACHE_VERSION;
 var DATA_CACHE = 'oa-data-' + CACHE_VERSION;
 var IMG_CACHE = 'oa-img-' + CACHE_VERSION;
@@ -29,8 +29,7 @@ var SHELL_URLS = [
   '/assets/brand/icon-512.png',
   '/assets/brand/apple-touch-icon.png',
   '/assets/brand/favicon.svg',
-  '/assets/brand/logo/our-airdrie-wordmark-reversed.svg',
-  '/assets/brand/logo/our-airdrie-wordmark-tagline-reversed.svg'
+  '/assets/brand/logo/our-airdrie-wordmark-reversed.svg'
 ];
 
 var DATA_HOSTS = ['qehxqhgpypublcqxocgt.supabase.co', 'api.open-meteo.com'];
