@@ -11,6 +11,7 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "nodemailer": "^6.9.14",
     "puppeteer-core": "^25.3.0"
   }
 }

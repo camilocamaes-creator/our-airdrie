@@ -184,7 +184,7 @@ function oaSetLang(c){var h=location.hostname,exp="googtrans=;expires=Thu, 01 Ja
     +'</div>';
   var OKAY='<button class="oa-wg-x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>'
     +'<div class="oa-wg-ok"><div class="oa-wg-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg></div>'
-    +'<div><p class="oa-wg-head">You&#39;re in!</p><p class="oa-wg-sub">Check your inbox to confirm. See you soon.</p></div></div>';
+    +'<div><p class="oa-wg-head">You&#39;re in!</p><p class="oa-wg-sub">Your first email arrives Monday or Friday morning.</p></div></div>';
   function addFont(){ if(document.getElementById("oa-wg-font"))return; try{var l=document.createElement("link");l.id="oa-wg-font";l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..700&family=Hanken+Grotesk:wght@400;600;700&display=swap";(document.head||document.documentElement).appendChild(l);}catch(e){} }
   function addCss(){ if(document.getElementById("oa-wg-css"))return; var s=document.createElement("style");s.id="oa-wg-css";s.appendChild(document.createTextNode(CSS));(document.head||document.documentElement).appendChild(s); }
   function secEl(){ return document.getElementById("oa-wg-signup"); }
@@ -243,7 +243,7 @@ function oaSetLang(c){var h=location.hostname,exp="googtrans=;expires=Thu, 01 Ja
   var K="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFlaHhxaGdweXB1YmxjcXhvY2d0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIzMDM4MDUsImV4cCI6MjA5Nzg3OTgwNX0.sj8mCISeMRHqSP-6nOgMtuzn8segvXiD4BccVDXB8jA";
   function src(){try{var p=new URLSearchParams(location.search||"");var u=p.get("utm_source");return u?u:"subscribe-page";}catch(e){return "subscribe-page";}}
   if(function(){try{return localStorage.getItem("oa_subscribed")==="1";}catch(e){return false;}}()) done();
-  function done(){var f=document.getElementById("oa-sub-form");if(f)f.innerHTML='<div class="done"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg> You&#39;re in! Check your inbox to confirm.</div>';}
+  function done(){var f=document.getElementById("oa-sub-form");if(f)f.innerHTML='<div class="done"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg> You&#39;re in! Your first email arrives Monday or Friday morning.</div>';}
   window.oaSubscribe=function(e){
     if(e&&e.preventDefault)e.preventDefault();
     var hp=document.getElementById("oa-sub-hp"); if(hp&&hp.value){done();return false;}

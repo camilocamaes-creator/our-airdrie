@@ -4,7 +4,7 @@ const TEMPLATES = {
   resident: {
     subject: "Welcome to Our Airdrie!",
     heading: "Welcome to Our Airdrie!",
-    body: "Thanks for signing up. You're on the list for our weekly email with new local businesses, events, and deals around Airdrie - we're putting it together and you'll get the first one soon.",
+    body: "You're in. Twice a week we send you what's happening in Airdrie: Monday is your week ahead, and Friday is the weekend guide with the best local events. Your first email arrives this Monday or Friday morning, whichever comes first.",
     footer: "No spam, ever. You can unsubscribe anytime just by replying to one of our emails."
   },
   business: {
@@ -44,11 +44,11 @@ function buildHtml(type) {
   return `
   <div style="background:#FBF7F0; padding:32px 16px; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
     <div style="max-width:480px; margin:0 auto; background:#FFFFFF; border-radius:10px; overflow:hidden; border:1px solid #E5DFD3;">
-      <div style="background:#1B3A4B; padding:28px 28px 22px;">
-        <span style="color:#FFFFFF; font-size:20px; font-weight:700;">Our<span style="color:#E8A33D;">Airdrie</span></span>
+      <div style="background:#173445; padding:28px 28px 22px;">
+        <span style="font-family:Georgia,'Times New Roman',serif; color:#FFFFFF; font-size:22px; font-weight:700;">Our<span style="color:#e07a4f;">Airdrie</span></span>
       </div>
       <div style="padding:28px;">
-        <h1 style="color:#1B3A4B; font-size:22px; margin:0 0 14px;">${t.heading}</h1>
+        <h1 style="font-family:Georgia,'Times New Roman',serif; color:#173445; font-size:22px; margin:0 0 14px;">${t.heading}</h1>
         <p style="color:#2B2B2B; font-size:15.5px; line-height:1.6; margin:0 0 16px;">${t.body}</p>
         <p style="color:#6B6B6B; font-size:13.5px; line-height:1.6; margin:0;">${t.footer}</p>
       </div>
