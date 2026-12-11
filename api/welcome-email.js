@@ -1,8 +1,21 @@
 const nodemailer = require("nodemailer");
 
+const SITE = "https://www.ourairdrie.ca";
+const LOGO = SITE + "/assets/brand/logo/our-airdrie-wordmark-reversed.png";
+const FROM_EMAIL = "contact@ourairdrie.ca";
+const MAILING = "Our Airdrie, Airdrie, Alberta, Canada";
+
+// Interim CASL links. The one-tap token-based unsubscribe + the token-tied
+// "set your neighbourhood" page (deferred Step 23) are not built yet, so these
+// match the live newsletter: a mailto unsubscribe + the homepage picker. Swap
+// these two consts for the token URLs once those endpoints ship.
+const UNSUB = "mailto:" + FROM_EMAIL + "?subject=Unsubscribe&body=" + encodeURIComponent("Please unsubscribe me from Our Airdrie emails.");
+const SETHOOD = "mailto:" + FROM_EMAIL + "?subject=" + encodeURIComponent("My Airdrie neighbourhood") + "&body=" + encodeURIComponent("My neighbourhood is: \n\n(so my Monday email can show my garbage pickup day)");
+const PICKER = SITE + "/?page=garbage"; // homepage neighbourhood picker (interim; same as the newsletter choose-box)
+
 const TEMPLATES = {
   resident: {
-    subject: "Welcome to Our Airdrie!",
+    subject: "Welcome to Our Airdrie! Your first email arrives Monday or Friday",
     heading: "Welcome to Our Airdrie!",
     body: "You're in. Twice a week we send you what's happening in Airdrie: Monday is your week ahead, and Friday is the weekend guide with the best local events. Your first email arrives this Monday or Friday morning, whichever comes first.",
     footer: "No spam, ever. You can unsubscribe anytime just by replying to one of our emails."
@@ -39,6 +52,7 @@ const TEMPLATES = {
   }
 };
 
+// Simple branded card (business / tips / suggestions / reminder). Brand palette, Georgia wordmark.
 function buildHtml(type) {
   const t = TEMPLATES[type];
   return `
@@ -57,6 +71,115 @@ function buildHtml(type) {
       </div>
     </div>
   </div>`;
+}
+
+// Rich newsletter-styled welcome (resident signups). Table-based / Outlook-safe,
+// same pieces/colours/fonts/footer as the Monday & Friday v6 newsletters.
+const HEAD_FONT = "'Bricolage Grotesque','Helvetica Neue',Arial,sans-serif";
+function miniCard(badge, title, copy) {
+  return `<td class="stack" width="50%" valign="top" style="padding:0 6px 0 6px">
+   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border:1px solid #ece3d6;border-radius:16px"><tr><td style="padding:16px 18px">
+    <span style="display:inline-block;background:#163c4f;border-radius:7px;padding:3px 9px;font-size:11px;font-weight:800;letter-spacing:1px;color:#fff">${badge}</span>
+    <h3 style="margin:10px 0 5px;font-family:${HEAD_FONT};font-weight:800;font-size:18px;line-height:1.15;color:#163c4f">${title}</h3>
+    <p style="margin:0;font-size:13.5px;line-height:1.5;color:#5b6b75">${copy}</p>
+   </td></tr></table></td>`;
+}
+function tile(href, title, sub) {
+  return `<td class="stack" width="25%" style="padding:3px"><a href="${href}" style="display:block;background:#e9f1ee;border-radius:12px;padding:12px 12px;text-decoration:none;color:#163c4f;font-size:13px;font-weight:700;line-height:1.3">${title}<br><span style="font-weight:500;color:#5b6b75;font-size:12px">${sub}</span></a></td>`;
+}
+function buildResidentWelcome() {
+  const subject = TEMPLATES.resident.subject;
+  const preheader = "Your first email arrives this Monday or Friday morning, whichever comes first. What's on in Airdrie, twice a week, free.";
+  const html = `<!doctype html>
+<html lang="en" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light only">
+<title>Welcome to Our Airdrie</title>
+<!--[if mso]><noscript><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript><![endif]-->
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&display=swap" rel="stylesheet">
+<style>@media (max-width:620px){.wrap{width:100%!important}.px{padding-left:18px!important;padding-right:18px!important}.stack{display:block!important;width:100%!important;box-sizing:border-box}}</style>
+</head>
+<body style="margin:0;padding:0;background:#e9e2d7">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0">${preheader}&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#e9e2d7"><tr><td align="center" style="padding:22px 10px">
+<table role="presentation" class="wrap" width="600" cellpadding="0" cellspacing="0" style="width:600px;background:#fbf6f0;border-radius:18px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#163c4f">
+
+<tr><td style="background:#163c4f;padding:26px 32px 26px" class="px">
+ <img src="${LOGO}" width="141" height="30" alt="Our Airdrie" style="display:block;border:0;height:30px;width:141px">
+ <p style="margin:22px 0 0;font-size:12px;font-weight:800;letter-spacing:2px;color:#f0b55c">YOU'RE IN</p>
+ <h1 style="margin:6px 0 8px;font-family:${HEAD_FONT};font-weight:800;font-size:34px;line-height:1.08;color:#fff;letter-spacing:-0.5px">Welcome to Our Airdrie.</h1>
+ <p style="margin:0;font-size:16px;line-height:1.5;color:#cfe0ea">What's on in Airdrie, every Monday &amp; Friday. Free.</p>
+</td></tr>
+
+<tr><td style="padding:24px 32px 0" class="px">
+ <p style="margin:0 0 14px;font-size:15px;line-height:1.6;color:#34505f">You're on the list. Twice a week we'll send you what's happening around town. Your first email arrives this Monday or Friday morning, whichever comes first.</p>
+ <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+  ${miniCard("MON", "Your week ahead", "Everything on from Monday to Sunday, the week's weather, and your garbage pickup day once you've set your neighbourhood.")}
+  ${miniCard("FRI", "The weekend guide", "The weekend's best events, hand-picked with photos, so you walk into Saturday already knowing what's on.")}
+ </tr></table>
+</td></tr>
+
+<tr><td style="padding:16px 32px 0" class="px">
+ <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border:1px solid #ece3d6;border-radius:16px"><tr><td style="padding:16px 20px">
+  <p style="margin:0 0 2px;font-size:11px;font-weight:800;letter-spacing:1.5px;color:#5b6b75">GET YOUR PICKUP DAY</p>
+  <p style="margin:0 0 12px;font-size:14px;line-height:1.5;color:#34505f">Tell us your neighbourhood and your Monday email will show your garbage and recycling day.</p>
+  <a href="${PICKER}" style="display:inline-block;background:#163c4f;color:#fff;text-decoration:none;border-radius:10px;padding:11px 18px;font-size:14px;font-weight:700">Choose your neighbourhood</a>
+ </td></tr></table>
+</td></tr>
+
+<tr><td align="center" style="padding:22px 32px 4px" class="px">
+ <a href="${SITE}/events" style="display:inline-block;background:#c8572f;color:#fff;text-decoration:none;border-radius:12px;padding:15px 26px;font-size:16px;font-weight:800">See what's on this week</a>
+</td></tr>
+
+<tr><td style="padding:22px 32px 0" class="px">
+ <p style="margin:0 0 10px;font-size:12px;font-weight:800;letter-spacing:2px;color:#2e6b5a">EVERYDAY AIRDRIE</p>
+ <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+  ${tile(SITE + "/?page=garbage", "Garbage &amp; recycling", "Your pickup days")}${tile(SITE + "/?page=transit", "Transit", "Routes &amp; ICE 901/902")}${tile(SITE + "/?page=resources", "Free resources", "211, support, volunteering")}${tile(SITE + "/events", "What's on", "Events this week")}
+ </tr></table>
+</td></tr>
+
+<tr><td style="padding:24px 32px 18px" class="px">
+ <p style="margin:0;font-size:15px;line-height:1.5">See you around town,<br><b>Our Airdrie</b></p>
+</td></tr>
+
+<tr><td style="background:#163c4f;padding:22px 32px;text-align:center" class="px">
+ <img src="${LOGO}" width="160" height="34" alt="Our Airdrie" style="display:inline-block;border:0;width:160px;height:34px">
+ <p style="margin:12px 0 0;font-size:12px;line-height:1.6;color:#9fb6c3">You're getting this because you signed up for free Our Airdrie email updates at ourairdrie.ca. ${MAILING}.<br>
+ <a href="${UNSUB}" style="color:#f0b55c">Unsubscribe</a> &middot; <a href="${SETHOOD}" style="color:#f0b55c">Set or change your neighbourhood</a></p>
+</td></tr>
+
+</table></td></tr></table>
+</body></html>`;
+
+  const text = [
+    "YOU'RE IN — Welcome to Our Airdrie!",
+    "",
+    "What's on in Airdrie, every Monday & Friday. Free.",
+    "",
+    "You're on the list. Twice a week we'll send you what's happening around town. Your first email arrives this Monday or Friday morning, whichever comes first.",
+    "",
+    "MON — Your week ahead: everything on from Monday to Sunday, the week's weather, and your garbage pickup day once you've set your neighbourhood.",
+    "FRI — The weekend guide: the weekend's best events, hand-picked with photos.",
+    "",
+    "Get your pickup day — tell us your neighbourhood so your Monday email shows your garbage day:",
+    "  " + PICKER,
+    "",
+    "See what's on this week:",
+    "  " + SITE + "/events",
+    "",
+    "Everyday Airdrie:",
+    "  Garbage & recycling: " + SITE + "/?page=garbage",
+    "  Transit:             " + SITE + "/?page=transit",
+    "  Free resources:      " + SITE + "/?page=resources",
+    "  What's on:           " + SITE + "/events",
+    "",
+    "See you around town,",
+    "Our Airdrie",
+    "",
+    "You're getting this because you signed up for free Our Airdrie email updates at ourairdrie.ca. " + MAILING + ".",
+    "Unsubscribe: " + FROM_EMAIL + " (subject: Unsubscribe)",
+    "Set or change your neighbourhood: " + FROM_EMAIL + " (subject: My Airdrie neighbourhood)"
+  ].join("\n");
+
+  return { subject, html, text };
 }
 
 module.exports = async function handler(req, res) {
@@ -86,12 +209,23 @@ module.exports = async function handler(req, res) {
 
     // Submitter confirmation (skipped for notify_only pings, which have no real submitter email)
     if (!notify_only && email && TEMPLATES[type]) {
-      await transporter.sendMail({
-        from: '"Our Airdrie" <contact@ourairdrie.ca>',
-        to: email,
-        subject: TEMPLATES[type].subject,
-        html: buildHtml(type)
-      });
+      if (type === "resident") {
+        const w = buildResidentWelcome();
+        await transporter.sendMail({
+          from: '"Our Airdrie" <contact@ourairdrie.ca>',
+          to: email,
+          subject: w.subject,
+          text: w.text,
+          html: w.html
+        });
+      } else {
+        await transporter.sendMail({
+          from: '"Our Airdrie" <contact@ourairdrie.ca>',
+          to: email,
+          subject: TEMPLATES[type].subject,
+          html: buildHtml(type)
+        });
+      }
     }
 
     // Notify the owner of every submission (never let this break the user's response)
