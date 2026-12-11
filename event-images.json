@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-11",
   "note": "Per-event image assignments for Our Airdrie homepage cards. kind=own: the organizer's og:image from the event's own source page. kind=picked: admin-chosen Unsplash photo. Category default photos are NOT here; they live in index.html. 'seasonal' holds the homepage seasonal block's per-season photo (winter/spring/summer/fall); empty seasons fall back to the approved default baked into index.html _seasonBlock().",
   "seasonal": {},
   "images": {
@@ -16,6 +16,24 @@
       "image_credit": "Event organizer",
       "image_source_url": "https://allevents.in/airdrie/a-holly-jolly-jill-barber-christmas/200030440156554",
       "unsplash_id": null
+    },
+    "733": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1766332687848-9723a940cc3b?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8b3V0ZG9vciUyMGljZSUyMHNrYXRpbmclMjByaW5rfGVufDF8MHx8fDE3OTcwMDg2MDh8MA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Valentin",
+      "image_source_url": "https://unsplash.com/@omikron",
+      "unsplash_id": "ky3fP3nphrM",
+      "alt": "People ice skating at night with string lights",
+      "query": "outdoor ice skating rink"
+    },
+    "734": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1670868685735-04f5a31547dc?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8Mnx8Y2hyaXN0bWFzJTIwbGlnaHRzJTIwZmVzdGl2YWwlMjBhdCUyMG5pZ2h0fGVufDF8MHx8fDE3OTcwMDg2MTB8MA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Brian Wangenheim",
+      "image_source_url": "https://unsplash.com/@brianwangenheim",
+      "unsplash_id": "orcPpLtFwoE",
+      "alt": "christmas light display in searles valley, ca",
+      "query": "christmas lights festival at night"
     },
     "801": {
       "kind": "own",
@@ -80,6 +98,33 @@
       "image_source_url": "https://polariscentre.ca/upcoming-events/brc-may-cabaret-2",
       "unsplash_id": null
     },
+    "816": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1611800065908-233b597db552?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8Y2FsbSUyMG1lZGl0YXRpb24lMjBjYW5kbGVzJTIwYW5kJTIwbWF0fGVufDF8MHx8fDE3OTcwMDg2MDR8MA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Shashi Chaturvedula",
+      "image_source_url": "https://unsplash.com/@thephotographermom",
+      "unsplash_id": "FjYwhowyp6k",
+      "alt": "Meditation pose ",
+      "query": "calm meditation candles and mat"
+    },
+    "1036": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1611674865083-72c3b4652ab4?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8aWNlJTIwaG9ja2V5JTIwcmluayUyMGFyZW5hfGVufDF8MHx8fDE3OTcwMDg0NzV8MA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Klim Musalimov",
+      "image_source_url": "https://unsplash.com/@klim11",
+      "unsplash_id": "euX4OmEVe7o",
+      "alt": "CSKA arena",
+      "query": "ice hockey rink arena"
+    },
+    "1037": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1708477859742-7bce099bce11?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8Mnx8aWNlJTIwaG9ja2V5JTIwcmluayUyMGFyZW5hfGVufDF8MHx8fDE3OTcwMDg0NzV8MA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Nikolay Loubet",
+      "image_source_url": "https://unsplash.com/@k0lyosik",
+      "unsplash_id": "YdO6o1S9z6A",
+      "alt": "The hockey goalie awaiting the puck",
+      "query": "ice hockey rink arena"
+    },
     "1119": {
       "kind": "own",
       "image_url": "https://static1.squarespace.com/static/5e5ea8f504afde4f80979bfe/t/60afe254fca1533a781a3ce0/1624805559539/PCPA+Social+Share.png?format=1500w",
@@ -94,12 +139,66 @@
       "image_source_url": "https://www.polariscentre.ca/upcoming-events/brc-second-take",
       "unsplash_id": null
     },
+    "1200": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1701553725685-1180aac986a5?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8d2ludGVyJTIwd2Fsa2luZyUyMHBhdGglMjB0aHJvdWdoJTIwcGFyayUyMHRyZWVzfGVufDF8MHx8fDE3OTcwMDg2MTJ8MA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Chris Lorensson",
+      "image_source_url": "https://unsplash.com/@chrislorensson",
+      "unsplash_id": "-yT0Vesmj3k",
+      "alt": "a sidewalk with snow on the ground next to a tree",
+      "query": "winter walking path through park trees"
+    },
+    "1201": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1762543248845-a01806996ebf?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8Mnx8d2ludGVyJTIwd2Fsa2luZyUyMHBhdGglMjB0aHJvdWdoJTIwcGFyayUyMHRyZWVzfGVufDF8MHx8fDE3OTcwMDg2MTJ8MA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Lutz Stallknecht",
+      "image_source_url": "https://unsplash.com/@nikodemus777",
+      "unsplash_id": "4BAgKvn4WJY",
+      "alt": "A tree-lined path in a park during winter",
+      "query": "winter walking path through park trees"
+    },
+    "1203": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8bWljcm9waG9uZSUyMG9uJTIwYSUyMGRpbSUyMHN0YWdlfGVufDF8MHx8fDE3OTcwMDg2MDF8MA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "israel palacio",
+      "image_source_url": "https://unsplash.com/@othentikisra",
+      "unsplash_id": "Y20JJ_ddy9M",
+      "alt": "Sing your Heart out!",
+      "query": "microphone on a dim stage"
+    },
+    "1204": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1527261834078-9b37d35a4a32?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8Mnx8bWljcm9waG9uZSUyMG9uJTIwYSUyMGRpbSUyMHN0YWdlfGVufDF8MHx8fDE3OTcwMDg2MDF8MA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Matthias Wagner",
+      "image_source_url": "https://unsplash.com/@matwag",
+      "unsplash_id": "QrqeusbpFMM",
+      "alt": "Simple microphone shot on the stage",
+      "query": "microphone on a dim stage"
+    },
     "1250": {
       "kind": "own",
       "image_url": "https://cdn-az.allevents.in/events2/banners/45dcb9d5aa6fa5ed08be1b20af8b8583764869facfaa6ce7c4c4133ed73a51c6-rimg-w1024-h1024-dce8e8e8-gmir?v=1791042415",
       "image_credit": "Sweet Williams Co",
       "image_source_url": "https://allevents.in/airdrie/small-winter-box-workshop/200030766519055",
       "unsplash_id": null
+    },
+    "1275": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1775250869743-d08c72844f6e?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8ZW1wdHklMjB0aGVhdHJlJTIwc3RhZ2UlMjB3aXRoJTIwcmVkJTIwY3VydGFpbnxlbnwxfDB8fHwxNzk3MDA4NjE2fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Vanessa Zhu",
+      "image_source_url": "https://unsplash.com/@vanessazhu777",
+      "unsplash_id": "W1K7FoBMMjE",
+      "alt": "Red velvet curtains with a dark background",
+      "query": "empty theatre stage with red curtain"
+    },
+    "1276": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1610890690846-5149750c8634?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8Mnx8ZW1wdHklMjB0aGVhdHJlJTIwc3RhZ2UlMjB3aXRoJTIwcmVkJTIwY3VydGFpbnxlbnwxfDB8fHwxNzk3MDA4NjE2fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Paolo Chiabrando",
+      "image_source_url": "https://unsplash.com/@chiabra",
+      "unsplash_id": "G16kFHYvCoQ",
+      "alt": "Empty theatre",
+      "query": "empty theatre stage with red curtain"
     },
     "1303": {
       "kind": "own",
@@ -178,6 +277,15 @@
       "image_source_url": "https://bookings.yourapl.ca/calendar/programs/familylego",
       "unsplash_id": null
     },
+    "1334": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1635545999375-057ee4013deb?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8Mnx8Y2FsbSUyMG1lZGl0YXRpb24lMjBjYW5kbGVzJTIwYW5kJTIwbWF0fGVufDF8MHx8fDE3OTcwMDg2MDR8MA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "volant",
+      "image_source_url": "https://unsplash.com/@volantaroma",
+      "unsplash_id": "_2NYDijyewY",
+      "alt": "Organic Energy is a fresh and juicy blend. Bright citrus aromas of Grapefruit, Lime, and Bergamot mixed with a dash of Amyris evoke feelings",
+      "query": "calm meditation candles and mat"
+    },
     "1336": {
       "kind": "own",
       "image_url": "https://static1.squarespace.com/static/5e5ea8f504afde4f80979bfe/t/60afe254fca1533a781a3ce0/1624805559539/PCPA+Social+Share.png?format=1500w",
@@ -234,6 +342,24 @@
       "image_source_url": "https://bookings.yourapl.ca/calendar/programs/stitches",
       "unsplash_id": null
     },
+    "1348": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8Y29sb3JmdWwlMjB0b3klMjBidWlsZGluZyUyMGJyaWNrc3xlbnwxfDB8fHwxNzk3MDA4NDc4fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Xavi Cabrera",
+      "image_source_url": "https://unsplash.com/@xavi_cabrera",
+      "unsplash_id": "kn-UmDZQDjM",
+      "alt": "More Lego",
+      "query": "colorful toy building bricks"
+    },
+    "1349": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1629760946220-5693ee4c46ac?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8Ym9hcmQlMjBnYW1lcyUyMG9uJTIwYSUyMHRhYmxlfGVufDF8MHx8fDE3OTcwMDg2MDZ8MA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Nik Korba",
+      "image_source_url": "https://unsplash.com/@goodfindsvolusia",
+      "unsplash_id": "3WceTBlUoMs",
+      "alt": "A game of parcheesi in progress featuring a vintage 1980s game set.",
+      "query": "board games on a table"
+    },
     "1350": {
       "kind": "own",
       "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_07_16_08_58_30.jpg",
@@ -248,12 +374,75 @@
       "image_source_url": "https://bookings.yourapl.ca/calendar/programs/LEGOenFrancais",
       "unsplash_id": null
     },
+    "1352": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1594526761005-4ccdbd608d2b?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8cXVpbHRpbmclMjBjb2xvcmZ1bCUyMGZhYnJpYyUyMHBhdGNod29ya3xlbnwxfDB8fHwxNzk3MDA4NDg1fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Nathan Bang",
+      "image_source_url": "https://unsplash.com/@nathanbang",
+      "unsplash_id": "1nMIYaGAnn0",
+      "alt": "Mother’s quilt ",
+      "query": "quilting colorful fabric patchwork"
+    },
+    "1353": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1508780709619-79562169bc64?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8Mnx8dGVjaG5vbG9neSUyMHdvcmtzaG9wJTIwbGFwdG9wJTIwaGFuZHN8ZW58MXwwfHx8MTc5NzAwODYwM3ww&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Kaitlyn Baker",
+      "image_source_url": "https://unsplash.com/@kaitlynbaker",
+      "unsplash_id": "vZJdYl5JVXY",
+      "alt": "person using laptop",
+      "query": "technology workshop laptop hands"
+    },
+    "1355": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8dGVjaG5vbG9neSUyMHdvcmtzaG9wJTIwbGFwdG9wJTIwaGFuZHN8ZW58MXwwfHx8MTc5NzAwODYwM3ww&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Glenn Carstens-Peters",
+      "image_source_url": "https://unsplash.com/@glenncarstenspeters",
+      "unsplash_id": "npxXWgQ33ZQ",
+      "alt": "If you feel the desire to write a book, what would it be about?",
+      "query": "technology workshop laptop hands"
+    },
     "1359": {
       "kind": "own",
       "image_url": "https://devgj00vx92jb.cloudfront.net/data/feat_img/4302/8546/1763669509.png",
       "image_credit": "Airdrie Public Library",
       "image_source_url": "https://bookings.yourapl.ca/calendar/programs/emerging-leaders",
       "unsplash_id": null
+    },
+    "1360": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1651359729278-7fadd8d93152?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8YmluZ28lMjBjYXJkcyUyMGFuZCUyMG1hcmtlcnN8ZW58MXwwfHx8MTc5NzAwODQ4OHww&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Joshua Hoehne",
+      "image_source_url": "https://unsplash.com/@joshua_hoehne",
+      "unsplash_id": "Azd614iy2Dg",
+      "alt": "calendar",
+      "query": "bingo cards and markers"
+    },
+    "1361": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1771440047884-711611ad8131?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8Y3JhZnQlMjB3b3Jrc2hvcCUyMHN1cHBsaWVzJTIwb24lMjBhJTIwdGFibGV8ZW58MXwwfHx8MTc5NzAwODYxMXww&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Darien Attridge",
+      "image_source_url": "https://unsplash.com/@dariendesigns",
+      "unsplash_id": "og-8llxJC0Q",
+      "alt": "Art supplies including paint tubes and a stapler",
+      "query": "craft workshop supplies on a table"
+    },
+    "1362": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1529699211952-734e80c4d42b?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8d29vZGVuJTIwY2hlc3MlMjBib2FyZCUyMHBpZWNlc3xlbnwxfDB8fHwxNzk3MDA4NDg5fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Randy Fath",
+      "image_source_url": "https://unsplash.com/@randyfath",
+      "unsplash_id": "G1yhU1Ej-9A",
+      "alt": "Photo shoot was cancelled today so I took my chess set to the studio to shoot various chess ideas..",
+      "query": "wooden chess board pieces"
+    },
+    "1363": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1584992236310-6edddc08acff?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8a25pdHRpbmclMjB5YXJuJTIwYW5kJTIwbmVlZGxlc3xlbnwxfDB8fHwxNzk3MDA4NDg5fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Margarida Afonso",
+      "image_source_url": "https://unsplash.com/@mrafonso1976",
+      "unsplash_id": "ahMCpXdUjv0",
+      "alt": "orange blue and white yarn",
+      "query": "knitting yarn and needles"
     },
     "1364": {
       "kind": "own",
@@ -262,6 +451,42 @@
       "image_source_url": "https://bookings.yourapl.ca/calendar/programs/teencouncilseptember",
       "unsplash_id": null
     },
+    "1365": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1576831438461-6d0e6a13b0ce?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8Mnx8YWZ0ZXJub29uJTIwdGVhJTIwcGFzdHJpZXMlMjB0YWJsZXxlbnwxfDB8fHwxNzk3MDA4NDg0fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Sebastian Coman Photography",
+      "image_source_url": "https://unsplash.com/@sebastiancoman",
+      "unsplash_id": "-zwPBwEOZis",
+      "alt": "I hope you like the photo! If you do, please leave a comment. Feel free to check out my full commercial food + hotel photography portfolio h",
+      "query": "afternoon tea pastries table"
+    },
+    "1366": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1761322572550-967ea8c0bfd9?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8bm90ZWJvb2slMjBhbmQlMjBwZW4lMjBvbiUyMGElMjB3cml0aW5nJTIwZGVza3xlbnwxfDB8fHwxNzk3MDA4NjEzfDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Clay Banks",
+      "image_source_url": "https://unsplash.com/@claybanks",
+      "unsplash_id": "n9AaeihA9HI",
+      "alt": "Blank page (IG: @clay.banks)",
+      "query": "notebook and pen on a writing desk"
+    },
+    "1367": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1768410669678-3b24a96c47b5?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8c2NyYWJibGUlMjBsZXR0ZXIlMjB0aWxlcyUyMHdvb2RlbnxlbnwxfDB8fHwxNzk3MDA4NDkyfDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Wolfgang Vrede",
+      "image_source_url": "https://unsplash.com/@wvrede",
+      "unsplash_id": "PY9O3zkvpxo",
+      "alt": "Wooden tiles spell out the name jacqueline on marble",
+      "query": "scrabble letter tiles wooden"
+    },
+    "1368": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1638913367147-b657c72051fc?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8ZGVjb3JhdGVkJTIwZ2luZ2VyYnJlYWQlMjBob3VzZSUyMGJha2luZ3xlbnwxfDB8fHwxNzk3MDA4NjA5fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Ksenia Yakovleva",
+      "image_source_url": "https://unsplash.com/@ksyfffka07",
+      "unsplash_id": "2deJb8E9hTk",
+      "alt": "a gingerbread house with a train and a christmas tree in the background",
+      "query": "decorated gingerbread house baking"
+    },
     "1369": {
       "kind": "own",
       "image_url": "https://devgj00vx92jb.cloudfront.net/data/feat_img/4302/8546/1762962603.png",
@@ -269,12 +494,111 @@
       "image_source_url": "https://bookings.yourapl.ca/calendar/programs/SMARTrecovery",
       "unsplash_id": null
     },
+    "1370": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1612016293124-1636e3d99b6a?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8Mnx8a25pdHRpbmclMjB5YXJuJTIwYW5kJTIwbmVlZGxlc3xlbnwxfDB8fHwxNzk3MDA4NDg5fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Nik",
+      "image_source_url": "https://unsplash.com/@helloimnik",
+      "unsplash_id": "91UEmzLi-_Y",
+      "alt": "Knitty sticks! I've started knitting again 🧶",
+      "query": "knitting yarn and needles"
+    },
+    "1371": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1631106254201-ffbee2305c5b?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8Mnx8Y29sb3JmdWwlMjB0b3klMjBidWlsZGluZyUyMGJyaWNrc3xlbnwxfDB8fHwxNzk3MDA4NDc4fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Mourizal Zativa",
+      "image_source_url": "https://unsplash.com/@mourimoto",
+      "unsplash_id": "gNMVpAPe3PE",
+      "alt": "blue red yellow and green lego blocks",
+      "query": "colorful toy building bricks"
+    },
+    "1372": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1544006659-f0b21884ce1d?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8M3x8dGVjaG5vbG9neSUyMHdvcmtzaG9wJTIwbGFwdG9wJTIwaGFuZHN8ZW58MXwwfHx8MTc5NzAwODYwM3ww&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Štefan Štefančík",
+      "image_source_url": "https://unsplash.com/@cikstefan",
+      "unsplash_id": "5p_7M5MP2Iw",
+      "alt": "person wearing long-sleeve top working on laptop",
+      "query": "technology workshop laptop hands"
+    },
+    "1373": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1659480142923-0cd01191e0e9?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8dGFibGV0b3AlMjBkaWNlJTIwcm9sZSUyMHBsYXlpbmclMjBnYW1lfGVufDF8MHx8fDE3OTcwMDg0OTV8MA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Fox & Hyde",
+      "image_source_url": "https://unsplash.com/@foxandhyde",
+      "unsplash_id": "XgPf6yNdppI",
+      "alt": "a group of objects on a table",
+      "query": "tabletop dice role playing game"
+    },
+    "1374": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1658539528240-b89539629ce6?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8Mnx8d29vZGVuJTIwY2hlc3MlMjBib2FyZCUyMHBpZWNlc3xlbnwxfDB8fHwxNzk3MDA4NDg5fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Denis Volkov",
+      "image_source_url": "https://unsplash.com/@mrparalloid",
+      "unsplash_id": "LbMELNUgtAY",
+      "alt": "a chess board with a chess piece",
+      "query": "wooden chess board pieces"
+    },
+    "1375": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1606922731315-8a9c372cc274?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8Mnx8ZGVjb3JhdGVkJTIwZ2luZ2VyYnJlYWQlMjBob3VzZSUyMGJha2luZ3xlbnwxfDB8fHwxNzk3MDA4NjA5fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Ryan Wallace",
+      "image_source_url": "https://unsplash.com/@accrualbowtie",
+      "unsplash_id": "Y1Ul14Qvdd0",
+      "alt": "Homemade gingerbread house craft.",
+      "query": "decorated gingerbread house baking"
+    },
+    "1377": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1595341595379-cf1cb694ea1f?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8M3x8a25pdHRpbmclMjB5YXJuJTIwYW5kJTIwbmVlZGxlc3xlbnwxfDB8fHwxNzk3MDA4NDg5fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Karen Penroz",
+      "image_source_url": "https://unsplash.com/@penrosekaren",
+      "unsplash_id": "06ZTGDcAQFs",
+      "alt": "blue and red yarn on white surface",
+      "query": "knitting yarn and needles"
+    },
     "1378": {
       "kind": "own",
       "image_url": "https://devgj00vx92jb.cloudfront.net/misc/4302/events/8546/2026_10_06_09_36_39.jpg",
       "image_credit": "Airdrie Public Library",
       "image_source_url": "https://bookings.yourapl.ca/calendar/programs/slam",
       "unsplash_id": null
+    },
+    "1379": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1604881991575-dfb1003d8811?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8d2FybSUyMHN1cHBvcnRpdmUlMjBoYW5kcyUyMGFuZCUyMHRlYXxlbnwxfDB8fHwxNzk3MDA4NjE5fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Priscilla Du Preez 🇨🇦",
+      "image_source_url": "https://unsplash.com/@priscilladupreez",
+      "unsplash_id": "Wxhsx3X10OA",
+      "alt": "Two people holding hands on a white table, one wearing a thin ring",
+      "query": "warm supportive hands and tea"
+    },
+    "1380": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1518225197792-0b2ec38b3212?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8M3x8YWZ0ZXJub29uJTIwdGVhJTIwcGFzdHJpZXMlMjB0YWJsZXxlbnwxfDB8fHwxNzk3MDA4NDg0fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Angello Pro",
+      "image_source_url": "https://unsplash.com/@angello_pro",
+      "unsplash_id": "_Ry9wj57UvY",
+      "alt": "tea set beside gray 3-tier rack on round white table",
+      "query": "afternoon tea pastries table"
+    },
+    "1381": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1772396867158-e26d9e6256b2?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8Mnx8bm90ZWJvb2slMjBhbmQlMjBwZW4lMjBvbiUyMGElMjB3cml0aW5nJTIwZGVza3xlbnwxfDB8fHwxNzk3MDA4NjEzfDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Gabriel Cox",
+      "image_source_url": "https://unsplash.com/@pendulumphotographs",
+      "unsplash_id": "6e7F96dBlAA",
+      "alt": "Concepts",
+      "query": "notebook and pen on a writing desk"
+    },
+    "1382": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1794226235731-e78ce9dd220b?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8Mnx8c2NyYWJibGUlMjBsZXR0ZXIlMjB0aWxlcyUyMHdvb2RlbnxlbnwxfDB8fHwxNzk3MDA4NDkyfDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Wolfgang Vrede",
+      "image_source_url": "https://unsplash.com/@wvrede",
+      "unsplash_id": "JU465upAXpM",
+      "alt": "Scrabble tiles spelling the name Elias on a dark black marble surface",
+      "query": "scrabble letter tiles wooden"
     },
     "1383": {
       "kind": "own",
@@ -366,6 +690,15 @@
       "image_credit": "Airdrie Public Library",
       "image_source_url": "https://bookings.yourapl.ca/calendar/programs/teenmovienight",
       "unsplash_id": null
+    },
+    "1455": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1592967833769-60d8693bbf91?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8NHx8Y2FsbSUyMG1lZGl0YXRpb24lMjBjYW5kbGVzJTIwYW5kJTIwbWF0fGVufDF8MHx8fDE3OTcwMDg2MDR8MA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Content Pixie",
+      "image_source_url": "https://unsplash.com/@contentpixie",
+      "unsplash_id": "a-LwvEw6TiM",
+      "alt": "Zen buddha, gua sha, and candle flat lay ",
+      "query": "calm meditation candles and mat"
     },
     "1466": {
       "kind": "own",
@@ -583,6 +916,24 @@
       "image_credit": "Airdrie Public Library",
       "image_source_url": "https://bookings.yourapl.ca/calendar/programs/wiiconnect",
       "unsplash_id": null
+    },
+    "1535": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1778794944415-1656a72993c6?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8YnJld2VyeSUyMHRhcHJvb20lMjBiZWVyJTIwZ2xhc3Nlc3xlbnwxfDB8fHwxNzk3MDA4NjA3fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "SpotOn",
+      "image_source_url": "https://unsplash.com/@spotonpos",
+      "unsplash_id": "73tOBQ2CycQ",
+      "alt": "A guest taps their smartphone to complete a contactless payment on a SpotOn handheld POS terminal at a brewery taproom bar. SpotOn brings fa",
+      "query": "brewery taproom beer glasses"
+    },
+    "1536": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1695606453521-a160be0c7706?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8Mnx8YnJld2VyeSUyMHRhcHJvb20lMjBiZWVyJTIwZ2xhc3Nlc3xlbnwxfDB8fHwxNzk3MDA4NjA3fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Daniel",
+      "image_source_url": "https://unsplash.com/@unsplashbydan",
+      "unsplash_id": "D5szUe79ANI",
+      "alt": "upscale bar with male server",
+      "query": "brewery taproom beer glasses"
     },
     "1557": {
       "kind": "own",
@@ -885,6 +1236,15 @@
       "image_source_url": "https://bookings.yourapl.ca/calendar/programs/CHM",
       "unsplash_id": null
     },
+    "1663": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1514969655361-1dbc3731d4cc?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8c25vd3klMjB3aW50ZXIlMjBldmVuaW5nJTIwd2l0aCUyMGxpZ2h0c3xlbnwxfDB8fHwxNzk3MDA4NjAyfDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Berny Steiner",
+      "image_source_url": "https://unsplash.com/@bysteiner",
+      "unsplash_id": "7Ris8OCh9Nw",
+      "alt": "snow field houses near trees",
+      "query": "snowy winter evening with lights"
+    },
     "1665": {
       "kind": "own",
       "image_url": "https://cdn-az.allevents.in/events3/banners/728c91cd5f1817d8c4e9638352953eea927b6c107cb3840d46b20b8e8cf4232b-rimg-w1200-h675-dc080808-gmir.jpg?v=1793998143",
@@ -912,6 +1272,15 @@
       "image_credit": "Airdrie Public Library",
       "image_source_url": "https://bookings.yourapl.ca/calendar/programs/PreKStorytime",
       "unsplash_id": null
+    },
+    "1671": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1575376650076-a868ecb24609?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8Y2hyaXN0bWFzJTIwbGlnaHRzJTIwYW5kJTIwZGVjb3JhdGlvbnN8ZW58MXwwfHx8MTc5NzAwODQ4Mnww&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Svetozar Cenisev",
+      "image_source_url": "https://unsplash.com/@cenisev",
+      "unsplash_id": "R7af9oF5iJ0",
+      "alt": "Christmas",
+      "query": "christmas lights and decorations"
     },
     "1674": {
       "kind": "own",
@@ -1381,6 +1750,51 @@
       "image_credit": "Riverside Worship Ministries",
       "image_source_url": "https://allevents.in/airdrie/riverside-worship-service/200031159743014",
       "unsplash_id": null
+    },
+    "1818": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1631220706319-657942774d02?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8bWljcm9waG9uZSUyMG9uJTIwYSUyMG11c2ljJTIwc3RhZ2V8ZW58MXwwfHx8MTc5NzAwODYwNXww&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Allie Reefer",
+      "image_source_url": "https://unsplash.com/@thepghtraveler",
+      "unsplash_id": "rAoQn6kwv64",
+      "alt": "Microphone in a theater of empty red seats ",
+      "query": "microphone on a music stage"
+    },
+    "1820": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1765461069097-7bb0db2af224?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8YmVhZGVkJTIwYnJhY2VsZXRzJTIwb24lMjBhJTIwY3JhZnQlMjB0YWJsZXxlbnwxfDB8fHwxNzk3MDA4NjAwfDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "masha.uu",
+      "image_source_url": "https://unsplash.com/@mashauu",
+      "unsplash_id": "AqsbCY1hClY",
+      "alt": "Jewelry market stall with bracelets, beads, and handmade accessories. Artisan products displayed on tables in outdoor setting. Retail photog",
+      "query": "beaded bracelets on a craft table"
+    },
+    "1821": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1532509334149-d2130d74253c?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8YWZ0ZXJub29uJTIwdGVhJTIwcGFzdHJpZXMlMjB0YWJsZXxlbnwxfDB8fHwxNzk3MDA4NDg0fDA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Jelleke Vanooteghem",
+      "image_source_url": "https://unsplash.com/@ilumire",
+      "unsplash_id": "qfRsevOtQXE",
+      "alt": "pastries display on rack",
+      "query": "afternoon tea pastries table"
+    },
+    "1833": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1577025728734-7ec67bdb97d0?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8Y2FuZGxlbGlnaHQlMjBjaHJpc3RtYXMlMjBjaHVyY2glMjBzZXJ2aWNlfGVufDF8MHx8fDE3OTcwMDg2MjF8MA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Max Beck",
+      "image_source_url": "https://unsplash.com/@maxvonbeck",
+      "unsplash_id": "c72eCrOstC4",
+      "alt": "advent",
+      "query": "candlelight christmas church service"
+    },
+    "1849": {
+      "kind": "picked",
+      "image_url": "https://images.unsplash.com/photo-1765154017431-24b6b0fc0d16?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8Y2hyaXN0bWFzJTIwbGlnaHRzJTIwZmVzdGl2YWwlMjBhdCUyMG5pZ2h0fGVufDF8MHx8fDE3OTcwMDg2MTB8MA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
+      "image_credit": "Jim Luo",
+      "image_source_url": "https://unsplash.com/@jimluo",
+      "unsplash_id": "WCJ3IzfU3w0",
+      "alt": "Bokeh lights of red and yellow decorations",
+      "query": "christmas lights festival at night"
     }
   }
 }
