@@ -5,13 +5,8 @@ const LOGO = SITE + "/assets/brand/logo/our-airdrie-wordmark-reversed.png";
 const FROM_EMAIL = "contact@ourairdrie.ca";
 const MAILING = "Our Airdrie, Airdrie, Alberta, Canada";
 
-// Interim CASL links. The one-tap token-based unsubscribe + the token-tied
-// "set your neighbourhood" page (deferred Step 23) are not built yet, so these
-// match the live newsletter: a mailto unsubscribe + the homepage picker. Swap
-// these two consts for the token URLs once those endpoints ship.
+// CASL unsubscribe link (mailto, matching the live newsletter).
 const UNSUB = "mailto:" + FROM_EMAIL + "?subject=Unsubscribe&body=" + encodeURIComponent("Please unsubscribe me from Our Airdrie emails.");
-const SETHOOD = "mailto:" + FROM_EMAIL + "?subject=" + encodeURIComponent("My Airdrie neighbourhood") + "&body=" + encodeURIComponent("My neighbourhood is: \n\n(so my Monday email can show my garbage pickup day)");
-const PICKER = SITE + "/?page=garbage"; // homepage neighbourhood picker (interim; same as the newsletter choose-box)
 
 const TEMPLATES = {
   resident: {
@@ -112,17 +107,9 @@ function buildResidentWelcome() {
 <tr><td style="padding:24px 32px 0" class="px">
  <p style="margin:0 0 14px;font-size:15px;line-height:1.6;color:#34505f">You're on the list. Twice a week we'll send you what's happening around town. Your first email arrives this Monday or Friday morning, whichever comes first.</p>
  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-  ${miniCard("MON", "Your week ahead", "Everything on from Monday to Sunday, the week's weather, and your garbage pickup day once you've set your neighbourhood.")}
+  ${miniCard("MON", "Your week ahead", "Everything on from Monday to Sunday, plus the week's weather, so you start the week knowing what's happening.")}
   ${miniCard("FRI", "The weekend guide", "The weekend's best events, hand-picked with photos, so you walk into Saturday already knowing what's on.")}
  </tr></table>
-</td></tr>
-
-<tr><td style="padding:16px 32px 0" class="px">
- <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border:1px solid #ece3d6;border-radius:16px"><tr><td style="padding:16px 20px">
-  <p style="margin:0 0 2px;font-size:11px;font-weight:800;letter-spacing:1.5px;color:#5b6b75">GET YOUR PICKUP DAY</p>
-  <p style="margin:0 0 12px;font-size:14px;line-height:1.5;color:#34505f">Tell us your neighbourhood and your Monday email will show your garbage and recycling day.</p>
-  <a href="${PICKER}" style="display:inline-block;background:#163c4f;color:#fff;text-decoration:none;border-radius:10px;padding:11px 18px;font-size:14px;font-weight:700">Choose your neighbourhood</a>
- </td></tr></table>
 </td></tr>
 
 <tr><td align="center" style="padding:22px 32px 4px" class="px">
@@ -143,7 +130,7 @@ function buildResidentWelcome() {
 <tr><td style="background:#163c4f;padding:22px 32px;text-align:center" class="px">
  <img src="${LOGO}" width="160" height="34" alt="Our Airdrie" style="display:inline-block;border:0;width:160px;height:34px">
  <p style="margin:12px 0 0;font-size:12px;line-height:1.6;color:#9fb6c3">You're getting this because you signed up for free Our Airdrie email updates at ourairdrie.ca. ${MAILING}.<br>
- <a href="${UNSUB}" style="color:#f0b55c">Unsubscribe</a> &middot; <a href="${SETHOOD}" style="color:#f0b55c">Set or change your neighbourhood</a></p>
+ <a href="${UNSUB}" style="color:#f0b55c">Unsubscribe</a></p>
 </td></tr>
 
 </table></td></tr></table>
@@ -156,11 +143,8 @@ function buildResidentWelcome() {
     "",
     "You're on the list. Twice a week we'll send you what's happening around town. Your first email arrives this Monday or Friday morning, whichever comes first.",
     "",
-    "MON — Your week ahead: everything on from Monday to Sunday, the week's weather, and your garbage pickup day once you've set your neighbourhood.",
+    "MON — Your week ahead: everything on from Monday to Sunday, plus the week's weather.",
     "FRI — The weekend guide: the weekend's best events, hand-picked with photos.",
-    "",
-    "Get your pickup day — tell us your neighbourhood so your Monday email shows your garbage day:",
-    "  " + PICKER,
     "",
     "See what's on this week:",
     "  " + SITE + "/events",
@@ -175,8 +159,7 @@ function buildResidentWelcome() {
     "Our Airdrie",
     "",
     "You're getting this because you signed up for free Our Airdrie email updates at ourairdrie.ca. " + MAILING + ".",
-    "Unsubscribe: " + FROM_EMAIL + " (subject: Unsubscribe)",
-    "Set or change your neighbourhood: " + FROM_EMAIL + " (subject: My Airdrie neighbourhood)"
+    "Unsubscribe: " + FROM_EMAIL + " (subject: Unsubscribe)"
   ].join("\n");
 
   return { subject, html, text };
