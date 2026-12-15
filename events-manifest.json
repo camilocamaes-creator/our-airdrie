@@ -1,0 +1,2653 @@
+{
+  "generated": "2026-12-15T15:57:30.082Z",
+  "site": "https://www.ourairdrie.ca",
+  "count": 441,
+  "events": [
+    {
+      "id": 1905,
+      "slug": "good-grief-walking-1905",
+      "date": "2026-12-15",
+      "name": "Good Grief Walking"
+    },
+    {
+      "id": 1360,
+      "slug": "bingo-and-friends-1360",
+      "date": "2026-12-15",
+      "name": "Bingo and Friends"
+    },
+    {
+      "id": 1361,
+      "slug": "creative-tuesdays-1361",
+      "date": "2026-12-15",
+      "name": "Creative Tuesdays"
+    },
+    {
+      "id": 1362,
+      "slug": "afternoon-chess-club-for-adults-1362",
+      "date": "2026-12-15",
+      "name": "Afternoon Chess Club for Adults"
+    },
+    {
+      "id": 1363,
+      "slug": "afternoon-makers-meetup-1363",
+      "date": "2026-12-15",
+      "name": "Afternoon Makers Meetup"
+    },
+    {
+      "id": 1745,
+      "slug": "tarot-nights-1745",
+      "date": "2026-12-15",
+      "name": "Tarot Nights"
+    },
+    {
+      "id": 1849,
+      "slug": "all-aboard-with-servus-at-the-airdrie-festival-of-lights-1849",
+      "date": "2026-12-15",
+      "name": "All Aboard with Servus at the Airdrie Festival of Lights"
+    },
+    {
+      "id": 1364,
+      "slug": "teen-council-1364",
+      "date": "2026-12-15",
+      "name": "Teen Council"
+    },
+    {
+      "id": 1592,
+      "slug": "winter-bulb-workshop-1592",
+      "date": "2026-12-15",
+      "name": "Winter Bulb Workshop"
+    },
+    {
+      "id": 308,
+      "slug": "a-holly-jolly-jill-barber-christmas-308",
+      "date": "2026-12-15",
+      "name": "A Holly Jolly Jill Barber Christmas"
+    },
+    {
+      "id": 1200,
+      "slug": "inspire-community-walk-for-women-1200",
+      "date": "2026-12-16",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1365,
+      "slug": "seniors-connection-cafe-1365",
+      "date": "2026-12-16",
+      "name": "Seniors Connection Cafe"
+    },
+    {
+      "id": 1366,
+      "slug": "airdrie-writers-club-1366",
+      "date": "2026-12-16",
+      "name": "Airdrie Writers' Club"
+    },
+    {
+      "id": 1367,
+      "slug": "adult-scrabble-club-1367",
+      "date": "2026-12-16",
+      "name": "Adult Scrabble Club"
+    },
+    {
+      "id": 1369,
+      "slug": "smart-recovery-1369",
+      "date": "2026-12-16",
+      "name": "SMART Recovery"
+    },
+    {
+      "id": 1578,
+      "slug": "aac-2026-christmas-party-at-t-c-1578",
+      "date": "2026-12-17",
+      "name": "AAC 2026 Christmas Party at T&C"
+    },
+    {
+      "id": 1250,
+      "slug": "small-winter-box-workshop-1250",
+      "date": "2026-12-17",
+      "name": "Small Winter Box Workshop"
+    },
+    {
+      "id": 1370,
+      "slug": "airdrie-makers-1370",
+      "date": "2026-12-17",
+      "name": "Airdrie Makers"
+    },
+    {
+      "id": 1720,
+      "slug": "voices-of-airdrie-rising-together-1720",
+      "date": "2026-12-17",
+      "name": "Voices of Airdrie - Rising Together"
+    },
+    {
+      "id": 1697,
+      "slug": "next-stop-comedy-at-glitch-gaming-lounge-1697",
+      "date": "2026-12-17",
+      "name": "Next Stop Comedy at Glitch Gaming Lounge"
+    },
+    {
+      "id": 1780,
+      "slug": "menopause-myths-and-truths-1780",
+      "date": "2026-12-18",
+      "name": "Menopause Myths and Truths"
+    },
+    {
+      "id": 1371,
+      "slug": "drop-in-lego-club-1371",
+      "date": "2026-12-18",
+      "name": "Drop in LEGO Club"
+    },
+    {
+      "id": 1631,
+      "slug": "christmas-shoppe-1631",
+      "date": "2026-12-18",
+      "name": "Christmas Shoppe"
+    },
+    {
+      "id": 1372,
+      "slug": "3d-printing-service-program-your-right-to-repair-1372",
+      "date": "2026-12-18",
+      "name": "3D Printing Service Program: Your Right to Repair"
+    },
+    {
+      "id": 1375,
+      "slug": "teen-gingerbread-building-competition-1375",
+      "date": "2026-12-18",
+      "name": "Teen Gingerbread Building Competition"
+    },
+    {
+      "id": 1866,
+      "slug": "riverside-worship-service-1866",
+      "date": "2026-12-18",
+      "name": "Riverside Worship Service"
+    },
+    {
+      "id": 1334,
+      "slug": "community-guided-meditations-1334",
+      "date": "2026-12-18",
+      "name": "Community Guided Meditations"
+    },
+    {
+      "id": 1275,
+      "slug": "nose-creek-players-presents-it-s-a-wonderful-life-1275",
+      "date": "2026-12-18",
+      "name": "Nose Creek Players presents It's a Wonderful Life"
+    },
+    {
+      "id": 1037,
+      "slug": "airdrie-techmation-thunder-vs-rocky-mountain-house-rams-1037",
+      "date": "2026-12-18",
+      "name": "Airdrie Techmation Thunder vs Rocky Mountain House Rams"
+    },
+    {
+      "id": 1417,
+      "slug": "stompin-john-connor-live-at-glitch-1417",
+      "date": "2026-12-18",
+      "name": "Stompin' John Connor Live at Glitch"
+    },
+    {
+      "id": 1632,
+      "slug": "christmas-shoppe-1632",
+      "date": "2026-12-19",
+      "name": "Christmas Shoppe"
+    },
+    {
+      "id": 1373,
+      "slug": "dungeons-and-dragons-rolling-with-pride-party-b-1373",
+      "date": "2026-12-19",
+      "name": "Dungeons and Dragons: Rolling with Pride (Party B)"
+    },
+    {
+      "id": 1276,
+      "slug": "nose-creek-players-presents-it-s-a-wonderful-life-1276",
+      "date": "2026-12-19",
+      "name": "Nose Creek Players presents It's a Wonderful Life"
+    },
+    {
+      "id": 1455,
+      "slug": "yin-pin-1455",
+      "date": "2026-12-19",
+      "name": "Yin & Pin"
+    },
+    {
+      "id": 1536,
+      "slug": "atlas-open-mic-1536",
+      "date": "2026-12-19",
+      "name": "Atlas Open Mic"
+    },
+    {
+      "id": 1715,
+      "slug": "christmas-dinner-at-the-table-1715",
+      "date": "2026-12-19",
+      "name": "Christmas Dinner at The Table"
+    },
+    {
+      "id": 1593,
+      "slug": "large-winter-box-workshop-1593",
+      "date": "2026-12-19",
+      "name": "Large Winter Box Workshop"
+    },
+    {
+      "id": 1418,
+      "slug": "diamond-road-live-at-glitch-1418",
+      "date": "2026-12-19",
+      "name": "Diamond Road Live at Glitch"
+    },
+    {
+      "id": 734,
+      "slug": "family-fun-night-734",
+      "date": "2026-12-19",
+      "name": "Family Fun Night"
+    },
+    {
+      "id": 1781,
+      "slug": "isa-maryam-a-s-1781",
+      "date": "2026-12-20",
+      "name": "'Isa & Maryam (a.s.)"
+    },
+    {
+      "id": 1699,
+      "slug": "gingerbread-literacy-week-1699",
+      "date": "2026-12-21",
+      "name": "Gingerbread Literacy Week"
+    },
+    {
+      "id": 1867,
+      "slug": "inspire-community-walk-for-women-1867",
+      "date": "2026-12-21",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1480,
+      "slug": "skate-with-santa-at-genesis-place-1480",
+      "date": "2026-12-21",
+      "name": "Skate with Santa at Genesis Place"
+    },
+    {
+      "id": 1906,
+      "slug": "good-grief-walking-1906",
+      "date": "2026-12-22",
+      "name": "Good Grief Walking"
+    },
+    {
+      "id": 1374,
+      "slug": "afternoon-chess-club-for-adults-1374",
+      "date": "2026-12-22",
+      "name": "Afternoon Chess Club for Adults"
+    },
+    {
+      "id": 1377,
+      "slug": "afternoon-makers-meetup-1377",
+      "date": "2026-12-22",
+      "name": "Afternoon Makers Meetup"
+    },
+    {
+      "id": 1782,
+      "slug": "christmas-trees-ornaments-workshop-1782",
+      "date": "2026-12-22",
+      "name": "Christmas Trees & Ornaments Workshop"
+    },
+    {
+      "id": 1378,
+      "slug": "slam-poetry-for-teens-1378",
+      "date": "2026-12-22",
+      "name": "Slam Poetry for Teens"
+    },
+    {
+      "id": 1379,
+      "slug": "info-and-peer-support-for-caregivers-1379",
+      "date": "2026-12-23",
+      "name": "Info and Peer Support for Caregivers"
+    },
+    {
+      "id": 1201,
+      "slug": "inspire-community-walk-for-women-1201",
+      "date": "2026-12-23",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1380,
+      "slug": "seniors-connection-cafe-1380",
+      "date": "2026-12-23",
+      "name": "Seniors Connection Cafe"
+    },
+    {
+      "id": 1381,
+      "slug": "airdrie-writers-club-1381",
+      "date": "2026-12-23",
+      "name": "Airdrie Writers' Club"
+    },
+    {
+      "id": 1382,
+      "slug": "adult-scrabble-club-1382",
+      "date": "2026-12-23",
+      "name": "Adult Scrabble Club"
+    },
+    {
+      "id": 1383,
+      "slug": "smart-recovery-1383",
+      "date": "2026-12-23",
+      "name": "SMART Recovery"
+    },
+    {
+      "id": 1904,
+      "slug": "christmas-eve-family-service-at-venue-church-1904",
+      "date": "2026-12-24",
+      "name": "Christmas Eve Family Service at Venue Church"
+    },
+    {
+      "id": 1833,
+      "slug": "candle-light-christmas-eve-service-at-riverhouse-church-1833",
+      "date": "2026-12-24",
+      "name": "Candle Light Christmas Eve Service at Riverhouse Church"
+    },
+    {
+      "id": 1746,
+      "slug": "christmas-eve-with-lifzgood-acoustic-1746",
+      "date": "2026-12-24",
+      "name": "Christmas Eve with LifzGood Acoustic"
+    },
+    {
+      "id": 1537,
+      "slug": "atlas-open-mic-1537",
+      "date": "2026-12-26",
+      "name": "Atlas Open Mic"
+    },
+    {
+      "id": 1419,
+      "slug": "puttin-on-the-foil-live-at-glitch-1419",
+      "date": "2026-12-26",
+      "name": "Puttin' On The Foil Live at Glitch"
+    },
+    {
+      "id": 1384,
+      "slug": "monday-morning-book-club-1384",
+      "date": "2026-12-28",
+      "name": "Monday Morning Book Club"
+    },
+    {
+      "id": 1868,
+      "slug": "inspire-community-walk-for-women-1868",
+      "date": "2026-12-28",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1907,
+      "slug": "good-grief-walking-1907",
+      "date": "2026-12-29",
+      "name": "Good Grief Walking"
+    },
+    {
+      "id": 1385,
+      "slug": "be-gay-do-crafts-1385",
+      "date": "2026-12-29",
+      "name": "Be Gay, Do Crafts"
+    },
+    {
+      "id": 1869,
+      "slug": "inspire-community-walk-for-women-1869",
+      "date": "2026-12-30",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1588,
+      "slug": "wednesday-morning-book-club-1588",
+      "date": "2026-12-30",
+      "name": "Wednesday Morning Book Club"
+    },
+    {
+      "id": 1393,
+      "slug": "airdrie-writers-club-1393",
+      "date": "2026-12-30",
+      "name": "Airdrie Writers' Club"
+    },
+    {
+      "id": 1394,
+      "slug": "adult-scrabble-club-1394",
+      "date": "2026-12-30",
+      "name": "Adult Scrabble Club"
+    },
+    {
+      "id": 1395,
+      "slug": "smart-recovery-1395",
+      "date": "2026-12-30",
+      "name": "SMART Recovery"
+    },
+    {
+      "id": 735,
+      "slug": "family-skate-night-735",
+      "date": "2026-12-31",
+      "name": "Family Skate Night"
+    },
+    {
+      "id": 1721,
+      "slug": "new-year-s-eve-fireworks-1721",
+      "date": "2026-12-31",
+      "name": "New Year's Eve Fireworks"
+    },
+    {
+      "id": 1756,
+      "slug": "midnight-masquerade-new-year-s-eve-with-joyride-live-1756",
+      "date": "2026-12-31",
+      "name": "Midnight Masquerade: New Year's Eve with Joyride Live"
+    },
+    {
+      "id": 1484,
+      "slug": "dungeons-and-dragons-rolling-with-pride-party-a-1484",
+      "date": "2027-01-02",
+      "name": "Dungeons and Dragons: Rolling with Pride (Party A)"
+    },
+    {
+      "id": 1538,
+      "slug": "atlas-open-mic-1538",
+      "date": "2027-01-02",
+      "name": "Atlas Open Mic"
+    },
+    {
+      "id": 1870,
+      "slug": "inspire-community-walk-for-women-1870",
+      "date": "2027-01-04",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1466,
+      "slug": "emerging-leaders-1466",
+      "date": "2027-01-04",
+      "name": "Emerging Leaders"
+    },
+    {
+      "id": 1448,
+      "slug": "job-club-with-prospect-human-services-1448",
+      "date": "2027-01-05",
+      "name": "Job Club with Prospect Human Services"
+    },
+    {
+      "id": 1396,
+      "slug": "afternoon-chess-club-for-adults-1396",
+      "date": "2027-01-05",
+      "name": "Afternoon Chess Club for Adults"
+    },
+    {
+      "id": 1397,
+      "slug": "afternoon-makers-meetup-1397",
+      "date": "2027-01-05",
+      "name": "Afternoon Makers Meetup"
+    },
+    {
+      "id": 1896,
+      "slug": "kids-pottery-classes-ages-7-12-1896",
+      "date": "2027-01-05",
+      "name": "Kids Pottery Classes (Ages 7-12)"
+    },
+    {
+      "id": 1496,
+      "slug": "3d-printer-certification-part-2-1496",
+      "date": "2027-01-05",
+      "name": "3D Printer Certification Part 2"
+    },
+    {
+      "id": 1676,
+      "slug": "veterans-coffee-hour-1676",
+      "date": "2027-01-06",
+      "name": "Veterans Coffee Hour"
+    },
+    {
+      "id": 1871,
+      "slug": "inspire-community-walk-for-women-1871",
+      "date": "2027-01-06",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1398,
+      "slug": "seniors-midday-mixer-1398",
+      "date": "2027-01-06",
+      "name": "Seniors Midday Mixer"
+    },
+    {
+      "id": 1897,
+      "slug": "teen-pottery-classes-ages-12-16-1897",
+      "date": "2027-01-06",
+      "name": "Teen Pottery Classes (Ages 12-16)"
+    },
+    {
+      "id": 1399,
+      "slug": "airdrie-writers-club-1399",
+      "date": "2027-01-06",
+      "name": "Airdrie Writers' Club"
+    },
+    {
+      "id": 1400,
+      "slug": "wednesday-evening-book-club-1400",
+      "date": "2027-01-06",
+      "name": "Wednesday Evening Book Club"
+    },
+    {
+      "id": 1401,
+      "slug": "adult-scrabble-club-1401",
+      "date": "2027-01-06",
+      "name": "Adult Scrabble Club"
+    },
+    {
+      "id": 1497,
+      "slug": "smart-recovery-1497",
+      "date": "2027-01-06",
+      "name": "SMART Recovery"
+    },
+    {
+      "id": 1898,
+      "slug": "beginner-s-pottery-classes-for-adults-wednesday-evening-1898",
+      "date": "2027-01-06",
+      "name": "Beginner's Pottery Classes for Adults (Wednesday evening)"
+    },
+    {
+      "id": 1899,
+      "slug": "beginner-s-pottery-classes-for-adults-thursday-afternoon-1899",
+      "date": "2027-01-07",
+      "name": "Beginner's Pottery Classes for Adults (Thursday afternoon)"
+    },
+    {
+      "id": 1555,
+      "slug": "conversation-circle-1555",
+      "date": "2027-01-07",
+      "name": "Conversation Circle"
+    },
+    {
+      "id": 1498,
+      "slug": "beginner-electronics-and-code-30-days-lost-in-space-1498",
+      "date": "2027-01-07",
+      "name": "Beginner Electronics and Code: 30 Days Lost in Space"
+    },
+    {
+      "id": 1402,
+      "slug": "teen-council-1402",
+      "date": "2027-01-07",
+      "name": "Teen Council"
+    },
+    {
+      "id": 1403,
+      "slug": "airdrie-knitters-and-crocheters-1403",
+      "date": "2027-01-07",
+      "name": "Airdrie Knitters and Crocheters"
+    },
+    {
+      "id": 1499,
+      "slug": "zero-skills-high-vibes-junk-journaling-1499",
+      "date": "2027-01-07",
+      "name": "Zero Skills, High Vibes Junk Journaling"
+    },
+    {
+      "id": 1556,
+      "slug": "english-language-learning-games-for-beginners-1556",
+      "date": "2027-01-08",
+      "name": "English Language Learning Games for Beginners"
+    },
+    {
+      "id": 1500,
+      "slug": "conversation-cafe-dementia-network-1500",
+      "date": "2027-01-08",
+      "name": "Conversation Cafe: Dementia Network"
+    },
+    {
+      "id": 1501,
+      "slug": "right-to-repair-1501",
+      "date": "2027-01-08",
+      "name": "Right to Repair"
+    },
+    {
+      "id": 1900,
+      "slug": "wildcard-live-at-glitch-1900",
+      "date": "2027-01-08",
+      "name": "Wildcard Live at Glitch"
+    },
+    {
+      "id": 1335,
+      "slug": "community-guided-meditations-1335",
+      "date": "2027-01-08",
+      "name": "Community Guided Meditations"
+    },
+    {
+      "id": 1404,
+      "slug": "board-game-meet-up-1404",
+      "date": "2027-01-09",
+      "name": "Board Game Meet-Up"
+    },
+    {
+      "id": 1764,
+      "slug": "mr-skinny-s-danger-unicycle-show-free-demo-recording-1764",
+      "date": "2027-01-09",
+      "name": "Mr. Skinny's Danger Unicycle Show (Free Demo Recording)"
+    },
+    {
+      "id": 1539,
+      "slug": "atlas-open-mic-1539",
+      "date": "2027-01-09",
+      "name": "Atlas Open Mic"
+    },
+    {
+      "id": 1903,
+      "slug": "pub-n-paint-at-948-brewing-1903",
+      "date": "2027-01-09",
+      "name": "Pub N Paint at 948 Brewing"
+    },
+    {
+      "id": 1901,
+      "slug": "eden-taylor-live-at-glitch-1901",
+      "date": "2027-01-09",
+      "name": "Eden Taylor Live at Glitch"
+    },
+    {
+      "id": 1557,
+      "slug": "toddlertime-1557",
+      "date": "2027-01-11",
+      "name": "Toddlertime"
+    },
+    {
+      "id": 1872,
+      "slug": "inspire-community-walk-for-women-1872",
+      "date": "2027-01-11",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1502,
+      "slug": "preschool-storytime-1502",
+      "date": "2027-01-11",
+      "name": "Preschool Storytime"
+    },
+    {
+      "id": 1558,
+      "slug": "drop-in-toddlertime-1558",
+      "date": "2027-01-11",
+      "name": "Drop-In Toddlertime"
+    },
+    {
+      "id": 1422,
+      "slug": "apl-quilt-makers-1422",
+      "date": "2027-01-11",
+      "name": "APL Quilt Makers"
+    },
+    {
+      "id": 1520,
+      "slug": "drop-in-crafty-kids-1520",
+      "date": "2027-01-11",
+      "name": "Drop-in Crafty Kids"
+    },
+    {
+      "id": 1503,
+      "slug": "family-steam-1503",
+      "date": "2027-01-11",
+      "name": "Family STEAM"
+    },
+    {
+      "id": 1467,
+      "slug": "emerging-leaders-1467",
+      "date": "2027-01-11",
+      "name": "Emerging Leaders"
+    },
+    {
+      "id": 1504,
+      "slug": "little-scientists-1504",
+      "date": "2027-01-12",
+      "name": "Little Scientists"
+    },
+    {
+      "id": 1559,
+      "slug": "bingo-and-friends-1559",
+      "date": "2027-01-12",
+      "name": "Bingo and Friends"
+    },
+    {
+      "id": 1505,
+      "slug": "life-with-a-baby-1505",
+      "date": "2027-01-12",
+      "name": "Life With a Baby"
+    },
+    {
+      "id": 1521,
+      "slug": "drop-in-rhymes-songs-1521",
+      "date": "2027-01-12",
+      "name": "Drop-in Rhymes & Songs"
+    },
+    {
+      "id": 1449,
+      "slug": "job-club-with-prospect-human-services-1449",
+      "date": "2027-01-12",
+      "name": "Job Club with Prospect Human Services"
+    },
+    {
+      "id": 1485,
+      "slug": "creative-tuesdays-1485",
+      "date": "2027-01-12",
+      "name": "Creative Tuesdays"
+    },
+    {
+      "id": 1522,
+      "slug": "welcoming-airdrie-community-connections-series-health-starts-1522",
+      "date": "2027-01-12",
+      "name": "Welcoming Airdrie Community Connections Series: Health Starts Where We Live, Learn, Work, and Play"
+    },
+    {
+      "id": 1423,
+      "slug": "afternoon-chess-club-for-adults-1423",
+      "date": "2027-01-12",
+      "name": "Afternoon Chess Club for Adults"
+    },
+    {
+      "id": 1424,
+      "slug": "afternoon-makers-meetup-1424",
+      "date": "2027-01-12",
+      "name": "Afternoon Makers Meetup"
+    },
+    {
+      "id": 1560,
+      "slug": "drop-in-calm-and-curious-1560",
+      "date": "2027-01-12",
+      "name": "Drop-in Calm and Curious"
+    },
+    {
+      "id": 1523,
+      "slug": "drop-in-crafty-kids-2-0-1523",
+      "date": "2027-01-12",
+      "name": "Drop-in Crafty Kids 2.0"
+    },
+    {
+      "id": 1585,
+      "slug": "now-showing-monthly-movie-1585",
+      "date": "2027-01-12",
+      "name": "Now Showing: Monthly Movie"
+    },
+    {
+      "id": 1667,
+      "slug": "frozen-theme-dot-painting-workshop-1667",
+      "date": "2027-01-12",
+      "name": "Frozen-Theme Dot-Painting Workshop"
+    },
+    {
+      "id": 1425,
+      "slug": "slam-poetry-for-teens-1425",
+      "date": "2027-01-12",
+      "name": "Slam Poetry for Teens"
+    },
+    {
+      "id": 1561,
+      "slug": "drop-in-wiggle-wednesday-1561",
+      "date": "2027-01-13",
+      "name": "Drop-in Wiggle Wednesday"
+    },
+    {
+      "id": 1873,
+      "slug": "inspire-community-walk-for-women-1873",
+      "date": "2027-01-13",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1486,
+      "slug": "apl-quilt-makers-3-day-quilt-retreat-1486",
+      "date": "2027-01-13",
+      "name": "APL Quilt Makers 3-Day Quilt Retreat"
+    },
+    {
+      "id": 1524,
+      "slug": "info-and-peer-support-for-caregivers-1524",
+      "date": "2027-01-13",
+      "name": "Info and Peer Support for Caregivers"
+    },
+    {
+      "id": 1525,
+      "slug": "drop-in-rhymes-songs-1525",
+      "date": "2027-01-13",
+      "name": "Drop-in Rhymes & Songs"
+    },
+    {
+      "id": 1526,
+      "slug": "wii-connect-1526",
+      "date": "2027-01-13",
+      "name": "Wii Connect!"
+    },
+    {
+      "id": 1426,
+      "slug": "seniors-midday-mixer-1426",
+      "date": "2027-01-13",
+      "name": "Seniors Midday Mixer"
+    },
+    {
+      "id": 1527,
+      "slug": "books-brushes-1527",
+      "date": "2027-01-13",
+      "name": "Books & Brushes"
+    },
+    {
+      "id": 1427,
+      "slug": "genealogy-club-1427",
+      "date": "2027-01-13",
+      "name": "Genealogy Club"
+    },
+    {
+      "id": 1428,
+      "slug": "airdrie-writers-club-1428",
+      "date": "2027-01-13",
+      "name": "Airdrie Writers' Club"
+    },
+    {
+      "id": 1429,
+      "slug": "adult-scrabble-club-1429",
+      "date": "2027-01-13",
+      "name": "Adult Scrabble Club"
+    },
+    {
+      "id": 1506,
+      "slug": "smart-recovery-1506",
+      "date": "2027-01-13",
+      "name": "SMART Recovery"
+    },
+    {
+      "id": 1507,
+      "slug": "babytime-1507",
+      "date": "2027-01-14",
+      "name": "Babytime"
+    },
+    {
+      "id": 1562,
+      "slug": "creative-hands-and-minds-1562",
+      "date": "2027-01-14",
+      "name": "Creative Hands and Minds"
+    },
+    {
+      "id": 1487,
+      "slug": "apl-quilt-makers-3-day-quilt-retreat-1487",
+      "date": "2027-01-14",
+      "name": "APL Quilt Makers 3-Day Quilt Retreat"
+    },
+    {
+      "id": 1433,
+      "slug": "vision-screening-with-the-airdrie-lions-club-1433",
+      "date": "2027-01-14",
+      "name": "Vision Screening with the Airdrie Lions Club"
+    },
+    {
+      "id": 1508,
+      "slug": "drop-in-babytime-1508",
+      "date": "2027-01-14",
+      "name": "Drop-In Babytime"
+    },
+    {
+      "id": 1509,
+      "slug": "drop-in-babbles-and-banter-1509",
+      "date": "2027-01-14",
+      "name": "Drop-In Babbles and Banter"
+    },
+    {
+      "id": 1510,
+      "slug": "preschool-storytime-1510",
+      "date": "2027-01-14",
+      "name": "Preschool Storytime"
+    },
+    {
+      "id": 1563,
+      "slug": "conversation-circle-1563",
+      "date": "2027-01-14",
+      "name": "Conversation Circle"
+    },
+    {
+      "id": 1430,
+      "slug": "airdrie-knitters-and-crocheters-1430",
+      "date": "2027-01-14",
+      "name": "Airdrie Knitters and Crocheters"
+    },
+    {
+      "id": 1586,
+      "slug": "glue-your-goals-vision-board-making-1586",
+      "date": "2027-01-14",
+      "name": "Glue Your Goals: Vision Board Making"
+    },
+    {
+      "id": 1420,
+      "slug": "next-stop-comedy-at-glitch-gaming-lounge-1420",
+      "date": "2027-01-14",
+      "name": "Next Stop Comedy at Glitch Gaming Lounge"
+    },
+    {
+      "id": 1488,
+      "slug": "apl-quilt-makers-3-day-quilt-retreat-1488",
+      "date": "2027-01-15",
+      "name": "APL Quilt Makers 3-Day Quilt Retreat"
+    },
+    {
+      "id": 1564,
+      "slug": "english-language-learning-games-for-beginners-1564",
+      "date": "2027-01-15",
+      "name": "English Language Learning Games for Beginners"
+    },
+    {
+      "id": 1565,
+      "slug": "tween-takeover-1565",
+      "date": "2027-01-15",
+      "name": "Tween Takeover"
+    },
+    {
+      "id": 1431,
+      "slug": "teen-hangout-1431",
+      "date": "2027-01-15",
+      "name": "Teen Hangout"
+    },
+    {
+      "id": 1783,
+      "slug": "soul-float-1783",
+      "date": "2027-01-15",
+      "name": "Soul Float"
+    },
+    {
+      "id": 1902,
+      "slug": "high-5-dance-party-at-glitch-1902",
+      "date": "2027-01-15",
+      "name": "High 5 Dance Party at Glitch"
+    },
+    {
+      "id": 1489,
+      "slug": "sew-fun-book-cozy-sew-along-1489",
+      "date": "2027-01-16",
+      "name": "Sew Fun! Book Cozy Sew Along"
+    },
+    {
+      "id": 1511,
+      "slug": "checkmate-1511",
+      "date": "2027-01-16",
+      "name": "Checkmate!"
+    },
+    {
+      "id": 1490,
+      "slug": "dungeons-and-dragons-rolling-with-pride-party-b-1490",
+      "date": "2027-01-16",
+      "name": "Dungeons and Dragons: Rolling with Pride (Party B)"
+    },
+    {
+      "id": 904,
+      "slug": "silly-billy-by-the-chimera-project-dance-theatre-904",
+      "date": "2027-01-16",
+      "name": "Silly Billy by The Chimera Project Dance Theatre"
+    },
+    {
+      "id": 1540,
+      "slug": "atlas-open-mic-1540",
+      "date": "2027-01-16",
+      "name": "Atlas Open Mic"
+    },
+    {
+      "id": 1512,
+      "slug": "histoires-et-bricole-storytime-1512",
+      "date": "2027-01-17",
+      "name": "Histoires et Bricole (Storytime)"
+    },
+    {
+      "id": 1513,
+      "slug": "lego-en-francais-1513",
+      "date": "2027-01-17",
+      "name": "LEGO En Français"
+    },
+    {
+      "id": 1587,
+      "slug": "toddlertime-1587",
+      "date": "2027-01-18",
+      "name": "Toddlertime"
+    },
+    {
+      "id": 1874,
+      "slug": "inspire-community-walk-for-women-1874",
+      "date": "2027-01-18",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1514,
+      "slug": "preschool-storytime-1514",
+      "date": "2027-01-18",
+      "name": "Preschool Storytime"
+    },
+    {
+      "id": 1528,
+      "slug": "drop-in-crafty-kids-1528",
+      "date": "2027-01-18",
+      "name": "Drop-in Crafty Kids"
+    },
+    {
+      "id": 1529,
+      "slug": "junior-artists-1529",
+      "date": "2027-01-18",
+      "name": "Junior Artists"
+    },
+    {
+      "id": 1468,
+      "slug": "emerging-leaders-1468",
+      "date": "2027-01-18",
+      "name": "Emerging Leaders"
+    },
+    {
+      "id": 1515,
+      "slug": "let-s-spark-wellness-therapeutic-arts-creative-calm-creative-1515",
+      "date": "2027-01-18",
+      "name": "Let's Spark Wellness: Therapeutic Arts - Creative Calm & Creative Connections"
+    },
+    {
+      "id": 1516,
+      "slug": "little-scientists-1516",
+      "date": "2027-01-19",
+      "name": "Little Scientists"
+    },
+    {
+      "id": 1589,
+      "slug": "bingo-and-friends-1589",
+      "date": "2027-01-19",
+      "name": "Bingo and Friends"
+    },
+    {
+      "id": 1517,
+      "slug": "life-with-a-baby-1517",
+      "date": "2027-01-19",
+      "name": "Life With a Baby"
+    },
+    {
+      "id": 1530,
+      "slug": "drop-in-rhymes-songs-1530",
+      "date": "2027-01-19",
+      "name": "Drop-in Rhymes & Songs"
+    },
+    {
+      "id": 1597,
+      "slug": "homeschool-hangout-1597",
+      "date": "2027-01-19",
+      "name": "Homeschool Hangout"
+    },
+    {
+      "id": 1450,
+      "slug": "job-club-with-prospect-human-services-1450",
+      "date": "2027-01-19",
+      "name": "Job Club with Prospect Human Services"
+    },
+    {
+      "id": 1432,
+      "slug": "afternoon-chess-club-for-adults-1432",
+      "date": "2027-01-19",
+      "name": "Afternoon Chess Club for Adults"
+    },
+    {
+      "id": 1440,
+      "slug": "afternoon-makers-meetup-1440",
+      "date": "2027-01-19",
+      "name": "Afternoon Makers Meetup"
+    },
+    {
+      "id": 1757,
+      "slug": "coffee-with-your-chamber-1757",
+      "date": "2027-01-19",
+      "name": "Coffee With Your Chamber"
+    },
+    {
+      "id": 1598,
+      "slug": "drop-in-family-lego-1598",
+      "date": "2027-01-19",
+      "name": "Drop-in Family Lego"
+    },
+    {
+      "id": 1531,
+      "slug": "3d-printer-certification-part-2-1531",
+      "date": "2027-01-19",
+      "name": "3D Printer Certification Part 2"
+    },
+    {
+      "id": 1441,
+      "slug": "teen-council-1441",
+      "date": "2027-01-19",
+      "name": "Teen Council"
+    },
+    {
+      "id": 1599,
+      "slug": "drop-in-tumbletime-1599",
+      "date": "2027-01-20",
+      "name": "Drop-in Tumbletime"
+    },
+    {
+      "id": 1875,
+      "slug": "inspire-community-walk-for-women-1875",
+      "date": "2027-01-20",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1532,
+      "slug": "drop-in-rhymes-songs-1532",
+      "date": "2027-01-20",
+      "name": "Drop-in Rhymes & Songs"
+    },
+    {
+      "id": 1533,
+      "slug": "wii-connect-1533",
+      "date": "2027-01-20",
+      "name": "Wii Connect!"
+    },
+    {
+      "id": 1442,
+      "slug": "seniors-midday-mixer-1442",
+      "date": "2027-01-20",
+      "name": "Seniors Midday Mixer"
+    },
+    {
+      "id": 1608,
+      "slug": "books-brushes-1608",
+      "date": "2027-01-20",
+      "name": "Books & Brushes"
+    },
+    {
+      "id": 1451,
+      "slug": "airdrie-writers-club-1451",
+      "date": "2027-01-20",
+      "name": "Airdrie Writers' Club"
+    },
+    {
+      "id": 1452,
+      "slug": "adult-scrabble-club-1452",
+      "date": "2027-01-20",
+      "name": "Adult Scrabble Club"
+    },
+    {
+      "id": 1609,
+      "slug": "smart-recovery-1609",
+      "date": "2027-01-20",
+      "name": "SMART Recovery"
+    },
+    {
+      "id": 1610,
+      "slug": "babytime-1610",
+      "date": "2027-01-21",
+      "name": "Babytime"
+    },
+    {
+      "id": 1611,
+      "slug": "creative-hands-and-minds-1611",
+      "date": "2027-01-21",
+      "name": "Creative Hands and Minds"
+    },
+    {
+      "id": 1612,
+      "slug": "drop-in-babytime-1612",
+      "date": "2027-01-21",
+      "name": "Drop-In Babytime"
+    },
+    {
+      "id": 1613,
+      "slug": "drop-in-babbles-and-banter-1613",
+      "date": "2027-01-21",
+      "name": "Drop-In Babbles and Banter"
+    },
+    {
+      "id": 1614,
+      "slug": "preschool-storytime-1614",
+      "date": "2027-01-21",
+      "name": "Preschool Storytime"
+    },
+    {
+      "id": 1617,
+      "slug": "conversation-circle-1617",
+      "date": "2027-01-21",
+      "name": "Conversation Circle"
+    },
+    {
+      "id": 1453,
+      "slug": "airdrie-knitters-and-crocheters-1453",
+      "date": "2027-01-21",
+      "name": "Airdrie Knitters and Crocheters"
+    },
+    {
+      "id": 1618,
+      "slug": "music-bingo-the-totally-80-s-edition-1618",
+      "date": "2027-01-21",
+      "name": "Music Bingo: The Totally '80's Edition"
+    },
+    {
+      "id": 1619,
+      "slug": "english-language-learning-games-for-beginners-1619",
+      "date": "2027-01-22",
+      "name": "English Language Learning Games for Beginners"
+    },
+    {
+      "id": 1620,
+      "slug": "tween-takeover-1620",
+      "date": "2027-01-22",
+      "name": "Tween Takeover"
+    },
+    {
+      "id": 1454,
+      "slug": "teen-movie-night-1454",
+      "date": "2027-01-22",
+      "name": "Teen Movie Night"
+    },
+    {
+      "id": 1623,
+      "slug": "right-to-repair-1623",
+      "date": "2027-01-22",
+      "name": "Right to Repair"
+    },
+    {
+      "id": 1481,
+      "slug": "airdrie-lightning-u15-hockey-tournament-1481",
+      "date": "2027-01-22",
+      "name": "Airdrie Lightning U15 Hockey Tournament"
+    },
+    {
+      "id": 1633,
+      "slug": "family-literacy-day-a-hobbit-adventure-1633",
+      "date": "2027-01-23",
+      "name": "Family Literacy Day: A Hobbit Adventure!"
+    },
+    {
+      "id": 1470,
+      "slug": "board-game-meet-up-1470",
+      "date": "2027-01-23",
+      "name": "Board Game Meet-Up"
+    },
+    {
+      "id": 1822,
+      "slug": "taste-of-nations-1822",
+      "date": "2027-01-23",
+      "name": "Taste of Nations"
+    },
+    {
+      "id": 1634,
+      "slug": "checkmate-1634",
+      "date": "2027-01-23",
+      "name": "Checkmate!"
+    },
+    {
+      "id": 1541,
+      "slug": "atlas-open-mic-1541",
+      "date": "2027-01-23",
+      "name": "Atlas Open Mic"
+    },
+    {
+      "id": 1621,
+      "slug": "afeni-and-a-cabaret-of-legends-1621",
+      "date": "2027-01-23",
+      "name": "Afeni and A Cabaret of Legends"
+    },
+    {
+      "id": 802,
+      "slug": "polaris-presents-winter-blues-with-debra-power-802",
+      "date": "2027-01-23",
+      "name": "Polaris Presents: Winter Blues with Debra Power"
+    },
+    {
+      "id": 1482,
+      "slug": "airdrie-lightning-u15-hockey-tournament-1482",
+      "date": "2027-01-23",
+      "name": "Airdrie Lightning U15 Hockey Tournament"
+    },
+    {
+      "id": 1635,
+      "slug": "histoire-et-bricolage-storytime-1635",
+      "date": "2027-01-24",
+      "name": "Histoire et Bricolage (Storytime)"
+    },
+    {
+      "id": 1636,
+      "slug": "drawing-fundamentals-youth-beginner-drawing-1636",
+      "date": "2027-01-24",
+      "name": "Drawing Fundamentals: Youth Beginner Drawing"
+    },
+    {
+      "id": 1637,
+      "slug": "lego-en-francais-1637",
+      "date": "2027-01-24",
+      "name": "LEGO En Français"
+    },
+    {
+      "id": 1483,
+      "slug": "airdrie-lightning-u15-hockey-tournament-1483",
+      "date": "2027-01-24",
+      "name": "Airdrie Lightning U15 Hockey Tournament"
+    },
+    {
+      "id": 1638,
+      "slug": "toddlertime-1638",
+      "date": "2027-01-25",
+      "name": "Toddlertime"
+    },
+    {
+      "id": 1876,
+      "slug": "inspire-community-walk-for-women-1876",
+      "date": "2027-01-25",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1491,
+      "slug": "monday-morning-book-club-1491",
+      "date": "2027-01-25",
+      "name": "Monday Morning Book Club"
+    },
+    {
+      "id": 1639,
+      "slug": "preschool-storytime-1639",
+      "date": "2027-01-25",
+      "name": "Preschool Storytime"
+    },
+    {
+      "id": 1640,
+      "slug": "drop-in-toddlertime-1640",
+      "date": "2027-01-25",
+      "name": "Drop-In Toddlertime"
+    },
+    {
+      "id": 1641,
+      "slug": "drop-in-crafty-kids-1641",
+      "date": "2027-01-25",
+      "name": "Drop-in Crafty Kids"
+    },
+    {
+      "id": 1642,
+      "slug": "family-steam-1642",
+      "date": "2027-01-25",
+      "name": "Family Steam"
+    },
+    {
+      "id": 1469,
+      "slug": "emerging-leaders-1469",
+      "date": "2027-01-25",
+      "name": "Emerging Leaders"
+    },
+    {
+      "id": 1643,
+      "slug": "little-scientists-1643",
+      "date": "2027-01-26",
+      "name": "Little Scientists"
+    },
+    {
+      "id": 1644,
+      "slug": "bingo-and-friends-1644",
+      "date": "2027-01-26",
+      "name": "Bingo and Friends"
+    },
+    {
+      "id": 1645,
+      "slug": "life-with-a-baby-1645",
+      "date": "2027-01-26",
+      "name": "Life with a Baby"
+    },
+    {
+      "id": 1646,
+      "slug": "drop-in-rhymes-songs-1646",
+      "date": "2027-01-26",
+      "name": "Drop-in Rhymes & Songs"
+    },
+    {
+      "id": 1471,
+      "slug": "job-club-with-prospect-human-services-1471",
+      "date": "2027-01-26",
+      "name": "Job Club with Prospect Human Services"
+    },
+    {
+      "id": 1492,
+      "slug": "creative-tuesdays-1492",
+      "date": "2027-01-26",
+      "name": "Creative Tuesdays"
+    },
+    {
+      "id": 1472,
+      "slug": "afternoon-chess-club-for-adults-1472",
+      "date": "2027-01-26",
+      "name": "Afternoon Chess Club for Adults"
+    },
+    {
+      "id": 1473,
+      "slug": "afternoon-makers-meetup-1473",
+      "date": "2027-01-26",
+      "name": "Afternoon Makers Meetup"
+    },
+    {
+      "id": 1647,
+      "slug": "drop-in-family-lego-1647",
+      "date": "2027-01-26",
+      "name": "Drop-in Family Lego"
+    },
+    {
+      "id": 1648,
+      "slug": "drop-in-crafty-kids-2-0-1648",
+      "date": "2027-01-26",
+      "name": "Drop-in Crafty Kids 2.0"
+    },
+    {
+      "id": 1474,
+      "slug": "be-gay-do-crafts-1474",
+      "date": "2027-01-26",
+      "name": "Be Gay, Do Crafts"
+    },
+    {
+      "id": 1758,
+      "slug": "comedy-misfits-airdrie-1758",
+      "date": "2027-01-26",
+      "name": "Comedy Misfits Airdrie"
+    },
+    {
+      "id": 1649,
+      "slug": "drop-in-tumbletime-1649",
+      "date": "2027-01-27",
+      "name": "Drop-in Tumbletime"
+    },
+    {
+      "id": 1650,
+      "slug": "info-and-peer-support-for-caregivers-1650",
+      "date": "2027-01-27",
+      "name": "Info and Peer Support for Caregivers"
+    },
+    {
+      "id": 1651,
+      "slug": "wednesday-morning-book-club-1651",
+      "date": "2027-01-27",
+      "name": "Wednesday Morning Book Club"
+    },
+    {
+      "id": 1877,
+      "slug": "inspire-community-walk-for-women-1877",
+      "date": "2027-01-27",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1652,
+      "slug": "drop-in-rhymes-songs-1652",
+      "date": "2027-01-27",
+      "name": "Drop-in Rhymes & Songs"
+    },
+    {
+      "id": 1712,
+      "slug": "built-for-business-an-event-for-skilled-trades-manufacturers-1712",
+      "date": "2027-01-27",
+      "name": "Built for Business: An Event for Skilled Trades & Manufacturers"
+    },
+    {
+      "id": 1653,
+      "slug": "wii-connect-1653",
+      "date": "2027-01-27",
+      "name": "Wii Connect!"
+    },
+    {
+      "id": 1475,
+      "slug": "seniors-midday-mixer-1475",
+      "date": "2027-01-27",
+      "name": "Seniors Midday Mixer"
+    },
+    {
+      "id": 1654,
+      "slug": "books-brushes-1654",
+      "date": "2027-01-27",
+      "name": "Books & Brushes"
+    },
+    {
+      "id": 1476,
+      "slug": "airdrie-writers-club-1476",
+      "date": "2027-01-27",
+      "name": "Airdrie Writers' Club"
+    },
+    {
+      "id": 1477,
+      "slug": "adult-scrabble-club-1477",
+      "date": "2027-01-27",
+      "name": "Adult Scrabble Club"
+    },
+    {
+      "id": 1659,
+      "slug": "smart-recovery-1659",
+      "date": "2027-01-27",
+      "name": "SMART Recovery"
+    },
+    {
+      "id": 1660,
+      "slug": "babytime-1660",
+      "date": "2027-01-28",
+      "name": "Babytime"
+    },
+    {
+      "id": 1661,
+      "slug": "creative-hands-and-minds-1661",
+      "date": "2027-01-28",
+      "name": "Creative Hands and Minds"
+    },
+    {
+      "id": 1668,
+      "slug": "drop-in-babbles-and-banter-1668",
+      "date": "2027-01-28",
+      "name": "Drop-In Babbles and Banter"
+    },
+    {
+      "id": 1669,
+      "slug": "preschool-storytime-1669",
+      "date": "2027-01-28",
+      "name": "Preschool Storytime"
+    },
+    {
+      "id": 1670,
+      "slug": "conversation-circle-1670",
+      "date": "2027-01-28",
+      "name": "Conversation Circle"
+    },
+    {
+      "id": 1680,
+      "slug": "airdrie-knitters-and-crocheters-1680",
+      "date": "2027-01-28",
+      "name": "Airdrie Knitters and Crocheters"
+    },
+    {
+      "id": 1681,
+      "slug": "english-language-learning-games-for-beginners-1681",
+      "date": "2027-01-29",
+      "name": "English Language Learning Games for Beginners"
+    },
+    {
+      "id": 1682,
+      "slug": "tween-takeover-1682",
+      "date": "2027-01-29",
+      "name": "Tween Takeover"
+    },
+    {
+      "id": 1684,
+      "slug": "teen-hangout-1684",
+      "date": "2027-01-29",
+      "name": "Teen Hangout"
+    },
+    {
+      "id": 1742,
+      "slug": "cabin-fever-1742",
+      "date": "2027-01-30",
+      "name": "Cabin Fever"
+    },
+    {
+      "id": 1685,
+      "slug": "checkmate-1685",
+      "date": "2027-01-30",
+      "name": "Checkmate!"
+    },
+    {
+      "id": 1542,
+      "slug": "atlas-open-mic-1542",
+      "date": "2027-01-30",
+      "name": "Atlas Open Mic"
+    },
+    {
+      "id": 1698,
+      "slug": "birdies-brews-adults-only-after-hours-mini-golf-fundraiser-1698",
+      "date": "2027-01-30",
+      "name": "Birdies & Brews: Adults-Only After-Hours Mini-Golf Fundraiser"
+    },
+    {
+      "id": 1686,
+      "slug": "histoire-et-bricolage-storytime-1686",
+      "date": "2027-01-31",
+      "name": "Histoire et Bricolage (Storytime)"
+    },
+    {
+      "id": 1687,
+      "slug": "drawing-fundamentals-youth-beginner-drawing-1687",
+      "date": "2027-01-31",
+      "name": "Drawing Fundamentals: Youth Beginner Drawing"
+    },
+    {
+      "id": 1688,
+      "slug": "lego-en-francais-1688",
+      "date": "2027-01-31",
+      "name": "LEGO En Français"
+    },
+    {
+      "id": 1689,
+      "slug": "toddlertime-1689",
+      "date": "2027-02-01",
+      "name": "Toddlertime"
+    },
+    {
+      "id": 1878,
+      "slug": "inspire-community-walk-for-women-1878",
+      "date": "2027-02-01",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1690,
+      "slug": "preschool-storytime-1690",
+      "date": "2027-02-01",
+      "name": "Preschool Storytime"
+    },
+    {
+      "id": 1691,
+      "slug": "drop-in-toddlertime-1691",
+      "date": "2027-02-01",
+      "name": "Drop-In Toddlertime"
+    },
+    {
+      "id": 1692,
+      "slug": "drop-in-crafty-kids-1692",
+      "date": "2027-02-01",
+      "name": "Drop-in Crafty Kids"
+    },
+    {
+      "id": 1693,
+      "slug": "junior-artists-1693",
+      "date": "2027-02-01",
+      "name": "Junior Artists"
+    },
+    {
+      "id": 1694,
+      "slug": "emerging-leaders-1694",
+      "date": "2027-02-01",
+      "name": "Emerging Leaders"
+    },
+    {
+      "id": 1695,
+      "slug": "little-scientists-1695",
+      "date": "2027-02-02",
+      "name": "Little Scientists"
+    },
+    {
+      "id": 1696,
+      "slug": "bingo-and-friends-1696",
+      "date": "2027-02-02",
+      "name": "Bingo and Friends"
+    },
+    {
+      "id": 1700,
+      "slug": "life-with-a-baby-1700",
+      "date": "2027-02-02",
+      "name": "Life with a Baby"
+    },
+    {
+      "id": 1702,
+      "slug": "drop-in-rhymes-songs-1702",
+      "date": "2027-02-02",
+      "name": "Drop-in Rhymes & Songs"
+    },
+    {
+      "id": 1703,
+      "slug": "homeschool-hangout-1703",
+      "date": "2027-02-02",
+      "name": "Homeschool Hangout"
+    },
+    {
+      "id": 1704,
+      "slug": "job-club-with-prospect-human-services-1704",
+      "date": "2027-02-02",
+      "name": "Job Club with Prospect Human Services"
+    },
+    {
+      "id": 1705,
+      "slug": "afternoon-chess-club-for-adults-1705",
+      "date": "2027-02-02",
+      "name": "Afternoon Chess Club for Adults"
+    },
+    {
+      "id": 1708,
+      "slug": "afternoon-makers-meetup-1708",
+      "date": "2027-02-02",
+      "name": "Afternoon Makers Meetup"
+    },
+    {
+      "id": 1709,
+      "slug": "drop-in-family-lego-1709",
+      "date": "2027-02-02",
+      "name": "Drop-in Family Lego"
+    },
+    {
+      "id": 1710,
+      "slug": "3d-printer-certification-part-2-1710",
+      "date": "2027-02-02",
+      "name": "3D Printer Certification Part 2"
+    },
+    {
+      "id": 1336,
+      "slug": "garth-brooks-tribute-show-1336",
+      "date": "2027-02-02",
+      "name": "Garth Brooks Tribute Show"
+    },
+    {
+      "id": 1711,
+      "slug": "drop-in-tumbletime-1711",
+      "date": "2027-02-03",
+      "name": "Drop-in Tumbletime"
+    },
+    {
+      "id": 1879,
+      "slug": "inspire-community-walk-for-women-1879",
+      "date": "2027-02-03",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1713,
+      "slug": "drop-in-rhymes-songs-1713",
+      "date": "2027-02-03",
+      "name": "Drop-in Rhymes & Songs"
+    },
+    {
+      "id": 1714,
+      "slug": "wii-connect-1714",
+      "date": "2027-02-03",
+      "name": "Wii Connect!"
+    },
+    {
+      "id": 1716,
+      "slug": "seniors-midday-mixer-1716",
+      "date": "2027-02-03",
+      "name": "Seniors Midday Mixer"
+    },
+    {
+      "id": 1717,
+      "slug": "airdrie-writers-club-1717",
+      "date": "2027-02-03",
+      "name": "Airdrie Writers' Club"
+    },
+    {
+      "id": 1718,
+      "slug": "wednesday-evening-book-club-1718",
+      "date": "2027-02-03",
+      "name": "Wednesday Evening Book Club"
+    },
+    {
+      "id": 1719,
+      "slug": "adult-scrabble-club-1719",
+      "date": "2027-02-03",
+      "name": "Adult Scrabble Club"
+    },
+    {
+      "id": 1722,
+      "slug": "smart-recovery-1722",
+      "date": "2027-02-03",
+      "name": "SMART Recovery"
+    },
+    {
+      "id": 1723,
+      "slug": "babytime-1723",
+      "date": "2027-02-04",
+      "name": "Babytime"
+    },
+    {
+      "id": 1724,
+      "slug": "creative-hands-and-minds-1724",
+      "date": "2027-02-04",
+      "name": "Creative Hands and Minds"
+    },
+    {
+      "id": 1725,
+      "slug": "drop-in-babytime-1725",
+      "date": "2027-02-04",
+      "name": "Drop-In Babytime"
+    },
+    {
+      "id": 1726,
+      "slug": "drop-in-babbles-and-banter-1726",
+      "date": "2027-02-04",
+      "name": "Drop-In Babbles and Banter"
+    },
+    {
+      "id": 1727,
+      "slug": "preschool-storytime-1727",
+      "date": "2027-02-04",
+      "name": "Preschool Storytime"
+    },
+    {
+      "id": 1728,
+      "slug": "conversation-circle-1728",
+      "date": "2027-02-04",
+      "name": "Conversation Circle"
+    },
+    {
+      "id": 1729,
+      "slug": "teen-council-1729",
+      "date": "2027-02-04",
+      "name": "Teen Council"
+    },
+    {
+      "id": 1730,
+      "slug": "airdrie-knitters-and-crocheters-1730",
+      "date": "2027-02-04",
+      "name": "Airdrie Knitters and Crocheters"
+    },
+    {
+      "id": 1731,
+      "slug": "zero-skills-high-vibes-junk-journaling-1731",
+      "date": "2027-02-04",
+      "name": "Zero Skills, High Vibes Junk Journaling"
+    },
+    {
+      "id": 1732,
+      "slug": "english-language-learning-games-for-beginners-1732",
+      "date": "2027-02-05",
+      "name": "English Language Learning Games for Beginners"
+    },
+    {
+      "id": 1733,
+      "slug": "conversation-cafe-dementia-network-1733",
+      "date": "2027-02-05",
+      "name": "Conversation Cafe: Dementia Network"
+    },
+    {
+      "id": 1734,
+      "slug": "board-game-meet-up-1734",
+      "date": "2027-02-06",
+      "name": "Board Game Meet-Up"
+    },
+    {
+      "id": 1831,
+      "slug": "pets-and-mental-health-four-pathways-to-nurture-your-mental-1831",
+      "date": "2027-02-06",
+      "name": "Pets and Mental Health: Four Pathways to Nurture Your Mental Health with Your Pets"
+    },
+    {
+      "id": 1735,
+      "slug": "dungeons-and-dragons-rolling-with-pride-party-a-1735",
+      "date": "2027-02-06",
+      "name": "Dungeons and Dragons: Rolling with Pride (Party A)"
+    },
+    {
+      "id": 1543,
+      "slug": "atlas-open-mic-1543",
+      "date": "2027-02-06",
+      "name": "Atlas Open Mic"
+    },
+    {
+      "id": 1740,
+      "slug": "galentine-s-day-1740",
+      "date": "2027-02-06",
+      "name": "Galentine's Day"
+    },
+    {
+      "id": 1736,
+      "slug": "histoire-et-bricolage-storytime-1736",
+      "date": "2027-02-07",
+      "name": "Histoire et Bricolage (Storytime)"
+    },
+    {
+      "id": 1737,
+      "slug": "drawing-fundamentals-youth-beginner-drawing-1737",
+      "date": "2027-02-07",
+      "name": "Drawing Fundamentals: Youth Beginner Drawing"
+    },
+    {
+      "id": 1738,
+      "slug": "lego-en-francais-1738",
+      "date": "2027-02-07",
+      "name": "LEGO En Français"
+    },
+    {
+      "id": 1739,
+      "slug": "toddlertime-1739",
+      "date": "2027-02-08",
+      "name": "Toddlertime"
+    },
+    {
+      "id": 1880,
+      "slug": "inspire-community-walk-for-women-1880",
+      "date": "2027-02-08",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1747,
+      "slug": "preschool-storytime-1747",
+      "date": "2027-02-08",
+      "name": "Preschool Storytime"
+    },
+    {
+      "id": 1748,
+      "slug": "apl-quilt-makers-1748",
+      "date": "2027-02-08",
+      "name": "APL Quilt Makers"
+    },
+    {
+      "id": 1749,
+      "slug": "drop-in-crafty-kids-1749",
+      "date": "2027-02-08",
+      "name": "Drop-in Crafty Kids"
+    },
+    {
+      "id": 1750,
+      "slug": "family-steam-1750",
+      "date": "2027-02-08",
+      "name": "Family Steam"
+    },
+    {
+      "id": 1751,
+      "slug": "let-s-spark-wellness-heart-healthy-eating-workshop-1751",
+      "date": "2027-02-08",
+      "name": "Let's Spark Wellness: Heart-Healthy Eating Workshop"
+    },
+    {
+      "id": 1752,
+      "slug": "emerging-leaders-1752",
+      "date": "2027-02-08",
+      "name": "Emerging Leaders"
+    },
+    {
+      "id": 1754,
+      "slug": "little-scientists-1754",
+      "date": "2027-02-09",
+      "name": "Little Scientists"
+    },
+    {
+      "id": 1755,
+      "slug": "bingo-and-friends-1755",
+      "date": "2027-02-09",
+      "name": "Bingo and Friends"
+    },
+    {
+      "id": 1753,
+      "slug": "life-with-a-baby-1753",
+      "date": "2027-02-09",
+      "name": "Life with a Baby"
+    },
+    {
+      "id": 1760,
+      "slug": "drop-in-rhymes-songs-1760",
+      "date": "2027-02-09",
+      "name": "Drop-in Rhymes & Songs"
+    },
+    {
+      "id": 1761,
+      "slug": "welcoming-airdrie-community-connections-series-black-history-1761",
+      "date": "2027-02-09",
+      "name": "Welcoming Airdrie Community Connections Series: Black History Month"
+    },
+    {
+      "id": 1762,
+      "slug": "creative-tuesdays-1762",
+      "date": "2027-02-09",
+      "name": "Creative Tuesdays"
+    },
+    {
+      "id": 1763,
+      "slug": "job-club-with-prospect-human-services-1763",
+      "date": "2027-02-09",
+      "name": "Job Club with Prospect Human Services"
+    },
+    {
+      "id": 1767,
+      "slug": "afternoon-chess-club-for-adults-1767",
+      "date": "2027-02-09",
+      "name": "Afternoon Chess Club for Adults"
+    },
+    {
+      "id": 1768,
+      "slug": "afternoon-makers-meetup-1768",
+      "date": "2027-02-09",
+      "name": "Afternoon Makers Meetup"
+    },
+    {
+      "id": 1769,
+      "slug": "drop-in-calm-and-curious-1769",
+      "date": "2027-02-09",
+      "name": "Drop-in Calm and Curious"
+    },
+    {
+      "id": 1770,
+      "slug": "now-showing-monthly-movie-1770",
+      "date": "2027-02-09",
+      "name": "Now Showing: Monthly Movie"
+    },
+    {
+      "id": 1771,
+      "slug": "slam-poetry-for-teens-1771",
+      "date": "2027-02-09",
+      "name": "Slam Poetry for Teens"
+    },
+    {
+      "id": 1772,
+      "slug": "drop-in-wiggle-wednesday-1772",
+      "date": "2027-02-10",
+      "name": "Drop-in Wiggle Wednesday"
+    },
+    {
+      "id": 1881,
+      "slug": "inspire-community-walk-for-women-1881",
+      "date": "2027-02-10",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1773,
+      "slug": "info-and-peer-support-for-caregivers-1773",
+      "date": "2027-02-10",
+      "name": "Info and Peer Support for Caregivers"
+    },
+    {
+      "id": 1774,
+      "slug": "drop-in-rhymes-songs-1774",
+      "date": "2027-02-10",
+      "name": "Drop-in Rhymes & Songs"
+    },
+    {
+      "id": 1775,
+      "slug": "wii-connect-1775",
+      "date": "2027-02-10",
+      "name": "Wii Connect!"
+    },
+    {
+      "id": 1776,
+      "slug": "seniors-midday-cafe-1776",
+      "date": "2027-02-10",
+      "name": "Seniors Midday Cafe"
+    },
+    {
+      "id": 1785,
+      "slug": "genealogy-club-1785",
+      "date": "2027-02-10",
+      "name": "Genealogy Club"
+    },
+    {
+      "id": 1786,
+      "slug": "airdrie-writers-club-1786",
+      "date": "2027-02-10",
+      "name": "Airdrie Writers' Club"
+    },
+    {
+      "id": 1787,
+      "slug": "adult-scrabble-club-1787",
+      "date": "2027-02-10",
+      "name": "Adult Scrabble Club"
+    },
+    {
+      "id": 1788,
+      "slug": "smart-recovery-1788",
+      "date": "2027-02-10",
+      "name": "SMART Recovery"
+    },
+    {
+      "id": 1789,
+      "slug": "babytime-1789",
+      "date": "2027-02-11",
+      "name": "Babytime"
+    },
+    {
+      "id": 1790,
+      "slug": "creative-hands-and-minds-1790",
+      "date": "2027-02-11",
+      "name": "Creative Hands and Minds"
+    },
+    {
+      "id": 1791,
+      "slug": "vision-screening-with-the-airdrie-lions-club-1791",
+      "date": "2027-02-11",
+      "name": "Vision Screening with the Airdrie Lions Club"
+    },
+    {
+      "id": 1792,
+      "slug": "drop-in-babytime-1792",
+      "date": "2027-02-11",
+      "name": "Drop-In Babytime"
+    },
+    {
+      "id": 1793,
+      "slug": "drop-in-babbles-and-banter-1793",
+      "date": "2027-02-11",
+      "name": "Drop-In Babbles and Banter"
+    },
+    {
+      "id": 1794,
+      "slug": "preschool-storytime-1794",
+      "date": "2027-02-11",
+      "name": "Preschool Storytime"
+    },
+    {
+      "id": 1795,
+      "slug": "conversation-circle-1795",
+      "date": "2027-02-11",
+      "name": "Conversation Circle"
+    },
+    {
+      "id": 1796,
+      "slug": "airdrie-knitters-and-crocheters-1796",
+      "date": "2027-02-11",
+      "name": "Airdrie Knitters and Crocheters"
+    },
+    {
+      "id": 1797,
+      "slug": "houseplant-prop-swap-1797",
+      "date": "2027-02-11",
+      "name": "Houseplant Prop Swap"
+    },
+    {
+      "id": 1798,
+      "slug": "english-language-learning-games-for-beginners-1798",
+      "date": "2027-02-12",
+      "name": "English Language Learning Games for Beginners"
+    },
+    {
+      "id": 1799,
+      "slug": "tween-takeover-1799",
+      "date": "2027-02-12",
+      "name": "Tween Takeover"
+    },
+    {
+      "id": 1800,
+      "slug": "teen-hangout-1800",
+      "date": "2027-02-12",
+      "name": "Teen Hangout"
+    },
+    {
+      "id": 1801,
+      "slug": "right-to-repair-1801",
+      "date": "2027-02-12",
+      "name": "Right to Repair"
+    },
+    {
+      "id": 1834,
+      "slug": "airdrie-lightning-u18-hockey-tournament-1834",
+      "date": "2027-02-12",
+      "name": "Airdrie Lightning U18 Hockey Tournament"
+    },
+    {
+      "id": 1594,
+      "slug": "rat-taxidermy-workshop-1594",
+      "date": "2027-02-13",
+      "name": "Rat Taxidermy Workshop"
+    },
+    {
+      "id": 1802,
+      "slug": "checkmate-1802",
+      "date": "2027-02-13",
+      "name": "Checkmate!"
+    },
+    {
+      "id": 1544,
+      "slug": "atlas-open-mic-1544",
+      "date": "2027-02-13",
+      "name": "Atlas Open Mic"
+    },
+    {
+      "id": 803,
+      "slug": "polaris-presents-love-notes-with-gisela-romero-803",
+      "date": "2027-02-13",
+      "name": "Polaris Presents: Love Notes with Gisela Romero"
+    },
+    {
+      "id": 1835,
+      "slug": "airdrie-lightning-u18-hockey-tournament-1835",
+      "date": "2027-02-13",
+      "name": "Airdrie Lightning U18 Hockey Tournament"
+    },
+    {
+      "id": 1803,
+      "slug": "drawing-fundamentals-youth-beginner-drawing-1803",
+      "date": "2027-02-14",
+      "name": "Drawing Fundamentals: Youth Beginner Drawing"
+    },
+    {
+      "id": 1836,
+      "slug": "airdrie-lightning-u18-hockey-tournament-1836",
+      "date": "2027-02-14",
+      "name": "Airdrie Lightning U18 Hockey Tournament"
+    },
+    {
+      "id": 1666,
+      "slug": "south-asian-community-ramadan-market-1666",
+      "date": "2027-02-14",
+      "name": "South Asian Community Ramadan Market"
+    },
+    {
+      "id": 1882,
+      "slug": "inspire-community-walk-for-women-1882",
+      "date": "2027-02-15",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 804,
+      "slug": "blue-room-the-animation-songbook-804",
+      "date": "2027-02-15",
+      "name": "Blue Room: The Animation Songbook"
+    },
+    {
+      "id": 1837,
+      "slug": "airdrie-lightning-u18-hockey-tournament-1837",
+      "date": "2027-02-15",
+      "name": "Airdrie Lightning U18 Hockey Tournament"
+    },
+    {
+      "id": 1804,
+      "slug": "bingo-and-friends-1804",
+      "date": "2027-02-16",
+      "name": "Bingo and Friends"
+    },
+    {
+      "id": 1805,
+      "slug": "life-with-a-baby-1805",
+      "date": "2027-02-16",
+      "name": "Life with a Baby"
+    },
+    {
+      "id": 1806,
+      "slug": "drop-in-rhymes-songs-1806",
+      "date": "2027-02-16",
+      "name": "Drop-in Rhymes & Songs"
+    },
+    {
+      "id": 1807,
+      "slug": "homeschool-hangout-1807",
+      "date": "2027-02-16",
+      "name": "Homeschool Hangout"
+    },
+    {
+      "id": 1808,
+      "slug": "job-club-with-prospect-human-services-1808",
+      "date": "2027-02-16",
+      "name": "Job Club with Prospect Human Services"
+    },
+    {
+      "id": 1812,
+      "slug": "afternoon-chess-club-for-adults-1812",
+      "date": "2027-02-16",
+      "name": "Afternoon Chess Club for Adults"
+    },
+    {
+      "id": 1813,
+      "slug": "afternoon-makers-meetup-1813",
+      "date": "2027-02-16",
+      "name": "Afternoon Makers Meetup"
+    },
+    {
+      "id": 1814,
+      "slug": "drop-in-family-lego-1814",
+      "date": "2027-02-16",
+      "name": "Drop-in Family Lego"
+    },
+    {
+      "id": 1815,
+      "slug": "3d-printer-certification-part-2-1815",
+      "date": "2027-02-16",
+      "name": "3D Printer Certification Part 2"
+    },
+    {
+      "id": 1816,
+      "slug": "teen-council-1816",
+      "date": "2027-02-16",
+      "name": "Teen Council"
+    },
+    {
+      "id": 1823,
+      "slug": "drop-in-tumbletime-1823",
+      "date": "2027-02-17",
+      "name": "Drop-in Tumbletime"
+    },
+    {
+      "id": 1883,
+      "slug": "inspire-community-walk-for-women-1883",
+      "date": "2027-02-17",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1824,
+      "slug": "drop-in-rhymes-songs-1824",
+      "date": "2027-02-17",
+      "name": "Drop-in Rhymes & Songs"
+    },
+    {
+      "id": 1825,
+      "slug": "seniors-midday-cafe-1825",
+      "date": "2027-02-17",
+      "name": "Seniors Midday Cafe"
+    },
+    {
+      "id": 1826,
+      "slug": "airdrie-writers-club-1826",
+      "date": "2027-02-17",
+      "name": "Airdrie Writers' Club"
+    },
+    {
+      "id": 1827,
+      "slug": "adult-scrabble-club-1827",
+      "date": "2027-02-17",
+      "name": "Adult Scrabble Club"
+    },
+    {
+      "id": 1828,
+      "slug": "smart-recovery-1828",
+      "date": "2027-02-17",
+      "name": "SMART Recovery"
+    },
+    {
+      "id": 1829,
+      "slug": "babytime-1829",
+      "date": "2027-02-18",
+      "name": "Babytime"
+    },
+    {
+      "id": 1830,
+      "slug": "creative-hands-and-minds-1830",
+      "date": "2027-02-18",
+      "name": "Creative Hands and Minds"
+    },
+    {
+      "id": 1847,
+      "slug": "drop-in-babytime-1847",
+      "date": "2027-02-18",
+      "name": "Drop-In Babytime"
+    },
+    {
+      "id": 1838,
+      "slug": "drop-in-babbles-and-banter-1838",
+      "date": "2027-02-18",
+      "name": "Drop-In Babbles and Banter"
+    },
+    {
+      "id": 1839,
+      "slug": "conversation-circle-1839",
+      "date": "2027-02-18",
+      "name": "Conversation Circle"
+    },
+    {
+      "id": 1840,
+      "slug": "airdrie-knitters-and-crocheters-1840",
+      "date": "2027-02-18",
+      "name": "Airdrie Knitters and Crocheters"
+    },
+    {
+      "id": 1832,
+      "slug": "the-dreamboats-1832",
+      "date": "2027-02-18",
+      "name": "The Dreamboats"
+    },
+    {
+      "id": 1841,
+      "slug": "english-language-learning-games-for-beginners-1841",
+      "date": "2027-02-19",
+      "name": "English Language Learning Games for Beginners"
+    },
+    {
+      "id": 1842,
+      "slug": "tween-takeover-1842",
+      "date": "2027-02-19",
+      "name": "Tween Takeover"
+    },
+    {
+      "id": 1843,
+      "slug": "teen-hangout-1843",
+      "date": "2027-02-19",
+      "name": "Teen Hangout"
+    },
+    {
+      "id": 1844,
+      "slug": "board-game-meet-up-1844",
+      "date": "2027-02-20",
+      "name": "Board Game Meet-Up"
+    },
+    {
+      "id": 1845,
+      "slug": "checkmate-1845",
+      "date": "2027-02-20",
+      "name": "Checkmate!"
+    },
+    {
+      "id": 1846,
+      "slug": "dungeons-and-dragons-rolling-with-pride-party-b-1846",
+      "date": "2027-02-20",
+      "name": "Dungeons and Dragons: Rolling with Pride (Party B)"
+    },
+    {
+      "id": 1848,
+      "slug": "ready-set-puzzle-the-speed-puzzling-event-1848",
+      "date": "2027-02-20",
+      "name": "Ready, Set, Puzzle! The Speed Puzzling Event"
+    },
+    {
+      "id": 1851,
+      "slug": "chess-academy-learn-to-play-1851",
+      "date": "2027-02-20",
+      "name": "Chess Academy: Learn to Play"
+    },
+    {
+      "id": 1545,
+      "slug": "atlas-open-mic-1545",
+      "date": "2027-02-20",
+      "name": "Atlas Open Mic"
+    },
+    {
+      "id": 1852,
+      "slug": "histoire-et-bricolage-storytime-1852",
+      "date": "2027-02-21",
+      "name": "Histoire et Bricolage (Storytime)"
+    },
+    {
+      "id": 1853,
+      "slug": "drawing-fundamentals-youth-beginner-drawing-1853",
+      "date": "2027-02-21",
+      "name": "Drawing Fundamentals: Youth Beginner Drawing"
+    },
+    {
+      "id": 1854,
+      "slug": "lego-en-francais-1854",
+      "date": "2027-02-21",
+      "name": "LEGO En Français"
+    },
+    {
+      "id": 1855,
+      "slug": "monday-morning-book-club-1855",
+      "date": "2027-02-22",
+      "name": "Monday Morning Book Club"
+    },
+    {
+      "id": 1884,
+      "slug": "inspire-community-walk-for-women-1884",
+      "date": "2027-02-22",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1856,
+      "slug": "emerging-leaders-1856",
+      "date": "2027-02-22",
+      "name": "Emerging Leaders"
+    },
+    {
+      "id": 1857,
+      "slug": "bingo-and-friends-1857",
+      "date": "2027-02-23",
+      "name": "Bingo and Friends"
+    },
+    {
+      "id": 1858,
+      "slug": "life-with-a-baby-1858",
+      "date": "2027-02-23",
+      "name": "Life with a Baby"
+    },
+    {
+      "id": 1859,
+      "slug": "drop-in-rhymes-songs-1859",
+      "date": "2027-02-23",
+      "name": "Drop-in Rhymes & Songs"
+    },
+    {
+      "id": 1860,
+      "slug": "creative-tuesdays-1860",
+      "date": "2027-02-23",
+      "name": "Creative Tuesdays"
+    },
+    {
+      "id": 1861,
+      "slug": "job-club-with-prospect-human-services-1861",
+      "date": "2027-02-23",
+      "name": "Job Club with Prospect Human Services"
+    },
+    {
+      "id": 1862,
+      "slug": "afternoon-chess-club-for-adults-1862",
+      "date": "2027-02-23",
+      "name": "Afternoon Chess Club for Adults"
+    },
+    {
+      "id": 1863,
+      "slug": "afternoon-makers-meetup-1863",
+      "date": "2027-02-23",
+      "name": "Afternoon Makers Meetup"
+    },
+    {
+      "id": 1864,
+      "slug": "slam-poetry-for-teens-1864",
+      "date": "2027-02-23",
+      "name": "Slam Poetry for Teens"
+    },
+    {
+      "id": 1865,
+      "slug": "be-gay-do-crafts-1865",
+      "date": "2027-02-23",
+      "name": "Be Gay, Do Crafts"
+    },
+    {
+      "id": 1892,
+      "slug": "drop-in-tumbletime-1892",
+      "date": "2027-02-24",
+      "name": "Drop-in Tumbletime"
+    },
+    {
+      "id": 1885,
+      "slug": "inspire-community-walk-for-women-1885",
+      "date": "2027-02-24",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1893,
+      "slug": "info-and-peer-support-for-caregivers-1893",
+      "date": "2027-02-24",
+      "name": "Info and Peer Support for Caregivers"
+    },
+    {
+      "id": 1894,
+      "slug": "wednesday-morning-book-club-1894",
+      "date": "2027-02-24",
+      "name": "Wednesday Morning Book Club"
+    },
+    {
+      "id": 1895,
+      "slug": "drop-in-rhymes-songs-1895",
+      "date": "2027-02-24",
+      "name": "Drop-in Rhymes & Songs"
+    },
+    {
+      "id": 1546,
+      "slug": "atlas-open-mic-1546",
+      "date": "2027-02-27",
+      "name": "Atlas Open Mic"
+    },
+    {
+      "id": 805,
+      "slug": "polaris-presents-foothills-brass-music-of-the-60-s-805",
+      "date": "2027-02-28",
+      "name": "Polaris Presents: Foothills Brass Music of the 60's"
+    },
+    {
+      "id": 1312,
+      "slug": "donovan-woods-1312",
+      "date": "2027-02-28",
+      "name": "Donovan Woods"
+    },
+    {
+      "id": 1886,
+      "slug": "inspire-community-walk-for-women-1886",
+      "date": "2027-03-01",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1887,
+      "slug": "inspire-community-walk-for-women-1887",
+      "date": "2027-03-03",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1142,
+      "slug": "blue-room-second-take-1142",
+      "date": "2027-03-06",
+      "name": "Blue Room: Second Take"
+    },
+    {
+      "id": 1888,
+      "slug": "inspire-community-walk-for-women-1888",
+      "date": "2027-03-08",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1889,
+      "slug": "inspire-community-walk-for-women-1889",
+      "date": "2027-03-10",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1439,
+      "slug": "snowed-in-comedy-tour-1439",
+      "date": "2027-03-10",
+      "name": "Snowed In Comedy Tour"
+    },
+    {
+      "id": 1890,
+      "slug": "inspire-community-walk-for-women-1890",
+      "date": "2027-03-15",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1298,
+      "slug": "brent-butt-1298",
+      "date": "2027-03-15",
+      "name": "Brent Butt"
+    },
+    {
+      "id": 1891,
+      "slug": "inspire-community-walk-for-women-1891",
+      "date": "2027-03-17",
+      "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 807,
+      "slug": "polaris-presents-little-brown-jug-brass-band-807",
+      "date": "2027-03-19",
+      "name": "Polaris Presents: Little Brown Jug Brass Band"
+    },
+    {
+      "id": 1169,
+      "slug": "kathleen-edwards-1169",
+      "date": "2027-03-20",
+      "name": "Kathleen Edwards"
+    },
+    {
+      "id": 1765,
+      "slug": "prairie-mountain-fiddlers-joy-of-fiddling-1765",
+      "date": "2027-04-10",
+      "name": "Prairie Mountain Fiddlers - Joy of Fiddling"
+    },
+    {
+      "id": 808,
+      "slug": "polaris-presents-carpenters-revue-808",
+      "date": "2027-04-10",
+      "name": "Polaris Presents: Carpenters Revue"
+    },
+    {
+      "id": 1622,
+      "slug": "colin-james-and-colin-linden-concert-1622",
+      "date": "2027-04-11",
+      "name": "Colin James and Colin Linden Concert"
+    },
+    {
+      "id": 1784,
+      "slug": "muhammad-pbuh-the-astonishing-story-of-the-prophet-1784",
+      "date": "2027-04-12",
+      "name": "Muhammad (PBUH) - The Astonishing Story of the Prophet"
+    },
+    {
+      "id": 905,
+      "slug": "becoming-the-beatles-905",
+      "date": "2027-04-14",
+      "name": "Becoming the Beatles"
+    },
+    {
+      "id": 809,
+      "slug": "polaris-presents-lewis-royal-comedy-folk-duo-809",
+      "date": "2027-04-24",
+      "name": "Polaris Presents: Lewis & Royal Comedy Folk Duo"
+    },
+    {
+      "id": 810,
+      "slug": "blue-room-may-cabaret-2-810",
+      "date": "2027-05-08",
+      "name": "Blue Room: May Cabaret 2"
+    },
+    {
+      "id": 1777,
+      "slug": "crooner-kings-a-night-of-timeless-memories-1777",
+      "date": "2027-05-11",
+      "name": "Crooner Kings - A Night of Timeless Memories"
+    },
+    {
+      "id": 1119,
+      "slug": "whistles-fish-john-prine-tribute-1119",
+      "date": "2027-05-29",
+      "name": "Whistles & Fish (John Prine Tribute)"
+    }
+  ]
+}
