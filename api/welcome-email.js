@@ -154,7 +154,7 @@ function buildResidentWelcome(email) {
 
 <tr><td style="background:#163c4f;padding:22px 32px;text-align:center" class="px">
  <img src="${LOGO}" width="160" height="34" alt="Our Airdrie" style="display:inline-block;border:0;width:160px;height:34px">
- <p style="margin:12px 0 0;font-size:12px;line-height:1.6;color:#9fb6c3">You're getting this because you signed up for free Our Airdrie email updates at ourairdrie.ca. ${MAILING}.<br>
+ <p style="margin:12px 0 0;font-size:12px;line-height:1.6;color:#9fb6c3">You're getting this because you signed up for free Our Airdrie emails (every Monday &amp; Friday) at ourairdrie.ca. ${MAILING}.<br>
  <a href="${unsubUrl}" style="color:#f0b55c">Unsubscribe</a> &middot; one tap, no reply needed</p>
 </td></tr>
 
@@ -185,7 +185,7 @@ function buildResidentWelcome(email) {
     "See you around town,",
     "Our Airdrie",
     "",
-    "You're getting this because you signed up for free Our Airdrie email updates at ourairdrie.ca. " + MAILING + ".",
+    "You're getting this because you signed up for free Our Airdrie emails (every Monday & Friday) at ourairdrie.ca. " + MAILING + ".",
     "Unsubscribe (one tap): " + unsubUrl
   ].join("\n");
 
