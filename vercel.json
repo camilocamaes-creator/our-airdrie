@@ -5,7 +5,8 @@
     { "source": "/cal/go/:c/:z/:a", "destination": "/api/cal/go?c=:c&z=:z&a=:a" },
     { "source": "/e/:id", "destination": "/api/e?id=:id" },
     { "source": "/b/:id", "destination": "/api/biz?id=:id" },
-    { "source": "/directory/:category/:slug", "destination": "/api/biz?category=:category&slug=:slug" }
+    { "source": "/directory/:category/:slug", "destination": "/api/biz?category=:category&slug=:slug" },
+    { "source": "/unsubscribe", "destination": "/api/unsubscribe" }
   ],
   "redirects": [
     { "source": "/", "has": [{ "type": "query", "key": "page", "value": "events" }], "destination": "/events", "permanent": true },

@@ -24,7 +24,7 @@ const AAD = Buffer.from("oa-unsub-v1");
 function unb64url(s) { s = String(s || "").replace(/-/g, "+").replace(/_/g, "/"); while (s.length % 4) s += "="; return Buffer.from(s, "base64"); }
 function verify(token) {
   try {
-    const secret = process.env.UNSUB_TOKEN_SECRET || "";
+    const secret = (process.env.UNSUB_TOKEN_SECRET || "").trim();
     const raw = unb64url(token);
     if (raw.length < 12 + 16 + 1) return null;
     const key = crypto.createHash("sha256").update(secret).digest();

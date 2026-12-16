@@ -14,7 +14,7 @@ const UNSUB_MAILTO = "mailto:" + FROM_EMAIL + "?subject=Unsubscribe&body=" + enc
 const UNSUB_AAD = Buffer.from("oa-unsub-v1");
 function b64url(buf) { return buf.toString("base64").replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
 function unsubToken(email) {
-  const secret = process.env.UNSUB_TOKEN_SECRET || "";
+  const secret = (process.env.UNSUB_TOKEN_SECRET || "").trim();
   const key = crypto.createHash("sha256").update(secret).digest();
   const iv = crypto.randomBytes(12);
   const c = crypto.createCipheriv("aes-256-gcm", key, iv);
