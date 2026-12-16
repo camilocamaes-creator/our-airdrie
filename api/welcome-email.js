@@ -1,12 +1,28 @@
 const nodemailer = require("nodemailer");
+const crypto = require("crypto");
 
 const SITE = "https://www.ourairdrie.ca";
 const LOGO = SITE + "/assets/brand/logo/our-airdrie-wordmark-reversed.png";
 const FROM_EMAIL = "contact@ourairdrie.ca";
 const MAILING = "Our Airdrie, Airdrie, Alberta, Canada";
 
-// CASL unsubscribe link (mailto, matching the live newsletter).
-const UNSUB = "mailto:" + FROM_EMAIL + "?subject=Unsubscribe&body=" + encodeURIComponent("Please unsubscribe me from Our Airdrie emails.");
+// mailto fallback (kept as the second List-Unsubscribe entry).
+const UNSUB_MAILTO = "mailto:" + FROM_EMAIL + "?subject=Unsubscribe&body=" + encodeURIComponent("Please unsubscribe me from Our Airdrie emails.");
+
+// One-tap unsubscribe token: AES-256-GCM(email), matches newsletter/unsub-token.js
+// and api/unsubscribe.js. Secret in the Vercel env var UNSUB_TOKEN_SECRET.
+const UNSUB_AAD = Buffer.from("oa-unsub-v1");
+function b64url(buf) { return buf.toString("base64").replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
+function unsubToken(email) {
+  const secret = process.env.UNSUB_TOKEN_SECRET || "";
+  const key = crypto.createHash("sha256").update(secret).digest();
+  const iv = crypto.randomBytes(12);
+  const c = crypto.createCipheriv("aes-256-gcm", key, iv);
+  c.setAAD(UNSUB_AAD);
+  const ct = Buffer.concat([c.update(String(email).toLowerCase().trim(), "utf8"), c.final()]);
+  return b64url(Buffer.concat([iv, c.getAuthTag(), ct]));
+}
+function unsubUrlFor(email) { return SITE + "/unsubscribe?t=" + unsubToken(email); }
 
 const TEMPLATES = {
   resident: {
@@ -82,7 +98,8 @@ function miniCard(badge, title, copy) {
 function tile(href, title, sub) {
   return `<td class="stack" width="25%" style="padding:3px"><a href="${href}" style="display:block;background:#e9f1ee;border-radius:12px;padding:12px 12px;text-decoration:none;color:#163c4f;font-size:13px;font-weight:700;line-height:1.3">${title}<br><span style="font-weight:500;color:#5b6b75;font-size:12px">${sub}</span></a></td>`;
 }
-function buildResidentWelcome() {
+function buildResidentWelcome(email) {
+  const unsubUrl = unsubUrlFor(email);
   const subject = TEMPLATES.resident.subject;
   const preheader = "Your first email arrives this Monday or Friday morning, whichever comes first. What's on in Airdrie, twice a week, free.";
   const html = `<!doctype html>
@@ -119,8 +136,16 @@ function buildResidentWelcome() {
 <tr><td style="padding:22px 32px 0" class="px">
  <p style="margin:0 0 10px;font-size:12px;font-weight:800;letter-spacing:2px;color:#2e6b5a">EVERYDAY AIRDRIE</p>
  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-  ${tile(SITE + "/?page=garbage", "Garbage &amp; recycling", "Your pickup days")}${tile(SITE + "/?page=transit", "Transit", "Routes &amp; ICE 901/902")}${tile(SITE + "/?page=resources", "Free resources", "211, support, volunteering")}${tile(SITE + "/events", "What's on", "Events this week")}
+  ${tile(SITE + "/?page=garbage", "Garbage &amp; recycling", "Pickup days &amp; reminders")}${tile(SITE + "/?page=transit", "Transit", "Routes &amp; ICE 901/902")}${tile(SITE + "/?page=resources", "Free resources", "211, support, volunteering")}${tile(SITE + "/events", "What's on", "Events this week")}
  </tr></table>
+</td></tr>
+
+<tr><td style="padding:20px 32px 0" class="px">
+ <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#eef4f1;border:1px solid #d7e5df;border-radius:14px"><tr><td style="padding:18px 20px">
+  <p style="margin:0 0 6px;font-family:${HEAD_FONT};font-weight:800;font-size:17px;line-height:1.2;color:#163c4f">Never miss garbage day</p>
+  <p style="margin:0 0 14px;font-size:14px;line-height:1.5;color:#34505f">Add your pickup days to your phone's calendar and get a reminder the night before.</p>
+  <a href="${SITE}/?page=garbage" style="display:inline-block;background:#163c4f;color:#fff;text-decoration:none;border-radius:10px;padding:11px 18px;font-size:14px;font-weight:800">Get garbage reminders</a>
+ </td></tr></table>
 </td></tr>
 
 <tr><td style="padding:24px 32px 18px" class="px">
@@ -130,7 +155,7 @@ function buildResidentWelcome() {
 <tr><td style="background:#163c4f;padding:22px 32px;text-align:center" class="px">
  <img src="${LOGO}" width="160" height="34" alt="Our Airdrie" style="display:inline-block;border:0;width:160px;height:34px">
  <p style="margin:12px 0 0;font-size:12px;line-height:1.6;color:#9fb6c3">You're getting this because you signed up for free Our Airdrie email updates at ourairdrie.ca. ${MAILING}.<br>
- <a href="${UNSUB}" style="color:#f0b55c">Unsubscribe</a></p>
+ <a href="${unsubUrl}" style="color:#f0b55c">Unsubscribe</a> &middot; one tap, no reply needed</p>
 </td></tr>
 
 </table></td></tr></table>
@@ -155,11 +180,13 @@ function buildResidentWelcome() {
     "  Free resources:      " + SITE + "/?page=resources",
     "  What's on:           " + SITE + "/events",
     "",
+    "Never miss garbage day: add your pickup days to your phone's calendar and get a reminder the night before -> " + SITE + "/?page=garbage",
+    "",
     "See you around town,",
     "Our Airdrie",
     "",
     "You're getting this because you signed up for free Our Airdrie email updates at ourairdrie.ca. " + MAILING + ".",
-    "Unsubscribe: " + FROM_EMAIL + " (subject: Unsubscribe)"
+    "Unsubscribe (one tap): " + unsubUrl
   ].join("\n");
 
   return { subject, html, text };
@@ -193,13 +220,17 @@ module.exports = async function handler(req, res) {
     // Submitter confirmation (skipped for notify_only pings, which have no real submitter email)
     if (!notify_only && email && TEMPLATES[type]) {
       if (type === "resident") {
-        const w = buildResidentWelcome();
+        const w = buildResidentWelcome(email);
         await transporter.sendMail({
           from: '"Our Airdrie" <contact@ourairdrie.ca>',
           to: email,
           subject: w.subject,
           text: w.text,
-          html: w.html
+          html: w.html,
+          headers: {
+            "List-Unsubscribe": "<" + unsubUrlFor(email) + ">, <" + UNSUB_MAILTO + ">",
+            "List-Unsubscribe-Post": "List-Unsubscribe=One-Click"
+          }
         });
       } else {
         await transporter.sendMail({
