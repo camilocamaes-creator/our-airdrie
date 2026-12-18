@@ -1,38 +1,8 @@
 {
-  "generated": "2026-12-17T15:24:05.861Z",
+  "generated": "2026-12-18T15:39:16.152Z",
   "site": "https://www.ourairdrie.ca",
-  "count": 428,
+  "count": 441,
   "events": [
-    {
-      "id": 1578,
-      "slug": "aac-2026-christmas-party-at-t-c-1578",
-      "date": "2026-12-17",
-      "name": "AAC 2026 Christmas Party at T&C"
-    },
-    {
-      "id": 1250,
-      "slug": "small-winter-box-workshop-1250",
-      "date": "2026-12-17",
-      "name": "Small Winter Box Workshop"
-    },
-    {
-      "id": 1370,
-      "slug": "airdrie-makers-1370",
-      "date": "2026-12-17",
-      "name": "Airdrie Makers"
-    },
-    {
-      "id": 1720,
-      "slug": "voices-of-airdrie-rising-together-1720",
-      "date": "2026-12-17",
-      "name": "Voices of Airdrie - Rising Together"
-    },
-    {
-      "id": 1697,
-      "slug": "next-stop-comedy-at-glitch-gaming-lounge-1697",
-      "date": "2026-12-17",
-      "name": "Next Stop Comedy at Glitch Gaming Lounge"
-    },
     {
       "id": 1780,
       "slug": "menopause-myths-and-truths-1780",
@@ -656,6 +626,12 @@
       "slug": "drop-in-crafty-kids-2-0-1523",
       "date": "2027-01-12",
       "name": "Drop-in Crafty Kids 2.0"
+    },
+    {
+      "id": 1912,
+      "slug": "xtool-omni-printer-training-part-2-1912",
+      "date": "2027-01-12",
+      "name": "xTool Omni Printer Training Part 2"
     },
     {
       "id": 1585,
@@ -1318,6 +1294,12 @@
       "name": "Drop-in Crafty Kids 2.0"
     },
     {
+      "id": 1913,
+      "slug": "xtool-omni-printer-training-part-2-1913",
+      "date": "2027-01-26",
+      "name": "xTool Omni Printer Training Part 2"
+    },
+    {
       "id": 1474,
       "slug": "be-gay-do-crafts-1474",
       "date": "2027-01-26",
@@ -1882,6 +1864,12 @@
       "name": "Drop-in Calm and Curious"
     },
     {
+      "id": 1914,
+      "slug": "xtool-omni-printer-training-part-2-1914",
+      "date": "2027-02-09",
+      "name": "xTool Omni Printer Training Part 2"
+    },
+    {
       "id": 1770,
       "slug": "now-showing-monthly-movie-1770",
       "date": "2027-02-09",
@@ -2380,6 +2368,12 @@
       "name": "Afternoon Makers Meetup"
     },
     {
+      "id": 1915,
+      "slug": "xtool-omni-printer-training-part-2-1915",
+      "date": "2027-02-23",
+      "name": "xTool Omni Printer Training Part 2"
+    },
+    {
       "id": 1864,
       "slug": "slam-poetry-for-teens-1864",
       "date": "2027-02-23",
@@ -2434,10 +2428,94 @@
       "name": "Airdrie Writers' Club"
     },
     {
+      "id": 1910,
+      "slug": "adult-scrabble-club-1910",
+      "date": "2027-02-24",
+      "name": "Adult Scrabble Club"
+    },
+    {
+      "id": 1911,
+      "slug": "smart-recovery-1911",
+      "date": "2027-02-24",
+      "name": "SMART Recovery"
+    },
+    {
+      "id": 1916,
+      "slug": "conversation-circle-1916",
+      "date": "2027-02-25",
+      "name": "Conversation Circle"
+    },
+    {
+      "id": 1917,
+      "slug": "booked-bedazzled-1917",
+      "date": "2027-02-25",
+      "name": "Booked & Bedazzled"
+    },
+    {
+      "id": 1918,
+      "slug": "airdrie-knitters-and-crocheters-1918",
+      "date": "2027-02-25",
+      "name": "Airdrie Knitters and Crocheters"
+    },
+    {
+      "id": 1919,
+      "slug": "english-language-learning-games-for-beginners-1919",
+      "date": "2027-02-26",
+      "name": "English Language Learning Games for Beginners"
+    },
+    {
+      "id": 1920,
+      "slug": "tween-takeover-1920",
+      "date": "2027-02-26",
+      "name": "Tween Takeover"
+    },
+    {
+      "id": 1921,
+      "slug": "teen-movie-night-1921",
+      "date": "2027-02-26",
+      "name": "Teen Movie Night"
+    },
+    {
+      "id": 1922,
+      "slug": "popcorn-powerpoints-paperbacks-1922",
+      "date": "2027-02-26",
+      "name": "Popcorn, PowerPoints & Paperbacks"
+    },
+    {
+      "id": 1923,
+      "slug": "right-to-repair-1923",
+      "date": "2027-02-26",
+      "name": "Right to Repair"
+    },
+    {
+      "id": 1924,
+      "slug": "babysitter-s-safety-course-1924",
+      "date": "2027-02-27",
+      "name": "Babysitter's Safety Course"
+    },
+    {
+      "id": 1925,
+      "slug": "checkmate-1925",
+      "date": "2027-02-27",
+      "name": "Checkmate!"
+    },
+    {
+      "id": 1926,
+      "slug": "chess-academy-learn-to-play-1926",
+      "date": "2027-02-27",
+      "name": "Chess Academy: Learn to Play"
+    },
+    {
       "id": 1546,
       "slug": "atlas-open-mic-1546",
       "date": "2027-02-27",
       "name": "Atlas Open Mic"
+    },
+    {
+      "id": 1927,
+      "slug": "histoire-et-bricolage-storytime-1927",
+      "date": "2027-02-28",
+      "name": "Histoire et Bricolage (Storytime)"
     },
     {
       "id": 805,
