@@ -1,128 +1,8 @@
 {
-  "generated": "2026-12-18T15:39:16.152Z",
+  "generated": "2026-12-21T15:00:19.226Z",
   "site": "https://www.ourairdrie.ca",
-  "count": 441,
+  "count": 443,
   "events": [
-    {
-      "id": 1780,
-      "slug": "menopause-myths-and-truths-1780",
-      "date": "2026-12-18",
-      "name": "Menopause Myths and Truths"
-    },
-    {
-      "id": 1371,
-      "slug": "drop-in-lego-club-1371",
-      "date": "2026-12-18",
-      "name": "Drop in LEGO Club"
-    },
-    {
-      "id": 1631,
-      "slug": "christmas-shoppe-1631",
-      "date": "2026-12-18",
-      "name": "Christmas Shoppe"
-    },
-    {
-      "id": 1372,
-      "slug": "3d-printing-service-program-your-right-to-repair-1372",
-      "date": "2026-12-18",
-      "name": "3D Printing Service Program: Your Right to Repair"
-    },
-    {
-      "id": 1375,
-      "slug": "teen-gingerbread-building-competition-1375",
-      "date": "2026-12-18",
-      "name": "Teen Gingerbread Building Competition"
-    },
-    {
-      "id": 1866,
-      "slug": "riverside-worship-service-1866",
-      "date": "2026-12-18",
-      "name": "Riverside Worship Service"
-    },
-    {
-      "id": 1334,
-      "slug": "community-guided-meditations-1334",
-      "date": "2026-12-18",
-      "name": "Community Guided Meditations"
-    },
-    {
-      "id": 1275,
-      "slug": "nose-creek-players-presents-it-s-a-wonderful-life-1275",
-      "date": "2026-12-18",
-      "name": "Nose Creek Players presents It's a Wonderful Life"
-    },
-    {
-      "id": 1037,
-      "slug": "airdrie-techmation-thunder-vs-rocky-mountain-house-rams-1037",
-      "date": "2026-12-18",
-      "name": "Airdrie Techmation Thunder vs Rocky Mountain House Rams"
-    },
-    {
-      "id": 1417,
-      "slug": "stompin-john-connor-live-at-glitch-1417",
-      "date": "2026-12-18",
-      "name": "Stompin' John Connor Live at Glitch"
-    },
-    {
-      "id": 1632,
-      "slug": "christmas-shoppe-1632",
-      "date": "2026-12-19",
-      "name": "Christmas Shoppe"
-    },
-    {
-      "id": 1373,
-      "slug": "dungeons-and-dragons-rolling-with-pride-party-b-1373",
-      "date": "2026-12-19",
-      "name": "Dungeons and Dragons: Rolling with Pride (Party B)"
-    },
-    {
-      "id": 1276,
-      "slug": "nose-creek-players-presents-it-s-a-wonderful-life-1276",
-      "date": "2026-12-19",
-      "name": "Nose Creek Players presents It's a Wonderful Life"
-    },
-    {
-      "id": 1455,
-      "slug": "yin-pin-1455",
-      "date": "2026-12-19",
-      "name": "Yin & Pin"
-    },
-    {
-      "id": 1536,
-      "slug": "atlas-open-mic-1536",
-      "date": "2026-12-19",
-      "name": "Atlas Open Mic"
-    },
-    {
-      "id": 1715,
-      "slug": "christmas-dinner-at-the-table-1715",
-      "date": "2026-12-19",
-      "name": "Christmas Dinner at The Table"
-    },
-    {
-      "id": 1593,
-      "slug": "large-winter-box-workshop-1593",
-      "date": "2026-12-19",
-      "name": "Large Winter Box Workshop"
-    },
-    {
-      "id": 1418,
-      "slug": "diamond-road-live-at-glitch-1418",
-      "date": "2026-12-19",
-      "name": "Diamond Road Live at Glitch"
-    },
-    {
-      "id": 734,
-      "slug": "family-fun-night-734",
-      "date": "2026-12-19",
-      "name": "Family Fun Night"
-    },
-    {
-      "id": 1781,
-      "slug": "isa-maryam-a-s-1781",
-      "date": "2026-12-20",
-      "name": "'Isa & Maryam (a.s.)"
-    },
     {
       "id": 1699,
       "slug": "gingerbread-literacy-week-1699",
@@ -134,6 +14,12 @@
       "slug": "inspire-community-walk-for-women-1867",
       "date": "2026-12-21",
       "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1946,
+      "slug": "community-table-fear-is-not-love-1946",
+      "date": "2026-12-21",
+      "name": "Community Table: Fear Is Not Love"
     },
     {
       "id": 1480,
@@ -562,6 +448,12 @@
       "name": "Emerging Leaders"
     },
     {
+      "id": 1949,
+      "slug": "bring-a-friend-4th-airdrie-sparks-pool-party-girl-guides-1949",
+      "date": "2027-01-11",
+      "name": "Bring a Friend: 4th Airdrie Sparks Pool Party (Girl Guides)"
+    },
+    {
       "id": 1504,
       "slug": "little-scientists-1504",
       "date": "2027-01-12",
@@ -746,6 +638,12 @@
       "slug": "vision-screening-with-the-airdrie-lions-club-1433",
       "date": "2027-01-14",
       "name": "Vision Screening with the Airdrie Lions Club"
+    },
+    {
+      "id": 1947,
+      "slug": "community-table-calgary-region-airshed-zone-1947",
+      "date": "2027-01-14",
+      "name": "Community Table: Calgary Region Airshed Zone"
     },
     {
       "id": 1508,
@@ -2518,10 +2416,22 @@
       "name": "Histoire et Bricolage (Storytime)"
     },
     {
+      "id": 1928,
+      "slug": "drawing-fundamentals-youth-beginner-drawing-1928",
+      "date": "2027-02-28",
+      "name": "Drawing Fundamentals: Youth Beginner Drawing"
+    },
+    {
       "id": 805,
       "slug": "polaris-presents-foothills-brass-music-of-the-60-s-805",
       "date": "2027-02-28",
       "name": "Polaris Presents: Foothills Brass Music of the 60's"
+    },
+    {
+      "id": 1929,
+      "slug": "lego-en-francais-1929",
+      "date": "2027-02-28",
+      "name": "LEGO En Français"
     },
     {
       "id": 1312,
@@ -2530,10 +2440,112 @@
       "name": "Donovan Woods"
     },
     {
+      "id": 1930,
+      "slug": "toddlertime-1930",
+      "date": "2027-03-01",
+      "name": "Toddlertime"
+    },
+    {
       "id": 1886,
       "slug": "inspire-community-walk-for-women-1886",
       "date": "2027-03-01",
       "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1931,
+      "slug": "preschool-storytime-1931",
+      "date": "2027-03-01",
+      "name": "Preschool Storytime"
+    },
+    {
+      "id": 1932,
+      "slug": "drop-in-toddlertime-1932",
+      "date": "2027-03-01",
+      "name": "Drop-In Toddlertime"
+    },
+    {
+      "id": 1933,
+      "slug": "drop-in-crafty-kids-1933",
+      "date": "2027-03-01",
+      "name": "Drop-in Crafty Kids"
+    },
+    {
+      "id": 1934,
+      "slug": "junior-artists-1934",
+      "date": "2027-03-01",
+      "name": "Junior Artists"
+    },
+    {
+      "id": 1935,
+      "slug": "emerging-leaders-1935",
+      "date": "2027-03-01",
+      "name": "Emerging Leaders"
+    },
+    {
+      "id": 1936,
+      "slug": "little-scientists-1936",
+      "date": "2027-03-02",
+      "name": "Little Scientists"
+    },
+    {
+      "id": 1937,
+      "slug": "bingo-and-friends-1937",
+      "date": "2027-03-02",
+      "name": "Bingo and Friends"
+    },
+    {
+      "id": 1938,
+      "slug": "life-with-a-baby-1938",
+      "date": "2027-03-02",
+      "name": "Life with a Baby"
+    },
+    {
+      "id": 1939,
+      "slug": "drop-in-rhymes-songs-1939",
+      "date": "2027-03-02",
+      "name": "Drop-in Rhymes & Songs"
+    },
+    {
+      "id": 1940,
+      "slug": "homeschool-hangout-1940",
+      "date": "2027-03-02",
+      "name": "Homeschool Hangout"
+    },
+    {
+      "id": 1941,
+      "slug": "job-club-with-prospect-human-services-1941",
+      "date": "2027-03-02",
+      "name": "Job Club with Prospect Human Services"
+    },
+    {
+      "id": 1948,
+      "slug": "oscars-at-the-library-1948",
+      "date": "2027-03-02",
+      "name": "Oscars at the Library"
+    },
+    {
+      "id": 1942,
+      "slug": "afternoon-chess-club-for-adults-1942",
+      "date": "2027-03-02",
+      "name": "Afternoon Chess Club for Adults"
+    },
+    {
+      "id": 1943,
+      "slug": "afternoon-makers-meetup-1943",
+      "date": "2027-03-02",
+      "name": "Afternoon Makers Meetup"
+    },
+    {
+      "id": 1944,
+      "slug": "drop-in-family-lego-1944",
+      "date": "2027-03-02",
+      "name": "Drop-in Family Lego"
+    },
+    {
+      "id": 1945,
+      "slug": "3d-printer-certification-part-2-1945",
+      "date": "2027-03-02",
+      "name": "3D Printer Certification Part 2"
     },
     {
       "id": 1887,
