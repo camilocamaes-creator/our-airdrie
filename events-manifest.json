@@ -1,37 +1,19 @@
 {
-  "generated": "2026-12-21T15:00:19.226Z",
+  "generated": "2026-12-22T15:58:43.014Z",
   "site": "https://www.ourairdrie.ca",
-  "count": 443,
+  "count": 454,
   "events": [
-    {
-      "id": 1699,
-      "slug": "gingerbread-literacy-week-1699",
-      "date": "2026-12-21",
-      "name": "Gingerbread Literacy Week"
-    },
-    {
-      "id": 1867,
-      "slug": "inspire-community-walk-for-women-1867",
-      "date": "2026-12-21",
-      "name": "Inspire Community Walk for Women"
-    },
-    {
-      "id": 1946,
-      "slug": "community-table-fear-is-not-love-1946",
-      "date": "2026-12-21",
-      "name": "Community Table: Fear Is Not Love"
-    },
-    {
-      "id": 1480,
-      "slug": "skate-with-santa-at-genesis-place-1480",
-      "date": "2026-12-21",
-      "name": "Skate with Santa at Genesis Place"
-    },
     {
       "id": 1906,
       "slug": "good-grief-walking-1906",
       "date": "2026-12-22",
       "name": "Good Grief Walking"
+    },
+    {
+      "id": 1950,
+      "slug": "holiday-skate-1950",
+      "date": "2026-12-22",
+      "name": "Holiday Skate"
     },
     {
       "id": 1374,
@@ -44,6 +26,12 @@
       "slug": "afternoon-makers-meetup-1377",
       "date": "2026-12-22",
       "name": "Afternoon Makers Meetup"
+    },
+    {
+      "id": 1951,
+      "slug": "holiday-skate-1951",
+      "date": "2026-12-22",
+      "name": "Holiday Skate"
     },
     {
       "id": 1782,
@@ -76,6 +64,12 @@
       "name": "Seniors Connection Cafe"
     },
     {
+      "id": 1952,
+      "slug": "holiday-skate-1952",
+      "date": "2026-12-23",
+      "name": "Holiday Skate"
+    },
+    {
       "id": 1381,
       "slug": "airdrie-writers-club-1381",
       "date": "2026-12-23",
@@ -92,6 +86,12 @@
       "slug": "smart-recovery-1383",
       "date": "2026-12-23",
       "name": "SMART Recovery"
+    },
+    {
+      "id": 1953,
+      "slug": "holiday-skate-1953",
+      "date": "2026-12-24",
+      "name": "Holiday Skate"
     },
     {
       "id": 1904,
@@ -124,6 +124,18 @@
       "name": "Puttin' On The Foil Live at Glitch"
     },
     {
+      "id": 1954,
+      "slug": "holiday-skate-1954",
+      "date": "2026-12-27",
+      "name": "Holiday Skate"
+    },
+    {
+      "id": 1955,
+      "slug": "holiday-skate-1955",
+      "date": "2026-12-27",
+      "name": "Holiday Skate"
+    },
+    {
       "id": 1384,
       "slug": "monday-morning-book-club-1384",
       "date": "2026-12-28",
@@ -136,10 +148,34 @@
       "name": "Inspire Community Walk for Women"
     },
     {
+      "id": 1956,
+      "slug": "holiday-skate-1956",
+      "date": "2026-12-28",
+      "name": "Holiday Skate"
+    },
+    {
+      "id": 1957,
+      "slug": "holiday-skate-1957",
+      "date": "2026-12-28",
+      "name": "Holiday Skate"
+    },
+    {
       "id": 1907,
       "slug": "good-grief-walking-1907",
       "date": "2026-12-29",
       "name": "Good Grief Walking"
+    },
+    {
+      "id": 1958,
+      "slug": "holiday-skate-1958",
+      "date": "2026-12-29",
+      "name": "Holiday Skate"
+    },
+    {
+      "id": 1959,
+      "slug": "holiday-skate-1959",
+      "date": "2026-12-29",
+      "name": "Holiday Skate"
     },
     {
       "id": 1385,
@@ -160,6 +196,18 @@
       "name": "Wednesday Morning Book Club"
     },
     {
+      "id": 1960,
+      "slug": "holiday-skate-1960",
+      "date": "2026-12-30",
+      "name": "Holiday Skate"
+    },
+    {
+      "id": 1961,
+      "slug": "holiday-skate-1961",
+      "date": "2026-12-30",
+      "name": "Holiday Skate"
+    },
+    {
       "id": 1393,
       "slug": "airdrie-writers-club-1393",
       "date": "2026-12-30",
@@ -178,10 +226,22 @@
       "name": "SMART Recovery"
     },
     {
+      "id": 1962,
+      "slug": "holiday-skate-1962",
+      "date": "2026-12-31",
+      "name": "Holiday Skate"
+    },
+    {
       "id": 735,
       "slug": "family-skate-night-735",
       "date": "2026-12-31",
       "name": "Family Skate Night"
+    },
+    {
+      "id": 1963,
+      "slug": "airdrie-festival-of-lights-2026-1963",
+      "date": "2026-12-31",
+      "name": "Airdrie Festival of Lights 2026"
     },
     {
       "id": 1721,
@@ -1334,6 +1394,12 @@
       "slug": "teen-hangout-1684",
       "date": "2027-01-29",
       "name": "Teen Hangout"
+    },
+    {
+      "id": 1964,
+      "slug": "pub-n-paint-at-948-brewing-company-1964",
+      "date": "2027-01-29",
+      "name": "Pub N Paint at 948 Brewing Company"
     },
     {
       "id": 1742,
