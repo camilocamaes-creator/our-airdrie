@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23T12:45:07.654Z",
+  "generated": "2026-12-23T18:02:53.382Z",
   "site": "https://www.ourairdrie.ca",
-  "count": 467,
+  "count": 486,
   "events": [
     {
       "id": 1379,
@@ -52,6 +52,18 @@
       "name": "Pop Quiz Wednesday at Brewsters"
     },
     {
+      "id": 1988,
+      "slug": "festival-of-lights-santa-s-here-1988",
+      "date": "2026-12-23",
+      "name": "Festival of Lights: Santa's Here!"
+    },
+    {
+      "id": 1989,
+      "slug": "holiday-skate-1989",
+      "date": "2026-12-24",
+      "name": "Holiday Skate"
+    },
+    {
       "id": 1953,
       "slug": "holiday-skate-1953",
       "date": "2026-12-24",
@@ -92,6 +104,12 @@
       "slug": "puttin-on-the-foil-live-at-glitch-1419",
       "date": "2026-12-26",
       "name": "Puttin' On The Foil Live at Glitch"
+    },
+    {
+      "id": 1990,
+      "slug": "holiday-skate-1990",
+      "date": "2026-12-27",
+      "name": "Holiday Skate"
     },
     {
       "id": 1954,
@@ -730,6 +748,12 @@
       "name": "Conversation Circle"
     },
     {
+      "id": 1993,
+      "slug": "what-the-feeling-groups-for-youth-and-caregivers-1993",
+      "date": "2027-01-14",
+      "name": "What the Feeling? Groups for Youth and Caregivers"
+    },
+    {
       "id": 1430,
       "slug": "airdrie-knitters-and-crocheters-1430",
       "date": "2027-01-14",
@@ -826,6 +850,12 @@
       "name": "LEGO En Français"
     },
     {
+      "id": 1996,
+      "slug": "dbt-informed-skills-group-week-1-of-10-1996",
+      "date": "2027-01-18",
+      "name": "DBT Informed Skills Group (week 1 of 10)"
+    },
+    {
       "id": 1587,
       "slug": "toddlertime-1587",
       "date": "2027-01-18",
@@ -902,6 +932,12 @@
       "slug": "job-club-with-prospect-human-services-1450",
       "date": "2027-01-19",
       "name": "Job Club with Prospect Human Services"
+    },
+    {
+      "id": 1997,
+      "slug": "adhd-skills-group-week-1-of-9-1997",
+      "date": "2027-01-19",
+      "name": "ADHD Skills Group (week 1 of 9)"
     },
     {
       "id": 1432,
@@ -1030,6 +1066,12 @@
       "name": "Conversation Circle"
     },
     {
+      "id": 1998,
+      "slug": "managing-anxiety-and-stress-1998",
+      "date": "2027-01-21",
+      "name": "Managing Anxiety and Stress"
+    },
+    {
       "id": 1453,
       "slug": "airdrie-knitters-and-crocheters-1453",
       "date": "2027-01-21",
@@ -1064,6 +1106,12 @@
       "slug": "right-to-repair-1623",
       "date": "2027-01-22",
       "name": "Right to Repair"
+    },
+    {
+      "id": 1991,
+      "slug": "dirty-shirley-live-at-glitch-1991",
+      "date": "2027-01-22",
+      "name": "Dirty Shirley Live at Glitch"
     },
     {
       "id": 1481,
@@ -1178,6 +1226,12 @@
       "slug": "drop-in-crafty-kids-1641",
       "date": "2027-01-25",
       "name": "Drop-in Crafty Kids"
+    },
+    {
+      "id": 1992,
+      "slug": "advocacy-roundtable-airdrie-chamber-members-1992",
+      "date": "2027-01-25",
+      "name": "Advocacy Roundtable - Airdrie (Chamber members)"
     },
     {
       "id": 1642,
@@ -1576,6 +1630,12 @@
       "name": "Drop-in Tumbletime"
     },
     {
+      "id": 1999,
+      "slug": "cbt-skills-group-week-1-of-6-1999",
+      "date": "2027-02-03",
+      "name": "CBT Skills Group (week 1 of 6)"
+    },
+    {
       "id": 1879,
       "slug": "inspire-community-walk-for-women-1879",
       "date": "2027-02-03",
@@ -1688,6 +1748,12 @@
       "slug": "conversation-cafe-dementia-network-1733",
       "date": "2027-02-05",
       "name": "Conversation Cafe: Dementia Network"
+    },
+    {
+      "id": 2000,
+      "slug": "menopause-myths-and-truths-2000",
+      "date": "2027-02-05",
+      "name": "Menopause Myths and Truths"
     },
     {
       "id": 1734,
@@ -1850,6 +1916,12 @@
       "slug": "drop-in-calm-and-curious-1769",
       "date": "2027-02-09",
       "name": "Drop-in Calm and Curious"
+    },
+    {
+      "id": 1994,
+      "slug": "what-the-feeling-groups-for-youth-and-caregivers-1994",
+      "date": "2027-02-09",
+      "name": "What the Feeling? Groups for Youth and Caregivers"
     },
     {
       "id": 1914,
@@ -2152,6 +2224,12 @@
       "name": "Teen Council"
     },
     {
+      "id": 2001,
+      "slug": "diabetes-basics-2001",
+      "date": "2027-02-17",
+      "name": "Diabetes Basics"
+    },
+    {
       "id": 1823,
       "slug": "drop-in-tumbletime-1823",
       "date": "2027-02-17",
@@ -2318,6 +2396,12 @@
       "slug": "inspire-community-walk-for-women-1884",
       "date": "2027-02-22",
       "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 2002,
+      "slug": "weight-management-myths-and-truths-2002",
+      "date": "2027-02-22",
+      "name": "Weight Management: Myths and Truths"
     },
     {
       "id": 1983,
@@ -2692,6 +2776,24 @@
       "name": "Seniors Midday Cafe"
     },
     {
+      "id": 2003,
+      "slug": "blood-pressure-and-cholesterol-basics-2003",
+      "date": "2027-03-03",
+      "name": "Blood Pressure and Cholesterol Basics"
+    },
+    {
+      "id": 1986,
+      "slug": "books-brushes-1986",
+      "date": "2027-03-03",
+      "name": "Books & Brushes"
+    },
+    {
+      "id": 1987,
+      "slug": "airdrie-writers-club-1987",
+      "date": "2027-03-03",
+      "name": "Airdrie Writers' Club"
+    },
+    {
       "id": 1142,
       "slug": "blue-room-second-take-1142",
       "date": "2027-03-06",
@@ -2734,10 +2836,22 @@
       "name": "Brent Butt"
     },
     {
+      "id": 1995,
+      "slug": "what-the-feeling-groups-for-youth-and-caregivers-1995",
+      "date": "2027-03-16",
+      "name": "What the Feeling? Groups for Youth and Caregivers"
+    },
+    {
       "id": 1891,
       "slug": "inspire-community-walk-for-women-1891",
       "date": "2027-03-17",
       "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 2004,
+      "slug": "managing-anxiety-and-stress-2004",
+      "date": "2027-03-18",
+      "name": "Managing Anxiety and Stress"
     },
     {
       "id": 807,
