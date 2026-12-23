@@ -19,6 +19,7 @@
 
   :root{--navy:#163c4f;--navy2:#102a3a;--orange:#c8572f;--orangeH:#b44d28;--amber:#f0b55c;--green:#2e6b5a;--page:#fbf6f0;--ink:#163c4f;--body:#4a5f6b;--mute:#6b767c;--border:#ece3d6;--blue:#1e5677}
   *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
   body{background:var(--page);color:var(--body);font-family:'Hanken Grotesk',-apple-system,Segoe UI,Arial,sans-serif;line-height:1.6}
   a{color:var(--blue)}
   a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
@@ -50,6 +51,30 @@
   .start p{font-size:15px;line-height:1.5;color:var(--body);margin:0}
   .start .cta{margin-top:6px;display:block;text-align:center;background:var(--orange);color:#fff;text-decoration:none;border-radius:14px;padding:16px 20px;font-size:17px;font-weight:700;min-height:44px}
   .start .cta:hover{background:var(--orangeH)}
+  /* enquiry form */
+  .enq{margin:26px 0 0;scroll-margin-top:16px}
+  .enq .card{background:#fff;border:2px solid var(--navy);border-radius:20px;padding:22px 22px 22px;position:relative}
+  .enq h2{font-family:'Bricolage Grotesque',Arial,sans-serif;color:var(--ink);font-size:24px;font-weight:800;margin:0 0 4px;letter-spacing:-.01em}
+  .enq .sub{font-size:15px;line-height:1.5;color:var(--body);margin:0 0 16px}
+  .enq .field{display:flex;flex-direction:column;gap:5px;margin:0 0 13px}
+  .enq label{font-size:13.5px;font-weight:700;color:var(--ink)}
+  .enq label .req{color:var(--orange)}
+  .enq label .opt{font-weight:500;color:var(--mute)}
+  .enq input,.enq select,.enq textarea{font-family:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid var(--border);border-radius:11px;padding:11px 13px;width:100%;min-height:46px}
+  .enq textarea{min-height:84px;resize:vertical;line-height:1.45}
+  .enq input:focus,.enq select:focus,.enq textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(30,86,119,.12)}
+  .enq .hp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+  .enq .send{margin:4px 0 0;display:block;width:100%;text-align:center;background:var(--orange);color:#fff;border:none;border-radius:14px;padding:16px 20px;font-size:17px;font-weight:700;cursor:pointer;min-height:48px;font-family:inherit}
+  .enq .send:hover{background:var(--orangeH)}
+  .enq .send:disabled{opacity:.6;cursor:default}
+  .enq .err{color:#b4342a;font-size:14px;line-height:1.45;margin:11px 0 0;display:none}
+  .enq .prefer{font-size:13.5px;color:var(--mute);margin:15px 0 0;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+  .enq .prefer a{color:var(--blue);font-weight:600}
+  .enq .copy{background:#fff;border:1.5px solid var(--border);border-radius:9px;padding:6px 12px;font-size:13px;font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;min-height:34px}
+  .enq .copy:hover{border-color:var(--blue)}
+  .enq .ok{display:none;background:#eef4f1;border:1.5px solid #cfe3da;border-radius:20px;padding:24px 22px}
+  .enq .ok h2{color:var(--green);margin:0 0 6px}
+  .enq .ok p{font-size:15px;line-height:1.55;color:var(--body);margin:0}
   @media(min-width:760px){
     .inc{grid-template-columns:repeat(3,minmax(0,1fr))}
     .inc .it{flex-direction:column}
@@ -128,15 +153,39 @@
       <p class="plabel">Limited spots</p>
       <p class="pheading">Only 3 featured businesses each month</p>
       <p class="pnote">So you&#39;re never lost in a crowd. Featured spots are labelled &ldquo;Sponsored&rdquo;. Email us for pricing and availability.</p>
-      <a class="pcta" href="mailto:contact@ourairdrie.ca?subject=Featured%20business%20pricing%20-%20Our%20Airdrie">Ask about pricing &rarr;</a>
+      <a class="pcta" href="#enquiry">Ask about pricing &rarr;</a>
     </div>
   </div>
 
   <div class="start">
     <h2>Get started</h2>
-    <p>Email <a href="mailto:contact@ourairdrie.ca?subject=Feature%20my%20business%20on%20Our%20Airdrie">contact@ourairdrie.ca</a> with your business name and the month you&#39;d like. We&#39;ll confirm availability and send an invoice.</p>
-    <a class="cta" href="mailto:contact@ourairdrie.ca?subject=Feature%20my%20business%20on%20Our%20Airdrie">Get started</a>
+    <p>Pick a month and tell us a bit about your business. We&#39;ll reply within one business day with pricing and availability. No payment yet, and no obligation.</p>
+    <a class="cta" href="#enquiry">Get started</a>
   </div>
+
+  <section class="enq" id="enquiry" aria-label="Enquiry form">
+    <div class="card" id="adv_card">
+      <h2>Tell us about your business</h2>
+      <p class="sub">Takes less than a minute. We&#39;ll get back to you within one business day with pricing and availability.</p>
+      <form id="advForm" novalidate>
+        <div class="field"><label for="adv_business">Business name <span class="req">*</span></label><input id="adv_business" type="text" autocomplete="organization" maxlength="120" required></div>
+        <div class="field"><label for="adv_name">Your name <span class="req">*</span></label><input id="adv_name" type="text" autocomplete="name" maxlength="80" required></div>
+        <div class="field"><label for="adv_email">Email <span class="req">*</span></label><input id="adv_email" type="email" autocomplete="email" inputmode="email" maxlength="180" required></div>
+        <div class="field"><label for="adv_phone">Phone <span class="opt">(optional)</span></label><input id="adv_phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="40"></div>
+        <div class="field"><label for="adv_month">Which month? <span class="opt">(optional)</span></label><select id="adv_month"><option value="">Choose a month&hellip;</option></select></div>
+        <div class="field"><label for="adv_message">Anything you&#39;d like us to know? <span class="opt">(optional)</span></label><textarea id="adv_message" maxlength="1200" rows="3"></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="adv_company">Company (leave this blank)</label><input id="adv_company" type="text" tabindex="-1" autocomplete="off"></div>
+        <input type="hidden" id="adv_ts" value="0">
+        <p class="err" id="adv_err" role="alert"></p>
+        <button type="submit" class="send" id="adv_send">Send my enquiry</button>
+      </form>
+      <p class="prefer">Prefer email? <a href="mailto:contact@ourairdrie.ca">contact@ourairdrie.ca</a> <button type="button" class="copy" id="adv_copy">Copy</button></p>
+    </div>
+    <div class="ok" id="adv_ok" role="status">
+      <h2>Thanks!</h2>
+      <p>We&#39;ll get back to you within 1 business day with pricing and availability.</p>
+    </div>
+  </section>
 </main>
 <footer class="oa-foot"><div class="oa-footin">
   <div><h4>Explore</h4><a href="/events">Events</a><a href="/directory">Directory</a><a href="/?page=resources">Resources</a><a href="/volunteer">Volunteer Airdrie</a></div>
@@ -252,5 +301,30 @@ function oaSetLang(c){var h=location.hostname,exp="googtrans=;expires=Thu, 01 Ja
   window.addEventListener("scroll",onScroll,{passive:true});
   document.addEventListener("focusout",onBlur);
   arm(); armIv=setInterval(function(){ armTries++; arm(); if(armTries>60){clearInterval(armIv);armIv=null;} },400);
-})();</script><script>/* oa-track-page */(function(){if(location.protocol==="file:")return;var K="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFlaHhxaGdweXB1YmxjcXhvY2d0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIzMDM4MDUsImV4cCI6MjA5Nzg3OTgwNX0.sj8mCISeMRHqSP-6nOgMtuzn8segvXiD4BccVDXB8jA",U="https://qehxqhgpypublcqxocgt.supabase.co/rest/v1/interactions";function sid(){try{var s=localStorage.getItem("oa_sid");if(!s){s=Date.now().toString(36)+Math.random().toString(36).slice(2,10);localStorage.setItem("oa_sid",s);}return s;}catch(e){return"anon";}}function log(t,v){try{fetch(U,{method:"POST",keepalive:true,headers:{apikey:K,Authorization:"Bearer "+K,"Content-Type":"application/json","Prefer":"return=minimal"},body:JSON.stringify({interaction_type:t,value:v,session_id:sid()})}).catch(function(){});}catch(e){}}try{log("page_view",location.pathname);}catch(e){}})();</script>
+})();</script><script>/* oa-track-page */(function(){if(location.protocol==="file:")return;var K="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFlaHhxaGdweXB1YmxjcXhvY2d0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIzMDM4MDUsImV4cCI6MjA5Nzg3OTgwNX0.sj8mCISeMRHqSP-6nOgMtuzn8segvXiD4BccVDXB8jA",U="https://qehxqhgpypublcqxocgt.supabase.co/rest/v1/interactions";function sid(){try{var s=localStorage.getItem("oa_sid");if(!s){s=Date.now().toString(36)+Math.random().toString(36).slice(2,10);localStorage.setItem("oa_sid",s);}return s;}catch(e){return"anon";}}function log(t,v){try{fetch(U,{method:"POST",keepalive:true,headers:{apikey:K,Authorization:"Bearer "+K,"Content-Type":"application/json","Prefer":"return=minimal"},body:JSON.stringify({interaction_type:t,value:v,session_id:sid()})}).catch(function(){});}catch(e){}}try{log("page_view",location.pathname);}catch(e){}})();</script><script>(function(){
+  var f=document.getElementById("advForm"); if(!f) return;
+  function el(id){return document.getElementById(id);}
+  function val(id){var e=el(id);return e?String(e.value||"").trim():"";}
+  var ts=el("adv_ts"); if(ts) ts.value=Date.now();
+  var sel=el("adv_month");
+  if(sel){var MN=["January","February","March","April","May","June","July","August","September","October","November","December"];var d=new Date();for(var i=1;i<=3;i++){var m=new Date(d.getFullYear(),d.getMonth()+i,1);var lbl=MN[m.getMonth()]+" "+m.getFullYear();var o=document.createElement("option");o.value=lbl;o.textContent=lbl;sel.appendChild(o);}var o2=document.createElement("option");o2.value="Not sure yet";o2.textContent="Not sure yet";sel.appendChild(o2);}
+  var cp=el("adv_copy");
+  if(cp){cp.addEventListener("click",function(){var e="contact@ourairdrie.ca";function done(){var t=cp.getAttribute("data-label")||cp.textContent;cp.setAttribute("data-label",t);cp.textContent="Copied!";setTimeout(function(){cp.textContent=t;},1600);}try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(e).then(done,function(){window.prompt("Copy this email:",e);});}else{window.prompt("Copy this email:",e);}}catch(x){window.prompt("Copy this email:",e);}});}
+  function ctx(){var u={};try{var q=new URLSearchParams(location.search);["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(function(k){var v=q.get(k);if(v)u[k]=v;});}catch(e){}return {utm:u,ref:(document.referrer||"")};}
+  var err=el("adv_err"),btn=el("adv_send");
+  f.addEventListener("submit",function(ev){
+    ev.preventDefault(); if(err){err.style.display="none";}
+    var biz=val("adv_business"),nm=val("adv_name"),em=val("adv_email");
+    function fail(msg){if(err){err.textContent=msg;err.style.display="block";}}
+    if(!biz||!nm||!em){fail("Please add your business name, your name and email.");return;}
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(em)){fail("Please enter a valid email address.");return;}
+    var c=ctx();
+    var body={business:biz,name:nm,email:em,phone:val("adv_phone"),month:val("adv_month"),message:val("adv_message"),company:(el("adv_company")||{}).value||"",ts:Number((el("adv_ts")||{}).value||0),utm:c.utm,ref:c.ref,source:"advertise"};
+    btn.disabled=true; var ot=btn.textContent; btn.textContent="Sending\u2026";
+    fetch("/api/advertise-inquiry",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)})
+      .then(function(r){return r.json().catch(function(){return {};}).then(function(j){return {ok:r.ok,j:j};});})
+      .then(function(res){if(res.ok&&res.j&&res.j.success){var card=el("adv_card");if(card)card.style.display="none";var ok=el("adv_ok");if(ok){ok.style.display="block";ok.scrollIntoView({block:"center"});}}else{fail((res.j&&res.j.error)||"Something went wrong. Please email contact@ourairdrie.ca.");btn.disabled=false;btn.textContent=ot;}})
+      .catch(function(){fail("Could not send \u2014 please check your connection, or email contact@ourairdrie.ca.");btn.disabled=false;btn.textContent=ot;});
+  });
+})();</script>
 </body></html>
