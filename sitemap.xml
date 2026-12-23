@@ -37,6 +37,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.ourairdrie.ca/advertise</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.ourairdrie.ca/privacy.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
@@ -8490,7 +8496,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.ourairdrie.ca/directory/personal-care-beauty/jackie-slomba-rmt-2601</loc>
+    <loc>https://www.ourairdrie.ca/directory/health-wellness/jackie-slomba-rmt-2601</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -9217,6 +9223,12 @@
   </url>
   <url>
     <loc>https://www.ourairdrie.ca/directory/education-childcare/little-bright-success-dayhome-266</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.ourairdrie.ca/directory/education-childcare/little-bunny-dayhome-4204</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -10842,6 +10854,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://www.ourairdrie.ca/directory/other-uncategorized/pawlished-4202</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://www.ourairdrie.ca/directory/shopping-retail/paws-off-pawtisserie-3586</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -12348,12 +12366,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.ourairdrie.ca/directory/professional-financial-services/siena-gabriella-photography-4093</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://www.ourairdrie.ca/directory/automotive/sierra-springs-car-rv-wash-138</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -12648,7 +12660,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.ourairdrie.ca/directory/health-wellness/sparta-painting-613</loc>
+    <loc>https://www.ourairdrie.ca/directory/home-trade-services/sparta-painting-613</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
