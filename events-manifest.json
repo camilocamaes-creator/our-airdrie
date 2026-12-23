@@ -1,50 +1,8 @@
 {
-  "generated": "2026-12-22T15:58:43.014Z",
+  "generated": "2026-12-23T12:45:07.654Z",
   "site": "https://www.ourairdrie.ca",
-  "count": 454,
+  "count": 467,
   "events": [
-    {
-      "id": 1906,
-      "slug": "good-grief-walking-1906",
-      "date": "2026-12-22",
-      "name": "Good Grief Walking"
-    },
-    {
-      "id": 1950,
-      "slug": "holiday-skate-1950",
-      "date": "2026-12-22",
-      "name": "Holiday Skate"
-    },
-    {
-      "id": 1374,
-      "slug": "afternoon-chess-club-for-adults-1374",
-      "date": "2026-12-22",
-      "name": "Afternoon Chess Club for Adults"
-    },
-    {
-      "id": 1377,
-      "slug": "afternoon-makers-meetup-1377",
-      "date": "2026-12-22",
-      "name": "Afternoon Makers Meetup"
-    },
-    {
-      "id": 1951,
-      "slug": "holiday-skate-1951",
-      "date": "2026-12-22",
-      "name": "Holiday Skate"
-    },
-    {
-      "id": 1782,
-      "slug": "christmas-trees-ornaments-workshop-1782",
-      "date": "2026-12-22",
-      "name": "Christmas Trees & Ornaments Workshop"
-    },
-    {
-      "id": 1378,
-      "slug": "slam-poetry-for-teens-1378",
-      "date": "2026-12-22",
-      "name": "Slam Poetry for Teens"
-    },
     {
       "id": 1379,
       "slug": "info-and-peer-support-for-caregivers-1379",
@@ -88,6 +46,12 @@
       "name": "SMART Recovery"
     },
     {
+      "id": 1972,
+      "slug": "pop-quiz-wednesday-at-brewsters-1972",
+      "date": "2026-12-23",
+      "name": "Pop Quiz Wednesday at Brewsters"
+    },
+    {
       "id": 1953,
       "slug": "holiday-skate-1953",
       "date": "2026-12-24",
@@ -110,6 +74,12 @@
       "slug": "christmas-eve-with-lifzgood-acoustic-1746",
       "date": "2026-12-24",
       "name": "Christmas Eve with LifzGood Acoustic"
+    },
+    {
+      "id": 1975,
+      "slug": "festival-of-lights-christmas-day-lights-only-1975",
+      "date": "2026-12-25",
+      "name": "Festival of Lights: Christmas Day (lights only)"
     },
     {
       "id": 1537,
@@ -226,6 +196,12 @@
       "name": "SMART Recovery"
     },
     {
+      "id": 1973,
+      "slug": "pop-quiz-wednesday-at-brewsters-1973",
+      "date": "2026-12-30",
+      "name": "Pop Quiz Wednesday at Brewsters"
+    },
+    {
       "id": 1962,
       "slug": "holiday-skate-1962",
       "date": "2026-12-31",
@@ -254,6 +230,12 @@
       "slug": "midnight-masquerade-new-year-s-eve-with-joyride-live-1756",
       "date": "2026-12-31",
       "name": "Midnight Masquerade: New Year's Eve with Joyride Live"
+    },
+    {
+      "id": 1970,
+      "slug": "new-year-s-eve-party-at-1861-1970",
+      "date": "2026-12-31",
+      "name": "New Year's Eve Party at 1861"
     },
     {
       "id": 1484,
@@ -314,6 +296,12 @@
       "slug": "veterans-coffee-hour-1676",
       "date": "2027-01-06",
       "name": "Veterans Coffee Hour"
+    },
+    {
+      "id": 1984,
+      "slug": "blood-pressure-and-cholesterol-basics-1984",
+      "date": "2027-01-06",
+      "name": "Blood Pressure and Cholesterol Basics"
     },
     {
       "id": 1871,
@@ -458,6 +446,12 @@
       "slug": "eden-taylor-live-at-glitch-1901",
       "date": "2027-01-09",
       "name": "Eden Taylor Live at Glitch"
+    },
+    {
+      "id": 1985,
+      "slug": "paradise-lanes-live-at-glitch-gaming-lounge-1985",
+      "date": "2027-01-09",
+      "name": "Paradise Lanes Live at Glitch Gaming Lounge"
     },
     {
       "id": 1557,
@@ -710,6 +704,12 @@
       "slug": "drop-in-babytime-1508",
       "date": "2027-01-14",
       "name": "Drop-In Babytime"
+    },
+    {
+      "id": 1979,
+      "slug": "wonders-of-the-world-at-cedarwood-station-mexico-1979",
+      "date": "2027-01-14",
+      "name": "Wonders of the World at Cedarwood Station: Mexico"
     },
     {
       "id": 1509,
@@ -1378,6 +1378,12 @@
       "name": "Airdrie Knitters and Crocheters"
     },
     {
+      "id": 1982,
+      "slug": "momentum-workshop-series-building-a-marketing-strategy-1982",
+      "date": "2027-01-28",
+      "name": "Momentum Workshop Series: Building a Marketing Strategy"
+    },
+    {
       "id": 1681,
       "slug": "english-language-learning-games-for-beginners-1681",
       "date": "2027-01-29",
@@ -1402,6 +1408,12 @@
       "name": "Pub N Paint at 948 Brewing Company"
     },
     {
+      "id": 1976,
+      "slug": "bg-the-inferno-live-at-glitch-1976",
+      "date": "2027-01-29",
+      "name": "BG & The Inferno Live at Glitch"
+    },
+    {
       "id": 1742,
       "slug": "cabin-fever-1742",
       "date": "2027-01-30",
@@ -1424,6 +1436,12 @@
       "slug": "birdies-brews-adults-only-after-hours-mini-golf-fundraiser-1698",
       "date": "2027-01-30",
       "name": "Birdies & Brews: Adults-Only After-Hours Mini-Golf Fundraiser"
+    },
+    {
+      "id": 1977,
+      "slug": "craig-silver-live-at-glitch-1977",
+      "date": "2027-01-30",
+      "name": "Craig Silver Live at Glitch"
     },
     {
       "id": 1686,
@@ -1702,6 +1720,12 @@
       "name": "Galentine's Day"
     },
     {
+      "id": 1969,
+      "slug": "airdrie-mayor-s-night-of-the-arts-2027-1969",
+      "date": "2027-02-06",
+      "name": "Airdrie Mayor's Night of the Arts 2027"
+    },
+    {
       "id": 1736,
       "slug": "histoire-et-bricolage-storytime-1736",
       "date": "2027-02-07",
@@ -1900,6 +1924,12 @@
       "name": "Adult Scrabble Club"
     },
     {
+      "id": 1978,
+      "slug": "roses-romance-dot-painting-workshop-1978",
+      "date": "2027-02-10",
+      "name": "Roses & Romance Dot-Painting Workshop"
+    },
+    {
       "id": 1788,
       "slug": "smart-recovery-1788",
       "date": "2027-02-10",
@@ -1928,6 +1958,12 @@
       "slug": "drop-in-babytime-1792",
       "date": "2027-02-11",
       "name": "Drop-In Babytime"
+    },
+    {
+      "id": 1980,
+      "slug": "wonders-of-the-world-at-cedarwood-station-jordan-1980",
+      "date": "2027-02-11",
+      "name": "Wonders of the World at Cedarwood Station: Jordan"
     },
     {
       "id": 1793,
@@ -2284,6 +2320,12 @@
       "name": "Inspire Community Walk for Women"
     },
     {
+      "id": 1983,
+      "slug": "airdrie-collaborative-health-connect-event-1983",
+      "date": "2027-02-22",
+      "name": "Airdrie Collaborative Health: Connect Event"
+    },
+    {
       "id": 1856,
       "slug": "emerging-leaders-1856",
       "date": "2027-02-22",
@@ -2614,10 +2656,40 @@
       "name": "3D Printer Certification Part 2"
     },
     {
+      "id": 1971,
+      "slug": "discover-program-spring-2027-first-session-1971",
+      "date": "2027-03-02",
+      "name": "Discover Program: Spring 2027 (first session)"
+    },
+    {
+      "id": 1965,
+      "slug": "drop-in-tumbletime-1965",
+      "date": "2027-03-03",
+      "name": "Drop-in Tumbletime"
+    },
+    {
       "id": 1887,
       "slug": "inspire-community-walk-for-women-1887",
       "date": "2027-03-03",
       "name": "Inspire Community Walk for Women"
+    },
+    {
+      "id": 1966,
+      "slug": "drop-in-rhymes-songs-1966",
+      "date": "2027-03-03",
+      "name": "Drop-in Rhymes & Songs"
+    },
+    {
+      "id": 1967,
+      "slug": "wii-connect-1967",
+      "date": "2027-03-03",
+      "name": "Wii Connect!"
+    },
+    {
+      "id": 1968,
+      "slug": "seniors-midday-cafe-1968",
+      "date": "2027-03-03",
+      "name": "Seniors Midday Cafe"
     },
     {
       "id": 1142,
@@ -2642,6 +2714,12 @@
       "slug": "snowed-in-comedy-tour-1439",
       "date": "2027-03-10",
       "name": "Snowed In Comedy Tour"
+    },
+    {
+      "id": 1981,
+      "slug": "wonders-of-the-world-at-cedarwood-station-brazil-1981",
+      "date": "2027-03-11",
+      "name": "Wonders of the World at Cedarwood Station: Brazil"
     },
     {
       "id": 1890,
