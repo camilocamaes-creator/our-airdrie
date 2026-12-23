@@ -6,6 +6,7 @@
     { "source": "/e/:id", "destination": "/api/e?id=:id" },
     { "source": "/b/:id", "destination": "/api/biz?id=:id" },
     { "source": "/directory/:category/:slug", "destination": "/api/biz?category=:category&slug=:slug" },
+    { "source": "/go/sponsor/:id", "destination": "/api/go-sponsor?id=:id" },
     { "source": "/unsubscribe", "destination": "/api/unsubscribe" }
   ],
   "redirects": [

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
-  "note": "Sponsored 'Local spotlight' listings, managed in the CRM (sponsors.html). placement: 'home' (homepage slot), 'directory' (directory results sidebar), or 'all' (both). Dates are YYYY-MM-DD in Mountain time; blank start/end means always active. When no sponsor is active for a slot, the slot is hidden. Fields per entry: business_name, category, blurb, url, phone, placement, start, end, business_id (optional).",
+  "generated": "2026-12-23",
+  "note": "Featured local businesses (the paid $100/month bundle). Managed in the CRM (sponsors.html). placement: 'home' (homepage Featured section), 'directory' (directory results), or 'all' (both). Dates are YYYY-MM-DD in Mountain time; blank start/end means always active. A sponsor is active only within its [start,end] window, so listings auto-drop on their end date. At most 3 active featured businesses are shown per placement at any time (the site takes the first 3 active; the CRM should refuse adding a 4th that overlaps an existing 3). When none is active for a placement, the Featured section/slot is hidden. Fields per entry: business_name, category, area (short location line shown after the category, e.g. 'Main Street, Airdrie'), blurb (~1-2 sentences), photo (absolute https image URL; when blank the card falls back to a coloured initials tile), url, phone, placement, start, end, business_id (optional, used for click tracking at /go/sponsor/<business_id>).",
   "sponsors": []
 }
