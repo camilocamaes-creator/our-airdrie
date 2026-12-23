@@ -1778,6 +1778,14 @@
       "alt": "pastries display on rack",
       "query": "afternoon tea pastries table"
     },
+    "1822": {
+      "kind": "own",
+      "image_url": "https://www.ourairdrie.ca/assets/events/taste-of-nations-2027.jpg",
+      "image_credit": "Rocky View-Wheatland Local Immigration Partnership",
+      "image_source_url": "https://airdrieartsculturecouncil.com/taste-of-nations/",
+      "unsplash_id": null,
+      "alt": "Cultural display table at Airdrie Taste of Nations multicultural festival"
+    },
     "1833": {
       "kind": "picked",
       "image_url": "https://images.unsplash.com/photo-1577025728734-7ec67bdb97d0?ixid=M3wxMTU1MzcxfDB8MXxzZWFyY2h8MXx8Y2FuZGxlbGlnaHQlMjBjaHJpc3RtYXMlMjBjaHVyY2glMjBzZXJ2aWNlfGVufDF8MHx8fDE3OTcwMDg2MjF8MA&ixlib=rb-4.1.0&q=80&w=1200&fit=crop&crop=entropy",
